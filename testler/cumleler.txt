@@ -1,0 +1,2957 @@
+# cümle|konu (N yeşillik, S su, B yangın, n: yazılmadı, yeşillik seçildi)|beklenen dönem; / seçenek, H hata, D30 varsayılan son 30 gün, R90 son 90 gün
+# Bugün 25 Aralık 2026 sayılır.
+Temmuz 2024 NDVI|N|2024-07
+temmuz 2024 ndvi haritası|N|2024-07
+2024 temmuz yeşillik|N|2024-07
+2024 Temmuz ayında yeşillik nasıldı|N|2024-07
+2024'ün temmuzunda yeşillik|N|2024-07
+2024 yılının temmuz ayındaki yeşillik|N|2024-07
+Tarlamın geçen ayki yeşilliğini göster|N|2026-11
+tarlamin gecen ayki yesilligi|N|2026-11
+TARLAMIN GEÇEN AYKİ YEŞİLLİĞİ|N|2026-11
+TARLAMIN YEŞİLLİĞİ TEMMUZ 2025|N|2025-07
+KIŞ 2024 YEŞİLLİK|N|2023-12..2024-02
+2024 kışında yeşillik|N|2023-12..2024-02
+2023-2024 kışında bitki örtüsü|N|2023-12..2024-02
+geçen kış baraj ne kadar doluydu|S|2025-12..2026-02
+bu kış barajdaki su|S|2026-12
+bu yaz göldeki su ne kadardı|S|2026-06..2026-08
+geçen yaz gölün durumu|S|2026-06..2026-08/2025-06..2025-08/H
+yazın tarlam ne kadar yeşildi|N|2026-06..2026-08
+ilkbaharda ekinler nasıldı|N|2026-03..2026-05
+ilkbahar 2025 ekin durumu|N|2025-03..2025-05
+2025 baharında ekinlerim|N|2025-03..2025-05
+bahar aylarında buğday tarlası|Nn|2026-03..2026-05
+sonbaharda gölet suyu|S|2026-09..2026-11
+sonbahar 2023 su haritası|S|2023-09..2023-11
+güz 2023 yeşillik|N|2023-09..2023-11/H
+2023 güzünde bitki örtüsü|N|2023-09..2023-11/H
+geçen hafta yeşillik|N|2026-12-14..2026-12-20/R7
+bu hafta yeşillik|N|2026-12-21..2026-12-25/R7
+dün çekilen yeşillik görüntüsü|N|2026-12-24
+bugünkü yeşillik|N|2026-12-25
+bugün göl ne durumda|S|2026-12-25
+son 3 ayda yeşillik nasıl değişti|N|R90/H
+son üç ay ndvi|N|R90
+son 15 gün su|S|R15
+son iki hafta yeşillik|N|R14
+son 1 yıl ndvi|N|R365
+son bir yılda yeşillik|N|R365
+son altı ayın yeşilliği|N|R181
+son 10 günün yangın haritası|B|R10
+son bir ay içinde yanan yerler|B|R30
+2 ay önce yeşillik|N|2026-10/2026-10-25/H
+üç ay önce gölün hali|S|2026-09/2026-09-25/H
+iki hafta önce yeşillik|N|2026-12-11/2026-12-07..2026-12-13/H
+geçen sene temmuzda yeşillik|N|2025-07
+geçen yıl temmuz ayında tarlam ne kadar yeşildi|N|2025-07
+gecen sene agustosta su|S|2025-08
+geçen sene bu zamanlar yeşillik|N|2025-12/2025-12-25/2025-12-11..2026-01-08/H/=2025-11-26..2025-12-25
+geçen sene yazın baraj|S|2025-06..2025-08
+geçen yıl ilkbaharda ekinler|N|2025-03..2025-05
+geçen yılın yazında yangın izi|B|2025-06..2025-08
+evvelki yıl temmuz yeşillik|N|2024-07/H
+önceki yıl yazın yeşillik|N|2025-06..2025-08/2024-06..2024-08/H
+iki yıl önce temmuzda yeşillik|N|2024-07/H
+2 sene önce yazın yeşillik|N|2024-06..2024-08/H
+bu sene mayısta yeşillik|N|2026-05
+bu yıl mayıs ayında ekin|N|2026-05
+bu yılki yeşillik|N|2026-01..2026-12
+2025 yılı yeşillik|N|2025-01..2025-12
+2025'te yanan alanlar|B|2025-01..2025-12
+2025 te yanan alanlar|B|2025-01..2025-12
+2025 yılında yanan ormanlar|B|2025-01..2025-12
+2022 yangınları|B|2022-01..2022-12
+geçen yılki yangın izi|B|2025-01..2025-12
+geçen sene yanan orman|B|2025-01..2025-12
+15 temmuz 2024 yangın izi|B|2024-07-15
+15 Temmuz 2024'te göl|S|2024-07-15
+15.07.2024 ndvi|N|2024-07-15
+15/07/2024 ndvi|N|2024-07-15
+15-07-2024 ndvi|N|2024-07-15
+2024-07-15 ndvi|N|2024-07-15
+15.7.24 ndvi|N|2024-07-15/H
+07.2024 ndvi|N|2024-07/H
+07/2024 yeşillik|N|2024-07/H
+2024/07 yeşillik|N|2024-07/H
+2024-07 yeşillik|N|2024-07/H
+7. ay 2024 yeşillik|N|2024-07/H
+2024 7. ay yeşillik|N|2024-07/H
+2024 yılı 7. ayında yeşillik|N|2024-07/H
+1-15 temmuz 2024 yeşillik|N|2024-07-01..2024-07-15
+1 ile 15 temmuz 2024 arası yeşillik|N|2024-07-01..2024-07-15
+1 temmuz ile 15 ağustos 2024 arası su|S|2024-07-01..2024-08-15
+1 temmuz 2024 - 15 ağustos 2024 su|S|2024-07-01..2024-08-15
+1 temmuzdan 15 ağustosa kadar yeşillik|N|2026-07-01..2026-08-15
+01.07.2024 - 15.08.2024 arası ndvi|N|2024-07-01..2024-08-15
+01.07.2024 ile 15.08.2024 arasında su|S|2024-07-01..2024-08-15
+01.07.2024'ten 15.08.2024'e kadar yeşillik|N|2024-07-01..2024-08-15
+Haziran - Ağustos 2025 yeşillik|N|2025-06..2025-08
+haziran ağustos 2025 arası yeşillik|N|2025-06..2025-08/H
+haziran ile ağustos 2025 arası yeşillik|N|2025-06..2025-08
+hazirandan ağustosa kadar yeşillik|N|2026-06..2026-08
+haziran'dan eylül'e su seviyesi|S|2026-06..2026-09
+mayıstan bu yana yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan beri yeşillik|N|2026-05-01..2026-12-25/H
+2025 mayısından beri yeşillik|N|H
+hazirandan bugüne kadar su|S|2026-06-01..2026-12-25/H
+yılbaşından beri yeşillik|N|2026-01-01..2026-12-25/H
+yıl başından bugüne ekin|N|2026-01-01..2026-12-25/H
+ekim 2025 ile mart 2026 arası su|S|2025-10..2026-03
+kasım 2025 - şubat 2026 yeşillik|N|2025-11..2026-02
+kasım ile şubat arası yeşillik|N|2025-11..2026-02
+aralık ocak şubat yeşillik|N|2025-12..2026-02/H
+temmuz ve ağustos 2025 yeşillik|N|2025-07..2025-08
+temmuz ağustos aylarında yanan yerler|B|2026-07..2026-08
+haziran temmuz ağustos 2025 su|S|2025-06..2025-08/H
+aralık ayında yeşillik|N|2026-12/2025-12
+ocakta göl donmuş muydu, su haritası|S|2026-01
+ocak ayı yeşillik|N|2026-01
+Aralık 2025 su|S|2025-12
+nisanda ekin durumu|N|2026-04
+Nisan ayında buğdaylar nasıldı|Nn|2026-04
+mayısta mısır tarlam|Nn|2026-05
+Ağustosta Köyceğiz gölü|S|2026-08
+Ağustos 2025'te Manavgat yangını|B|2025-08
+Manavgat'ta ağustosta yanan yerler|B|2026-08
+Marmaris yangın izi temmuz 2022|B|2022-07
+Marmaris yangını 2021|B|H
+Manavgat yangını temmuz 2021|B|H
+2021 yılı yeşillik|N|H
+2019 ağustos yangın|B|H
+temmuz 2027 yeşillik|N|H
+gelecek ay yeşillik|N|H
+yarın yeşillik|N|H
+seneye yazın yeşillik|N|H
+31 şubat 2024 ndvi|N|H
+29 şubat 2024 ndvi|N|2024-02-29
+29 şubat 2025 ndvi|N|H
+32 temmuz 2024 su|S|H
+temuz 2024 yeşillik|N|2024-07/H
+agustoz 2024 yeşillik|N|2024-08/H
+haziram 2025 su|S|2025-06/H
+eylul 2024 yesillik|N|2024-09
+subat 2025 su|S|2025-02
+kasim 2025 yanan yer|B|2025-11
+mayis 2025 bitki ortusu|N|2025-05
+aralik 2024 yesillik|N|2024-12
+kis 2025 yesillik|N|2024-12..2025-02
+yesilik temmuz 2024|N|2024-07/H
+yeşilik geçen ay|N|2026-11/H
+yeşllik 2024 temmuz|Nn|2024-07/H
+bitki örtüsü haritası istiyorum|N|D30
+su haritası çıkar|S|D30
+yangın haritası|B|D30
+yanan yerleri göster|B|D30
+Nerede su var?|S|D30
+tarlam ne kadar yeşil|N|D30
+tarlama bak|Nn|D30
+tarlamın durumu nedir|Nn|D30
+ekinlerim nasıl|N|D30
+Köyümüzün yukarısındaki orman geçen yaz yandı, ne kadarının yandığını görmek istiyorum|B|2026-06..2026-08/2025-06..2025-08/H
+Merhaba, 2025 yılının ağustos ayında çıkan orman yangınında yanan alanları göstermeni istiyorum|B|2025-08
+Selam hocam ödevim için 2024 ilkbaharında Konya ovasının bitki örtüsü haritası lazım|N|2024-03..2024-05
+Belediyemiz sınırları içindeki yeşil alanların 2025 yazındaki durumunu görmek istiyoruz|N|2025-06..2025-08
+belediye için yeşil alan haritası, haziran 2025|N|2025-06
+Tez çalışmam için Beyşehir Gölü'nün Eylül 2023 su yüzeyi|S|2023-09
+Tuz Gölü su yüzeyi ağustos 2024|S|2024-08
+Burdur gölü ne kadar küçülmüş 2025 temmuz|S|2025-07
+Atatürk Barajı'nın geçen ayki su durumu|S|2026-11
+Van gölü kıyısı 12 mayıs 2025|S|2025-05-12
+Mogan Gölü 2024 yazı|S|2024-06..2024-08
+Eğirdir gölünde su var mı bu ay|S|2026-12
+İzmir'de temmuzda çıkan yangının izi|B|2026-07
+Çanakkale yangını ağustos 2023|B|2023-08
+Seferihisar'da haziran sonunda yanan yerler|B|2026-06-21..2026-06-30/2026-06/H
+temmuz başında yeşillik|N|2026-07-01..2026-07-10/2026-07/H
+temmuz ortası yeşillik|N|2026-07-11..2026-07-20/2026-07/H
+temmuzun ilk haftası yeşillik|N|2026-07-01..2026-07-07/H
+temmuzun son haftası yeşillik|N|2026-07-25..2026-07-31/H
+2024 temmuzunun ilk yarısı ndvi|N|2024-07-01..2024-07-15/H
+2024 yılının ilk yarısı ndvi|N|2024-01..2024-06/H
+2025 ilk çeyrek yeşillik|N|2025-01..2025-03/H
+2025 ilk 6 ay yeşillik|N|2025-01..2025-06/H
+2025'in son üç ayında yeşillik|N|2025-10..2025-12/H
+2024 yaz sonu su|S|2024-08/2024-06..2024-08/H
+yaz başı yeşillik|N|2026-06/2026-06..2026-08/H
+ay başından beri yeşillik|N|2026-12-01..2026-12-25/H
+ayın 10'unda yeşillik|N|2026-12-10/H
+bu ayın başında yeşillik|N|2026-12-01..2026-12-10/2026-12/H
+geçen ayın 15'inde su|S|2026-11-15/H
+geçen ayın 15'i ile 20'si arasında su|S|2026-11-15..2026-11-20/H
+5 mayısta tarlam|Nn|2026-05-05
+5 Mayıs'ta tarlam ne kadar yeşildi|N|2026-05-05
+5 mayıs günü yeşillik|N|2026-05-05
+mayısın 5'inde yeşillik|N|2026-05-05/H
+mayısın beşinde yeşillik|N|2026-05-05/H
+beş mayıs 2025 yeşillik|N|2025-05-05/H
+on beş temmuz 2024 yangın|B|2024-07-15/H
+yirmi temmuz 2024 yangın|B|2024-07-20/H
+iki bin yirmi dört temmuz yeşillik|N|2024-07/H
+2024 ile 2025 arası yeşillik|N|H
+2024-2025 yeşillik|N|H
+2023 ve 2024 yeşillik|N|H
+temmuz 2024 ve temmuz 2025 yeşillik|N|H
+temmuz 2024 ile temmuz 2025'i karşılaştır|n|H
+geçen yazla bu yazı karşılaştır yeşillik|N|H
+ocak 2024 ile mart 2026 arası ndvi|N|H
+1 temmuz 2024 yangın öncesi ve 1 eylül 2024 sonrası|B|H
+yangından önce ve sonra ağustos 2025|B|2025-08/H
+yangından sonraki yeşillenme 2025|HATA|H/2025-01..2025-12
+NDVI ve NDWI temmuz 2024|N|H
+hem su hem yeşillik temmuz 2025|N|H
+ndvi değil ndwi|S|H
+nem haritası temmuz 2025|n|H
+sıcaklık haritası temmuz 2025|n|H
+tarlam susuz mu kalmış ağustosta|Nn|2026-08
+kuraklık haritası 2025 yaz|n|2025-06..2025-08
+Bu yaz kuraklıktan etkilenen yerler|n|2026-06..2026-08
+landsat ile 2024 ndvi|N|H
+evi 2024 temmuz|n|H
+sel basan yerler kasım 2025|S|2025-11
+geçen hafta sel oldu nereler su altında|S|2026-12-14..2026-12-20/R7
+taşkın alanı 10 aralık 2026|S|2026-12-10
+Çiftliğimin etrafındaki derede su var mı eylülde|S|2026-09
+dere yatağı mart 2025|Sn|2025-03/H
+deniz kıyısı temmuz 2025|Sn|2025-07/H
+Gediz nehri mart 2024|Sn|2024-03/H
+çeltik tarlaları haziran 2025 su altında mı|S|2025-06
+pamuk tarlası ağustos 2025|Nn|2025-08
+zeytinlikler mayıs 2025|n|2025-05/H
+fındık bahçem haziranda nasıldı|n|2026-06/H
+bağlar eylül 2025|n|2025-09/H
+orman haziran 2025|n|2025-06/H
+ormanların sağlığı 2025 yaz|n|2025-06..2025-08/H
+bitki sağlığı haziran 2025|N|2025-06
+mera durumu mayıs 2026|n|2026-05/H
+çayırlar yeşermiş mi nisan 2026|Nn|2026-04/H
+yeşerme durumu nisan 2026|Nn|2026-04/H
+otlar kurumuş mu ağustosta|n|2026-08/H
+kuruyan ekinler temmuz|N|2026-07
+anız yangını haziran 2025|B|2025-06
+yangın yeri temizlendi mi ekim 2025|B|2025-10
+yanmış orman 2024 sonbahar|B|2024-09..2024-11
+yanık alan 2024 ağustos|B|2024-08
+yanık şiddeti eylül 2025|B|2025-09
+nbr 2025 ağustos|B|2025-08
+NBR'yi göster ağustos 2025|B|2025-08
+NDWI'yi ağustos 2025 için hazırla|S|2025-08
+ndvi'yi göster 3 haziran 2025|N|2025-06-03
+ndvı temmuz 2024|N|2024-07
+ndv temmuz 2024|Nn|2024-07/H
+ndvi temmuz2024|N|2024-07/H
+ndvi temmuz 24|N|2024-07/2026-07-24/H
+temmuz '24 ndvi|N|2024-07/H
+temmuz,2024,ndvi|N|2024-07
+temmuz.2024 ndvi|N|2024-07
+ndvi   temmuz    2024 !!!|N|2024-07
+ndvi-temmuz-2024|N|2024-07
+NDVI (Temmuz 2024)|N|2024-07
+ndvi/temmuz/2024|N|2024-07
+july 2024 ndvi|N|2024-07
+NDVI for July 2024|N|2024-07
+show me vegetation last month|N|2026-11
+water in august 2025|S|2025-08
+burned area summer 2025|B|2025-06..2025-08
+fire scars last summer|B|2026-06..2026-08/2025-06..2025-08/H
+last 30 days water|S|R30
+last week vegetation|N|2026-12-14..2026-12-20/R7
+from june to august 2025 vegetation|N|2025-06..2025-08
+winter 2025 water|S|2024-12..2025-02
+between 1 june and 15 july 2025 ndvi|N|2025-06-01..2025-07-15
+lake level this year|S|2026-01..2026-12
+since may vegetation|N|2026-05-01..2026-12-25/H
+3 months ago ndvi|N|2026-09/2026-09-25/H
+vegetation 3rd of june 2025|N|2025-06-03/H
+June 3, 2025 ndvi|N|2025-06-03/H
+geçen cuma yeşillik|N|2026-12-18/H
+pazartesi günü yeşillik|N|2026-12-21/H
+geçen pazartesi su|S|2026-12-21/2026-12-14/H
+hafta sonu yeşillik|N|2026-12-19..2026-12-20/H
+evvelsi gün yeşillik|N|2026-12-23/H
+önceki gün su|S|2026-12-23/2026-12-24/H
+önceki ay yeşillik|N|2026-11/H
+evvelki ay yeşillik|N|2026-10/H
+üç gün önce yeşillik|N|2026-12-22/H
+10 gün önceki su|S|2026-12-15/H
+bir hafta önce yeşillik|N|2026-12-18/2026-12-14..2026-12-20/H
+bir yıl önce yeşillik|N|2025-12-25/2025-12/2025-01..2025-12/H
+bir ay önceki yeşillik|N|2026-11/2026-11-25/H
+geçtiğimiz ay yeşillik|N|2026-11
+geçtiğimiz yaz su|S|2026-06..2026-08/2025-06..2025-08/H
+geçtiğimiz yıl yanan yerler|B|2025-01..2025-12
+geçtiğimiz günlerde yanan yer|B|D30/H
+geçen 3 ayda yeşillik|N|R90/H
+son zamanlarda yeşillik|N|D30/H
+son günlerde göl|S|D30/H
+şu an göl ne durumda|S|D30/2026-12-25/H
+şimdi tarlam yeşil mi|N|D30/2026-12-25/H
+şu anki yeşillik|N|D30/2026-12-25/H
+en son yeşillik görüntüsü|N|D30/2026-12-25/H
+güncel yeşillik|N|D30/H
+bayramda yeşillik|N|H
+kurban bayramında yeşillik|N|H
+hasat zamanı ekinler|N|H
+hasattan önce ekinler|N|H
+ramazanda yeşillik|N|H
+yağmurlardan sonra göl|S|H
+29 ekim'de yeşillik|N|2026-10-29
+23 nisan yeşillik|N|2026-04-23
+30 ağustos 2025 yangın|B|2025-08-30
+1 ocak 2022 su|S|2022-01-01
+31 aralık 2021 su|S|H
+31 aralık 2025 su|S|2025-12-31
+28 aralık yeşillik|N|2025-12-28
+28 aralık 2026 yeşillik|N|H
+eylül ekim kasım yeşillik|N|2026-09..2026-11/H
+mart nisan 2025 ekin|N|2025-03..2025-04
+mart, nisan ve mayıs 2025 yeşillik|N|2025-03..2025-05/H
+mart ve mayıs 2025 yeşillik|N|H
+aralık ile şubat arası 2025 yeşillik|N|2024-12..2025-02/2025-12..2026-02/H
+aralık 2024 şubat 2025 yeşillik|N|2024-12..2025-02/H
+kış aylarında baraj|S|2025-12..2026-02/2026-12
+bu baharda yeşillik|N|2026-03..2026-05
+geçen baharda yeşillik|N|2026-03..2026-05/2025-03..2025-05/H
+geçen sonbahar yeşillik|N|2026-09..2026-11/2025-09..2025-11/H
+geçen kışki su|S|2025-12..2026-02
+geçen seneki kış su|S|2024-12..2025-02/2025-12..2026-02/H
+geçen senenin ağustosu yangın|B|2025-08
+geçen senenin temmuz ayında yanan yerler|B|2025-07
+bu senenin haziranında tarlam|Nn|2026-06
+2025in haziranında tarlam|Nn|2025-06
+2025 haziranda tarla|Nn|2025-06
+2025 haziran 5 yeşillik|N|2025-06-05/H
+haziran 5 2025 yeşillik|N|2025-06-05/H
+haziran 5 yeşillik|N|2026-06-05/H
+5 haziran cuma yeşillik|N|2026-06-05/H
+5 haziran 2025 perşembe günü yeşillik|N|2025-06-05/H
+5-10 haziran yeşillik|N|2026-06-05..2026-06-10
+5 haziran - 10 temmuz yeşillik|N|2026-06-05..2026-07-10
+5 haziran 10 temmuz arası yeşillik|N|2026-06-05..2026-07-10
+5'inden 10 hazirana kadar yeşillik|N|2026-06-05..2026-06-10/H
+5 haziran 2025'ten bu yana su|S|H
+5 haziran 2025'ten 3 ay sonrası su|S|H
+5 haziran 2026'dan bugüne su|S|2026-06-05..2026-12-25/H
+5 haziran 2025 öncesi yeşillik|N|H
+5 haziran 2025 sonrası yeşillik|N|H
+haziran 2025'ten sonra yanan yerler|B|H
+haziran 2025'ten önce yanan yerler|B|H
+hazirana kadar yeşillik|N|H/2026-01..2026-06
+haziran hariç yeşillik|N|H
+yaz hariç 2025 yeşillik|N|H
+5 haziran civarı yeşillik|N|H/2026-06-05
+5 haziran 2025 civarında yeşillik|N|H/2025-06-05
+10 ağustostaki yangının izi|B|2026-08-10
+10 ağustos yangınından 15 gün sonra|B|H/2026-08-25
+yaz aylarında 2024 yılında su|S|2024-06..2024-08
+2024 senesi yaz mevsimi bitki örtüsü|N|2024-06..2024-08
+2024 yazı ile 2025 yazı su|S|H
+2024 yazından 2025 kışına su|S|2024-06..2025-02/H
+ilkbahar ve yaz 2025 yeşillik|N|2025-03..2025-08/H
+yaz ve sonbahar aylarında yeşillik|N|2026-06..2026-11/H
+ilkbahardan sonbahara yeşillik|N|2026-03..2026-11/H
+2024 sonu su|S|H/2024-12
+2024 sonunda baraj|S|H/2024-12
+2024 başı baraj|S|H/2024-01
+2025 başlarında yeşillik|N|H/2025-01
+geçen yılın sonunda yeşillik|N|H/2025-12
+geçen yılın aralığında yeşillik|N|2025-12
+geçen yıl aralıkta yeşillik|N|2025-12
+geçen yıl kışın yeşillik|N|2024-12..2025-02/2025-12..2026-02/H
+bu yıl kışın yeşillik|N|2025-12..2026-02/2026-12/H
+ocak - mart arası su|S|2026-01..2026-03
+ocaktan marta su|S|2026-01..2026-03
+ocaktan bu yana baraj|S|2026-01-01..2026-12-25/H
+bu yılın başından beri göl|S|2026-01-01..2026-12-25/H
+son yağıştan beri göl|S|H
+son yaz yeşillik|N|2026-06..2026-08/H
+son kış su|S|2025-12..2026-02/2026-12/H
+son hafta yeşillik|N|R7/2026-12-14..2026-12-20
+son ay su|S|R30/2026-11
+son yıl su|S|R365/H/2025-01..2025-12/2026-01..2026-12
+son 2 yıl yeşillik|N|H
+son beş yılda yanan yerler|B|H
+son 400 gün yeşillik|N|H
+son 12 ay yeşillik|N|R365
+son on iki ay yeşillik|N|R365/H
+son 45 günün su haritası|S|R45
+son 45 günlük su haritası|S|R45
+son birkaç ay yeşillik|N|H
+son yarım yıl yeşillik|N|R181/H
+yarım yıldır yeşillik|N|R181/H
+iki aydır tarlama su değmedi|S|R60/H
+üç aydır yeşillik|N|R90/H
+haftalık yeşillik|N|R7/H
+aylık yeşillik haritası|N|R30/2026-12/2026-11/H/=2026-11-01..2026-11-30
+yıllık su haritası|S|R365/2026-01..2026-12/2025-01..2025-12/H/=2025-01-01..2025-12-31
+mevsimlik yeşillik|N|2026-12/2026-09..2026-11/R90/H/=2026-09-01..2026-11-30
+günlük yeşillik|N|2026-12-25/R30/H/=2026-12-25..2026-12-25
+2024 yıllık yeşillik ortalaması|N|2024-01..2024-12
+temmuz 2024 aylık ndvi|N|2024-07
+merhaba|HATA|H
+asdf|HATA|H
+|HATA|H
+2024|n|2024-01..2024-12/H
+temmuz|n|2026-07/H
+temmuz 2024|n|2024-07/H
+bugün hava nasıl|HATA|H
+ağaç sayısı 2025|n|H/2025-01..2025-12
+bina haritası 2025|n|H
+mayısda ekınler nasıldı|Nn|2026-05/H
+agustosda yangin olan yer|B|2026-08
+gecen kıs su|S|2025-12..2026-02
+ılkbahar 2025 yesıllık|N|2025-03..2025-05
+YANGIN İZİ AĞUSTOS 2025|B|2025-08
+YANGIN IZI AGUSTOS 2025|B|2025-08
+SU HARİTASI KASIM 2025|S|2025-11
+ISPARTA GÖLÜ MAYIS 2025|S|2025-05
+tarlam ağustos ayının ilk 15 gününde ne kadar yeşildi|N|2026-08-01..2026-08-15/H
+2025 ağustosunun 20'sinde yanan yer|B|2025-08-20/H
+Kazdağları'nda 2025 yılı haziran-eylül döneminde yanan yerler|B|2025-06..2025-09
+2025 yangın sezonunda yanan yerler|B|2025-01..2025-12/2025-06..2025-10/H
+2025 sulama sezonu baraj|S|H/2025-01..2025-12/2025-04..2025-10
+ekim ayında ekin|N|2026-10
+ekim 2025 ekim durumu|n|2025-10/H
+ekim yaptığım tarla mart 2026|Nn|2026-03/H
+kasımda ekim yaptım nisanda ekinler nasıl|N|H/2026-04
+ocak köyü yeşillik haziran 2025|N|2025-06/H
+mart 2025'te diktiğim fidanlar temmuzda yeşerdi mi|Nn|H
+2023'te yanan orman 2025 yazında yeşermiş mi|HATA|H
+2023'te yanan yerin 2025'teki hali|B|H
+2 parselin yeşilliği haziran 2025|N|2025-06/H
+120 ada 5 parsel yeşillik haziran 2025|N|2025-06/H
+50 dönümlük tarlamın yeşilliği haziran 2025|N|2025-06/H
+haziran 2025 yeşillik 10 metre çözünürlük|N|2025-06/H
+bulutsuz ndvi haziran 2025|N|2025-06
+2 haziran 2025 bulutsuz ndvi|N|2025-06-02
+sulak alan mart 2025|S|2025-03
+sulama yapılan tarlalar temmuz 2025|Nn|2025-07/H
+suyun çekildiği yerler ekim 2025|S|2025-10
+baraj doluluk oranı ocak 2026|S|2026-01
+göletimiz kurudu mu ağustosta|S|2026-08/H
+orman yangını sonrası hasar temmuz 2025|B|2025-07
+yakılan anız kasım 2025|B|2025-11/H
+yanıp kül olan yerler ağustos 2025|Bn|2025-08/H
+yaz 24 yeşillik|N|2024-06..2024-08/H
+24 yazı yeşillik|N|2024-06..2024-08/H
+2o24 temmuz ndvi|N|H/2024-07
+20224 temmuz ndvi|N|H
+224 temmuz ndvi|N|H
+haziran 2025 deki yeşillik|N|2025-06
+Haziran 2025 İstanbul Çekmeköy yeşil alan|N|2025-06
+Mart'ın 3'ü ile Nisan'ın 10'u arası yeşillik|N|2026-03-03..2026-04-10/H
+3 mart ile 10 nisan arasındaki yeşillik|N|2026-03-03..2026-04-10
+3 mart 10 nisan 2025 arasındaki yeşillik|N|2025-03-03..2025-04-10
+3 aralık ile 10 ocak arası yeşillik|N|2025-12-03..2026-01-10
+15 kasım 2025 ile 15 ocak arası su|S|2025-11-15..2026-01-15
+15 ağustos 1 temmuz 2025 arası su|S|H
+01.05-30.05.2025 ndvi|N|2025-05-01..2025-05-30/H
+1.5.2025-30.5.2025 ndvi|N|2025-05-01..2025-05-30
+05.2025-08.2025 ndvi|N|2025-05..2025-08/H
+13.13.2025 ndvi|N|H
+2025.06.15 ndvi|N|2025-06-15/H
+20250615 ndvi|N|2025-06-15/H
+geçen yıl 15 haziranda yeşillik|N|2025-06-15
+geçen yıl haziran ile ağustos arası yeşillik|N|2025-06..2025-08
+geçen sene mayıstan eylüle kadar yeşillik|N|2025-05..2025-09
+geçen yılın haziran-eylül ayları arası su|S|2025-06..2025-09
+iki yaz önce yeşillik|N|2024-06..2024-08/2025-06..2025-08/H
+önceki yaz yeşillik|N|2025-06..2025-08/2026-06..2026-08/H
+bir önceki ay su|S|2026-11/H
+bir önceki yaz yeşillik|N|2025-06..2025-08/2026-06..2026-08/H
+önceki hafta yeşillik|N|2026-12-14..2026-12-20/2026-12-07..2026-12-13/H
+geçen ay ile bu ay arası yeşillik|N|2026-11-01..2026-12-25/H
+geçen aydan beri su|S|2026-11-01..2026-12-25/H
+geçen haftadan beri yanan yerler|B|2026-12-14..2026-12-25/H
+dünden beri su|S|2026-12-24..2026-12-25/H
+bu sabah yeşillik|N|2026-12-25/H
+sabah çekilen yeşillik|N|H/D30
+mayıstan bugüne yeşillik|N|2026-05-01..2026-12-25/H
+1 mayıstan bugüne yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan bu güne yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan şimdiye yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan günümüze yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan buyana yeşillik|N|2026-05-01..2026-12-25/H
+temmuz 2026'dan bu yana yanan yerler|B|2026-07-01..2026-12-25/H
+geçen yazdan bu yana göl|S|H/2026-06-01..2026-12-25
+geçen aydan bu yana yeşillik|N|H/2026-11-01..2026-12-25
+geçen haftadan bu yana su|S|H/2026-12-14..2026-12-25
+2026'dan bu yana yeşillik|N|H/2026-01-01..2026-12-25
+2024'ten bu yana yeşillik|N|H
+2024'ten bugüne göl|S|H
+2024 ten bugune su|S|H
+2022'den bu yana yanan ormanlar|B|H
+ağustosun onunda yanan yer|B|2026-08-10/H
+temmuzun on beşinde yeşillik|N|2026-07-15/H
+haziranın yirmisinde su|S|2026-06-20/H
+haziranın 20sinde su|S|2026-06-20/H
+ağustosun yirmi beşinde yangın|B|2026-08-25/H
+temmuzun ikisinde tarla yeşil mi|N|2026-07-02/H
+mayısın sonlarına doğru yeşillik|N|H/2026-05
+mayıs boyunca yeşillik|N|2026-05
+temmuz dışında yeşillik 2025|N|H
+yaz dışında yeşillik 2025|N|H
+yaz haricinde su 2025|S|H
+2025'ten itibaren yeşillik|N|H/2025-01..2025-12
+mayıs 2026 dan itibaren yeşillik|N|2026-05-01..2026-12-25/H
+mayısa dek yeşillik|N|H
+mayısa değin yeşillik|N|H
+5 ve 10 haziran 2025 su|S|H
+5, 10 haziran 2025 su|S|H
+5 veya 10 haziran 2025 su|S|H
+5/6 haziran 2025 su|S|H/2025-06-05..2025-06-06
+temmuz ya da ağustos 2025 su|S|H
+temmuz veya ağustos 2025 su|S|H
+bir yıldır yeşillik|N|R365/H
+bir aydır yağmur yok yeşillik|N|H/R30
+iki haftadır yanan orman|B|H/R14
+10 gündür yanan yerler|B|H/R10
+aylardır kuruyan göl|S|H/D30
+yıllardır çekilen göl|S|H
+altı ayda yeşillik|N|R181/H
+üç ayda ne kadar yeşerdi|N|R90/H
+üç aylık yeşillik|N|R90/H
+3 aylık yeşillik|N|R90/H
+iki haftalık su haritası|S|R14/H
+6 aylık su haritası|S|R181/H
+altı aylık su haritası|S|R181/H
+bir haftalık yangın|B|R7/H
+on günlük yeşillik|N|R10/H
+bu mevsim yeşillik|N|2026-12/H
+geçen mevsim yeşillik|N|2026-09..2026-11/H
+bu dönem yeşillik|N|H/D30
+bu sezon ekinler|N|H/D30
+geçen sezon ekinler|N|H
+geçen çarşamba su|S|H/2026-12-23
+geçen gün yanan yer|B|H/D30
+dün akşam yanan yer|B|2026-12-24
+dün gece yanan yer|B|2026-12-24
+bu gece yanan yer|B|H/2026-12-25
+bu gün su|S|2026-12-25/H
+bu akşam göl|S|H/2026-12-25
+hasat döneminde ekinler|N|H
+ekim zamanı tarlam|n|H
+yaz tatilinde yeşillik|N|2026-06..2026-08/H
+noel zamanı yeşillik|N|H
+yılbaşında yeşillik|N|H
+cumhuriyet bayramında yeşillik|N|H/2026-10-29
+19 mayısta yeşillik|N|2026-05-19
+yazın başlarında su|S|H
+yazın sonuna doğru göl|S|H
+kışa girerken yeşillik|N|H
+yaza doğru yeşillik|N|H
+kış ortasında göl|S|H
+bu ay geçen sene su|S|2025-12/H
+geçen sene bu ay su|S|2025-12
+geçen senenin aynı ayında su|S|2025-12/H
+geçen yılın bu ayında su|S|2025-12/H
+geçen yıl bugün su|S|2025-12-25/H
+geçen sene bugün göl|S|2025-12-25/H
+geçen sene bu hafta göl|S|2025-12-22..2025-12-28/2025-12-25/H
+geçen yıl bu mevsimde göl|S|2025-12..2026-02/H
+geçen yılki bu zamanlar göl|S|2025-11-26..2025-12-25/H
+bıldır yeşillik|N|H/2025-01..2025-12
+öteki sene yanan yerler|B|H
+geçen sefer su|S|H/D30
+2 yıl evvel göl|S|H/2024-12-25/2024-01..2024-12
+beş ay evvel göl|S|H/2026-07
+yakında yanan yerler|B|H/D30
+yakın zamanda yanan yerler|B|H/D30
+ilk baharda ekinler|N|2026-03..2026-05/H
+son baharda ekinler|N|2026-09..2026-11/H
+ilk bahar 2025 yeşillik|N|2025-03..2025-05/H
+son bahar 2025 yeşillik|N|2025-09..2025-11/H
+2025 ilkyaz yeşillik|N|H/2025-03..2025-05
+kara kışta göl|S|2025-12..2026-02/H
+zemheri 2025 göl|S|H/2025-01..2025-12
+mahsul durumu haziran 2025|Nn|2025-06/H
+Hazirandaki ekinlerimi görmek istiyorum|N|2026-06
+gölümüz ağustosta|Sn|2026-08/H
+göletimiz ağustosta ne haldeydi|S|2026-08/H
+göletin suyu ağustos 2025|S|2025-08
+gölet ağustos 2025|S|2025-08/H
+havuz ağustos 2025|S|2025-08/H
+bataklık ağustos 2025|S|2025-08/H
+Kızılırmak ağustos 2025|S|2025-08/H
+Akdere köyü yeşillik ağustos 2025|N|2025-08
+Suşehri'nde yangın ağustos 2025|B|2025-08
+Su Şehri ağustos 2025 yangın|B|H/2025-08
+Göller bölgesinde yangın ağustos 2025|B|2025-08/H
+Yeşilova'da yangın temmuz 2025|B|2025-07
+Yeşil Vadi yangını temmuz 2025|B|H/2025-07
+Yanıklar köyü yeşillik temmuz 2025|N|H/2025-07
+Gölhisar yanan yerler temmuz 2025|B|2025-07
+Gölcük'te yanan orman temmuz 2025|B|2025-07
+Yazıköy'de yeşillik temmuz 2025|N|2025-07
+Kışla mahallesi yeşillik temmuz 2025|N|2025-07
+Güzelbahçe yangın temmuz 2025|B|2025-07
+Bahar mahallesi yeşillik temmuz 2025|N|H/2025-07
+Güzelyurt yeşillik temmuz 2025|N|2025-07
+Yazıhan ilçesi yeşillik mayıs 2025|N|2025-05
+Bahçe ilçesi yeşillik mayıs 2025|N|2025-05
+Karasu yeşillik mayıs 2025|N|2025-05
+Aksu ilçesinde yanan yer mayıs 2025|B|2025-05
+baharlık tarlam yeşerdi mi nisan 2026|nN|2026-04/H/=2026-04-01..2026-04-30
+yazlık ekin haziran 2025|N|2025-06
+kışlık buğday ekinleri mart 2026|N|2026-03
+kışlık ekinler nasıl|N|D30/H
+yazlık ekinler nasıl|N|D30/H
+yakılmış tarla temmuz 2025|B|2025-07/H
+yanmış tarla temmuz 2025|B|2025-07
+yanıp kül olan orman temmuz 2025|B|2025-07/H
+kül olan orman temmuz 2025|B|2025-07/H
+alevlerin geçtiği yer temmuz 2025|B|2025-07/H
+yangınlar temmuz 2025|B|2025-07
+yangınzede köyler temmuz 2025|B|2025-07
+su kaynakları temmuz 2025|S|2025-07
+suları çekilen göl temmuz 2025|S|2025-07
+suyumuz var mı barajda temmuz 2025|S|2025-07
+sular altında kalan tarla ocak 2026|S|2026-01
+seller nereyi bastı kasım 2025|S|2025-11
+sele kapılan tarla kasım 2025|S|2025-11/H
+selden zarar gören ekinler kasım 2025|S|H/2025-11
+yangından zarar gören ekinler ağustos 2025|B|H/2025-08
+yangından zarar gören tarla ağustos 2025|B|2025-08
+yeşermeyen yerler nisan 2026|nN|2026-04/H
+yeşillendirme çalışması nisan 2026|nN|2026-04/=2026-04-01..2026-04-30
+park ve bahçeler yeşillik nisan 2026|N|2026-04
+mart ayı içinde yeşillik|N|2026-03
+mart ayı içerisinde yeşillik|N|2026-03
+mart ayına ait yeşillik haritası|N|2026-03
+mart ayının yeşilliği|N|2026-03
+mart ayındaki yeşillik|N|2026-03
+martın yeşilliği|N|2026-03
+mart 2025 tarihli yeşillik|N|2025-03
+12.05.2025 tarihinde yeşillik|N|2025-05-12
+12.05.2025 tarihli ndvi|N|2025-05-12
+12.05.2025'te ndvi|N|2025-05-12
+12 mayıs 2025 pazartesi ndvi|N|2025-05-12/H
+12 mayıs pazartesi 2025 ndvi|N|2025-05-12/H
+12-05-2025 ile 20-05-2025 ndvi|N|2025-05-12..2025-05-20
+12.05.2025-20.05.2025 ndvi|N|2025-05-12..2025-05-20
+12-20 mayıs 2025 arası ndvi|N|2025-05-12..2025-05-20
+12 - 20 Mayıs arasında yeşillik|N|2026-05-12..2026-05-20
+mayısın 12'si ile 20'si arası yeşillik|N|2026-05-12..2026-05-20/H
+şubat ile nisan arasında ekin|N|2026-02..2026-04
+ekim ile ocak arası su|S|2025-10..2026-01
+ekimden ocağa kadar su|S|2025-10..2026-01/H
+kasımdan marta kadar yeşillik|N|2025-11..2026-03/H
+aralıktan şubata su|S|2025-12..2026-02/H
+haziran-ekim 2025|n|2025-06..2025-10/H
+haziran/temmuz 2025 yeşillik|N|2025-06..2025-07/H
+haziran, temmuz 2025 yeşillik|N|2025-06..2025-07/H
+Haziran 2025-Ağustos 2025 yeşillik|N|2025-06..2025-08
+Haziran 2025 ve Ağustos 2025 arası yeşillik|N|2025-06..2025-08/H
+haziran 2025 ile bugün arası su|S|H
+15 kasım ile bugün arası su|S|2026-11-15..2026-12-25/H
+yangın haritası hazırlar mısın ağustos 2025|B|2025-08
+su haritasını hazırla|S|D30
+bana yeşillik haritası hazırlar mısın|N|D30
+rapor hazırlıyorum temmuz 2025 yeşillik|N|2025-07
+kasımpatı tarlası yeşillik ekim 2025|N|2025-10
+marul tarlası yeşillik nisan 2025|N|2025-04
+eylül ayının yeşilliği lazım acil|N|2026-09
+son bir haftanın yeşilliği|N|R7
+son 7 gündeki yeşillik|N|R7
+son 6 aydaki yangınlar|B|R181
+son 6 aylık su|S|R181
+son 3 ayın su haritası|S|R90
+son 3 aydır yeşillik|N|R90/H
+son 1 aydır su|S|R30/H
+son bir yıldır yeşillik|N|R365/H
+son 2 haftada yeşillik|N|R14
+son 24 saat yanan yer|B|H/2026-12-25
+son dönem yeşillik|N|H/D30
+son görüntü yeşillik|N|H/D30
+tem 2025 yeşillik|N|2025-07/H
+ağu 2025 yangın|B|2025-08/H
+agu 2025 yangin|B|2025-08/H
+haz 2025 ndvi|N|2025-06/H
+eyl 2025 su|S|2025-09/H
+eki 2025 su|S|2025-10/H
+kas 2025 su|S|2025-11/H
+ara 2025 su|S|2025-12/H
+oca 2025 su|S|2025-01/H
+şub 2025 su|S|2025-02/H
+nis 2025 yeşillik|N|2025-04/H
+mar 2025 yeşillik|N|2025-03/H
+may 2025 yeşillik|N|2025-05/H
+15 ağu 2025 yangın|B|2025-08-15/H
+2025 tem yeşillik|N|2025-07/H
+tem-ağu 2025 yeşillik|N|2025-07..2025-08/H
+haz-ağu 2025 su|S|2025-06..2025-08/H
+2025 ramazanda yeşillik|N|H
+2025 ramazan ayında yeşillik|N|H
+2025 kurban bayramında su|S|H
+2025 hasat zamanı ekinler|N|H
+2025 hasadında ekinler|N|H
+2025 ekim zamanı tarla|Nn|H/2025-10
+2025 yangın mevsiminde yanan yerler|B|H/2025-01..2025-12
+2025 yağmur mevsiminde göl|S|H
+2025 tatilinde göl|S|H
+2025 yılbaşında göl|S|H/2025-01-01
+geçen yıl ramazanda yeşillik|N|H
+geçen yıl hasat zamanı ekinler|N|H
+geçen yıl bayramda göl|S|H
+geçen ay cuma günü su|S|H
+geçen hafta pazartesi su|S|2026-12-14/H
+geçen hafta cuma yanan yer|B|2026-12-18/H
+bu hafta salı yeşillik|N|2026-12-22/H
+geçen hafta içi su|S|H/2026-12-14..2026-12-18
+geçen hafta sonu su|S|2026-12-19..2026-12-20/H
+bu ay ortasında su|S|H
+geçen ay sonunda yeşillik|N|H
+geçen yazın ortasında yeşillik|N|H
+geçen yazın temmuzunda yeşillik|N|2026-07/2025-07/H
+geçen kış ocak ayında su|S|2026-01/H
+2025 yazında temmuz ayında yeşillik|N|2025-07/H
+geçen ağustosta yanan yer|B|2026-08/2025-08/H
+geçen temmuz yeşillik|N|2026-07/2025-07/H
+geçen aralık su|S|2025-12/H
+bu temmuz yeşillik|N|2026-07
+bu ağustosta yanan yerler|B|2026-08
+bu ocakta su|S|2026-01/H
+2025 ağustosundaki yangın|B|2025-08
+2025 ağustosunda yanan yer|B|2025-08
+2025 ocağında göl|S|2025-01
+2025 aralığında göl|S|2025-12
+2025'in ocağında göl|S|2025-01
+2025 kışındaki su|S|2024-12..2025-02
+2025'in kışında su|S|2024-12..2025-02
+2025'in yazında yeşillik|N|2025-06..2025-08
+2025'in sonbaharında yeşillik|N|2025-09..2025-11
+2025 sonbaharına ait yeşillik|N|2025-09..2025-11
+2025 yazına ait yeşillik|N|2025-06..2025-08/H
+2025 yazın yeşillik|N|2025-06..2025-08
+2025 temmuzlarında yeşillik|N|2025-07/H
+temmuzlarda yeşillik|N|H/2026-07
+yazlarda yeşillik|N|H
+yazları yeşillik|N|H
+her yaz yeşillik|N|H
+her temmuz yeşillik|N|H
+2025 temmuzuna ait yeşillik|N|2025-07
+2025 temmuzuna kadar yeşillik|N|H
+2025 temmuzdayken yeşillik|N|2025-07/H
+temmuzdayken yeşillik|N|2026-07/H
+temmuzdakı yeşillik|N|2026-07
+temmuzda ki yeşillik|N|2026-07
+temmuz da yeşillik|N|2026-07
+temmuz ayi yesillik|N|2026-07
+temmuz ayin da yesillik|N|2026-07/H
+2025 temmuz ayınd yeşillik|N|2025-07/H
+temmzu 2025 yeşillik|N|2025-07/H
+temmmuz 2025 yeşillik|N|2025-07/H
+tmmuz 2025 yeşillik|N|2025-07/H
+temmus 2025 yeşillik|N|2025-07/H
+ağutos 2025 yangın|B|2025-08/H
+austos 2025 yangın|B|2025-08/H
+ağostos 2025 yangın|B|2025-08/H
+haizran 2025 yangın|B|2025-06/H
+hazran 2025 yangın|B|2025-06/H
+eylğl 2025 su|S|2025-09/H
+elül 2025 su|S|2025-09/H
+ekm 2025 su|S|2025-10/H
+eikm 2025 su|S|2025-10/H
+mays 2025 su|S|2025-05/H
+myıs 2025 su|S|2025-05/H
+nsan 2025 su|S|2025-04/H
+nissan 2025 su|S|2025-04/H
+şbat 2025 su|S|2025-02/H
+şubbat 2025 su|S|2025-02/H
+ocka 2025 su|S|2025-01/H
+ock 2025 su|S|2025-01/H
+mrt 2025 su|S|2025-03/H
+matr 2025 su|S|2025-03/H
+aralk 2025 su|S|2025-12/H
+arlık 2025 su|S|2025-12/H
+kasm 2025 su|S|2025-11/H
+kasıım 2025 su|S|2025-11/H
+yaaz 2025 su|S|2025-06..2025-08/H
+yz 2025 su|S|2025-06..2025-08/H
+kşı 2025 su|S|2024-12..2025-02/H
+ilkbhar 2025 su|S|2025-03..2025-05/H
+ilk bhar 2025 su|S|2025-03..2025-05/H
+sonbhar 2025 su|S|2025-09..2025-11/H
+sobahar 2025 su|S|2025-09..2025-11/H
+yazin 2025 su|S|2025-06..2025-08
+kisin 2025 su|S|2024-12..2025-02
+2025 yazıda su|S|2025-06..2025-08/H
+2025 kşında su|S|2024-12..2025-02/H
+gecen hfta yeşillik|N|H/2026-12-14..2026-12-20
+geçn ay yeşillik|N|H/2026-11
+gçen ay yeşillik|N|H/2026-11
+geçem ay yeşillik|N|H/2026-11
+geçen yl yeşillik|N|H/2025-01..2025-12
+geçen haft yeşillik|N|H/2026-12-14..2026-12-20
+bugğn yeşillik|N|H/2026-12-25
+buğün yeşillik|N|H/2026-12-25
+sn 10 gün yeşillik|N|H/R10
+son on gün yeşillik|N|H/R10
+son 10 gn yeşillik|N|H/R10
+sin 3 ay yeşillik|N|H/R90
+geçen yıl temuz yeşillik|N|2025-07/H
+geçenyıl temmuz yeşillik|N|2025-07/H
+geçen ayın yeşilliği|N|2026-11
+geçen seneki temmuz yeşillik|N|2025-07/H
+geçen seneki yaz yeşillik|N|2025-06..2025-08/H
+geçen yılki ağustos yangını|B|2025-08/H
+geçen sene ki ağustos yangını|B|2025-08/H
+geçen senenin sonbaharı yeşillik|N|2025-09..2025-11/H
+geçen yıl ağustosun yangını|B|2025-08/H
+geçen yıl 7. ayda yeşillik|N|2025-07/H
+geçen yılın mayıs haziran aylarında yeşillik|N|2025-05..2025-06/H
+geçen yıl mayıs ayının 5'inde yeşillik|N|2025-05-05/H
+geçen yıl 5 mayıs ile 10 haziran arasında yeşillik|N|2025-05-05..2025-06-10
+geçen yıl kasım ile bu yıl mart arası su|S|2025-11..2026-03/H
+geçen yıl kasımdan bu yıl marta su|S|2025-11..2026-03/H
+geçen kıştan bu yaza su|S|H/2025-12..2026-08
+2025 yılının 8. ayı yangın|B|2025-08/H
+2025 ağustos 15 yangın|B|2025-08-15/H
+2025 yılı ağustosun 15'i yangın|B|2025-08-15/H
+2025 yılı 15 ağustos yangın|B|2025-08-15/H
+2025 15 ağustos yangın|B|2025-08-15/H
+2025 senesinde yanan yerler|B|2025-01..2025-12
+2025 senesinin ağustosunda yanan yerler|B|2025-08/H
+2025 yılı içinde yanan yerler|B|2025-01..2025-12
+2025 yılı yazında yanan yerler|B|2025-06..2025-08/H
+2025 yılının yazında yanan yerler|B|2025-06..2025-08/H
+2025 yılının yaz aylarında yanan yerler|B|2025-06..2025-08/H
+2025 yılı yaz ayları su|S|2025-06..2025-08/H
+2025 yaz dönemi su|S|2025-06..2025-08
+2025 yaz mevsimi su|S|2025-06..2025-08/H
+yaz mevsiminde su|S|2026-06..2026-08/H
+kış mevsiminde su|S|2025-12..2026-02/H
+2025 yılı kış mevsimi su|S|2024-12..2025-02/H
+kış 2025-26 su|S|2025-12..2026-02/H
+2025-26 kışı su|S|2025-12..2026-02/H
+2025 sonu 2026 başı kış su|S|H/2025-12..2026-02
+ocak 2026 kışı su|S|H/2026-01
+suyla kaplı tarlalar ocak 2026|S|2026-01/H
+suya gömülen tarla ocak 2026|S|2026-01/H
+tarlamı su bastı ocak 2026|S|2026-01
+tarlam sele gitti kasım 2025|S|2025-11/H
+tarlam yaktılar temmuz 2025|B|2025-07/H
+yakılan tarlalar temmuz 2025|B|2025-07/H
+küle dönen tarla temmuz 2025|B|2025-07/H
+tarladaki göletin durumu temmuz 2025|S|2025-07/H
+tarlamın yanındaki gölet temmuz 2025|S|2025-07/H
+tarlamın yanındaki dere temmuz 2025|SnN|2025-07/H/=2025-07-01..2025-07-31
+göle yakın yerler temmuz 2025|S|2025-07/H
+suya doymuş toprak mart 2025|S|2025-03/H
+barajın doluluğu mart 2025|S|2025-03
+orman yangını sonrası temmuz 2025|B|2025-07
+yangın sonrası durum ağustos 2025|B|2025-08
+yangın öncesi durum haziran 2025|B|2025-06/H
+sel sonrası kasım 2025 su|S|2025-11
+son yangın ağustos 2025|B|2025-08/H
+yangının ilk günü 5 ağustos 2025|B|2025-08-05/H
+orta köydeki yeşillik mayıs 2025|N|2025-05/H
+hafta hafta yeşillik mayıs 2025|N|H/2025-05
+son durum yeşillik|N|D30
+ortalama yeşillik mayıs 2025|N|2025-05
+en yeşil ay hangisi 2025|N|2025-01..2025-12/H
+15-07-2024 göl|S|2024-07-15
+15 07 2024 ndvi|N|2024-07-15/H
+5-6-2025 yeşillik|N|2025-06-05/H
+eylül ayına ait su haritası|S|2026-09
+sonbahara ait yeşillik haritası|N|2026-09..2026-11
+kışa ait su haritası|S|2025-12..2026-02
+2024 kışına ait su haritası|S|2023-12..2024-02/H
+2024 ilkbaharına ait bitki haritası|N|2024-03..2024-05
+2024 ağustosuna ait yangın haritası|B|2024-08
+2024 haziranına ait su haritası|S|2024-06
+2024 haziranından yeşillik|N|2024-06
+2025 yılına ait yeşillik haritası|N|2025-01..2025-12
+2025 yılının yeşilliği|N|2025-01..2025-12
+son üç aydaki yeşillik|N|R90
+son iki ayın su haritası|S|R60
+son altı ay yanan yerler|B|R181
+son on beş gün yeşillik|N|R15/H
+son bir hafta su|S|R7
+son dört hafta su|S|R28
+bir önceki yıl yeşillik|N|2025-01..2025-12/H
+2024 Kaş su haritası|S|2024-01..2024-12
+Mayıs ayında 3. parselde yeşillik|N|2026-05
+1/1/2024 su|S|2024-01-01
+2024/06/15 su|S|2024-06-15
+2024'ün ilk üç ayı için NDVI çıkar|N|2024-01..2024-03
+2024'ün ilk yarısı için NBR üret|B|2024-01..2024-06
+2024 son yarısı NDVI ortalaması|N|2024-07..2024-12
+NDVI 2024'ün 2. çeyreği|N|2024-04..2024-06
+NDVI since September 2026|N|2026-09-01..2026-12-25
+Haziran 2024 dışında NDVI|N|H
+temmuzdan yeşillik|N|H
+bizim tarlalar geçen yaz yeşil miydi|N|2026-06-01..2026-08-31
+gecen yaz tarlalar ne kadar yesildi goster|N|2026-06-01..2026-08-31
+bu sene temmuzda ekinler nasıldı|Nn|2026-07-01..2026-07-31
+barajda su var mı şu an|S|D30/H
+baraj gölü ağustosta ne kadar çekilmiş|S|2026-08-01..2026-08-31
+barajın suyu geçen ay ne haldeydi|S|2026-11-01..2026-11-30
+gölün suyu 2023 ağustosunda ne kadardı|S|2023-08-01..2023-08-31
+golun suyu 2023 agustosunda ne kadardi|S|2023-08-01..2023-08-31
+2024 yazında yanan yerleri göster|B|2024-06-01..2024-08-31
+geçen sene yanan orman nerde|B|2025-01-01..2025-12-31
+gecen sene agustosta yanan yerleri goster hele|B|2025-08-01..2025-08-31
+Köyün üstündeki orman yangını temmuz 2025|B|2025-07-01..2025-07-31
+bu bahar otlak yeşermiş mi|N|2026-03-01..2026-05-31
+mera bu ilkbaharda nasıldı|Nn|2026-03-01..2026-05-31
+arılarım için çiçek var mı nisan mayıs arası|Nn|2026-04-01..2026-05-31
+nisan ile mayıs arasında yeşillik|N|2026-04-01..2026-05-31
+nisandan hazirana kadar yeşilliği göster|N|2026-04-01..2026-06-30/2026-04-01..2026-06-01/2026-04-01..2026-05-31
+mart ayından bu yana yeşillik|N|2026-03-01..2026-12-25
+eylülden beri göldeki su|S|2026-09-01..2026-12-25
+eylulden beri goldeki su nasil|S|2026-09-01..2026-12-25
+son yarım yılda barajdaki su|S|2026-06-25..2026-12-25/H
+geçen hafta buğday tarlası yeşil mi|N|2026-12-14..2026-12-20/2026-12-18..2026-12-25
+bu hafta su|S|2026-12-21..2026-12-25
+bu ay yeşillik nasıl|N|2026-12-01..2026-12-25
+dün su nasıldı|S|2026-12-24/H
+bugün tarlam yeşil mi|N|2026-12-25/H/D30
+evvelki sene yazın yeşillik|N|2024-06-01..2024-08-31/H
+evvelsi yıl haziranda göl suyu|S|2024-06-01..2024-06-30/H
+önceki sene ağustosta yangın yeri|B|2025-08-01..2025-08-31/2024-08-01..2024-08-31/H
+iki sene önce yazın yanan yer|B|2024-06-01..2024-08-31
+2 yıl önce ağustos ayında yeşillik|N|2024-08-01..2024-08-31
+üç sene evvel temmuzda su var mıydı|S|2023-07-01..2023-07-31/H
+bıldır yazın yeşillik nasıldı|N|2025-06-01..2025-08-31/H
+bildir temmuzda sular nasıldı|S|2025-07-01..2025-07-31/H
+geçen kış gölde su var mıydı|S|2025-12-01..2026-02-28
+kışın baraj doldu mu|S|2026-12-01..2026-12-25/2025-12-01..2026-02-28
+2025 kışında baraj suyu|S|2024-12-01..2025-02-28
+2024 kışı yeşillik|N|2023-12-01..2024-02-29
+güzün mera yeşerdi mi|N|2026-09-01..2026-11-30
+sonbaharda zeytinlikler yeşil miydi|N|2026-09-01..2026-11-30
+geçen güz sular ne kadardı|S|2026-09-01..2026-11-30/2025-09-01..2025-11-30/H
+2022 ilkbaharında yeşillik|N|2022-03-01..2022-05-31
+2022 baharı otlaklar yeşil mi|N|2022-03-01..2022-05-31
+2021 yazında yanan orman|B|H
+2021 ağustosta Marmaris yangını|B|H
+2019 yangını göster|B|H
+gelecek ay su olacak mı|S|H
+önümüzdeki yaz yeşillik|N|H
+seneye tarla nasıl olur|Nn|H
+yarın su var mı|S|H
+2027 yazı yeşillik|N|H
+Allah rızası için şu bizim köyün merasını temmuz ayında bir gösteriver|Nn|2026-07-01..2026-07-31
+selamün aleyküm ben Ahmet Akseki'den, bizim oralarda geçen ağustos çıkan yangının izini görmek istiyorum|B|2026-08-01..2026-08-31
+hocam merhaba kolay gelsin 2023 temmuz ağustos aylarında gölümüzde ne kadar su kalmış acaba bakabilir misiniz|S|2023-07-01..2023-08-31
+muhtar olarak soruyorum köyümüzün ormanı 2022 haziranında yandı, yanan alanı görebilir miyiz|B|2022-06-01..2022-06-30
+Mrb, tarlamı 15 mayıs ile 15 haziran arası yeşil mi diye bakıcam|N|2026-05-15..2026-06-15
+15 mayistan 15 hazirana kadar tarla yesilligi|N|2026-05-15..2026-06-15
+1 nisan 30 nisan yeşillik|N|2026-04-01..2026-04-30
+1-15 ağustos yangın izi|B|2026-08-01..2026-08-15
+1-15 ağustos 2024 yanan yerler|B|2024-08-01..2024-08-15
+10 temmuzdan 20 temmuza su|S|2026-07-10..2026-07-20
+01.07.2025 - 31.07.2025 yeşillik|N|2025-07-01..2025-07-31
+1.7.2025 ile 31.7.2025 arası su|S|2025-07-01..2025-07-31
+01/07/2025 31/07/2025 yangın|B|2025-07-01..2025-07-31
+2025-07-01 2025-07-31 ndvi|N|2025-07-01..2025-07-31
+5 ağustos 2025ten sonra yanan yerler|B|2025-08-05..2025-12-31/2025-08-05..2026-08-05/H/2025-08-05..2026-12-25
+5 agustosdan sonra yanan yer|B|2026-08-05..2026-12-25/H
+yangın 28 temmuzda çıktı, sonrasını göster|B|H/2026-07-28..2026-12-25/2026-07-28
+hasat zamanı tarla yeşil miydi|N|H/D30
+ekim ayında ektiğimiz buğday çıkmış mı|Nn|2026-10-01..2026-10-31
+ekimde yeşillik|N|2026-10-01..2026-10-31
+ekim yaptığım tarla yeşerdi mi|N|D30/H
+tarlayı ekim sonunda sürdük yeşerdi mi|N|2026-10-21..2026-10-31/2026-10-01..2026-10-31/H/2026-10-16..2026-10-31
+mart sonunda yeşillik|N|2026-03-21..2026-03-31/2026-03-15..2026-03-31/H
+temmuz başında su var mıydı|S|2026-07-01..2026-07-10/2026-07-01..2026-07-15/H
+ağustos ortasında göl|S|2026-08-11..2026-08-20/2026-08-10..2026-08-20/H
+haziranın ilk haftası yeşillik|N|2026-06-01..2026-06-07/H
+haziranın ilk yarısında yeşillik|N|2026-06-01..2026-06-15/H
+temmuzun son haftası yanan yerler|B|2026-07-25..2026-07-31/H
+yaz başında ekinler yeşil miydi|N|2026-06-01..2026-06-30/H/2026-06-01..2026-06-10
+yaz sonunda gölet kurudu mu|S|2026-08-01..2026-08-31/H
+yaz boyunca gölette su kaldı mı|S|2026-06-01..2026-08-31
+bütün yaz yeşillik|N|2026-06-01..2026-08-31
+tüm sene su|S|2026-01-01..2026-12-25/H/D30
+bu sene yeşillik nasıl|N|2026-01-01..2026-12-25
+bu yıl yanan yerler|B|2026-01-01..2026-12-25
+geçen yıl yeşillik|N|2025-01-01..2025-12-31
+2024 yılında su|S|2024-01-01..2024-12-31
+2024te su nasıldı|S|2024-01-01..2024-12-31
+2023 de yeşillik|N|2023-01-01..2023-12-31
+2022den beri su çekildi mi|S|H
+iki yıldır yeşillik azaldı mı|N|H
+son bir yıl yeşillik|N|2025-12-25..2026-12-25/2025-12-26..2026-12-25
+son 1 senede yanan yerler|B|2025-12-25..2026-12-25/2025-12-26..2026-12-25
+son beş yıl su|S|H
+2023 ve 2024 yazı yeşillik|N|H
+2023 yazıyla 2024 yazını kıyasla su|S|H
+geçen yaz ile bu yaz farkı yeşillik|N|H
+temmuz ve ağustosta su|S|2026-07-01..2026-08-31
+temmuz agustos yangin|B|2026-07-01..2026-08-31
+haziran temmuz ağustos yeşillik|N|2026-06-01..2026-08-31
+6. ay ile 8. ay arası su|S|2026-06-01..2026-08-31/H
+7. ayda yeşillik|N|2026-07-01..2026-07-31/H
+8. ayın 10undan 20sine yangın|B|2026-08-10..2026-08-20/H
+7nci ayda su nasıldı|S|2026-07-01..2026-07-31/H
+2025in 8. ayında yanan yer|B|2025-08-01..2025-08-31/H
+temmzuda yeşillik|N|2026-07-01..2026-07-31/H
+agustsos ayında su|S|2026-08-01..2026-08-31/H
+hazıranda yesıllık|N|2026-06-01..2026-06-30
+eylulde yesilik|N|2026-09-01..2026-09-30
+yeşilik nasıl nisanda|N|2026-04-01..2026-04-30
+yeşllik mayısta|Nn|2026-05-01..2026-05-31/H
+yesıllik gecen aydan|N|2026-11-01..2026-11-30/2026-11-01..2026-12-25/H
+yaniklar nerde agustosta|B|2026-08-01..2026-08-31
+YANGIN YERİ AĞUSTOS 2025|B|2025-08-01..2025-08-31
+GEÇEN YAZ SU NASILDI|S|2026-06-01..2026-08-31
+GECEN YIL YESILLIK|N|2025-01-01..2025-12-31
+KASIM AYINDA YEŞİLLİK|N|2026-11-01..2026-11-30
+Şubatta su bastı mı tarlayı|S|2026-02-01..2026-02-28
+subatta tarlayi su basti mi|S|2026-02-01..2026-02-28
+ocak ayında sel oldu, su kalan yerler neresi|S|2026-01-01..2026-01-31
+aralıkta yeşillik|N|2026-12-01..2026-12-25/2025-12-01..2025-12-31
+aralık 2025 su|S|2025-12-01..2025-12-31
+Kasım ayından beri gölet doluyor mu|S|2026-11-01..2026-12-25
+bayramda yeşillik nasıldı|N|H/D30
+ramazanda su|S|H/D30
+kurban bayramından beri yeşillik|N|H
+hıdrellezde çayır yeşil miydi|N|H/D30
+gün dönümünden beri yeşillik|N|H/D30
+arı kovanlarını koyduğum yayla haziranda yeşil mi|N|2026-06-01..2026-06-30
+çam balı için ağustostan ekime kadar orman|Nn|2026-08-01..2026-10-31/2026-08-01..2026-10-01/2026-08-01..2026-09-30
+ayçiçeği tarlası temmuz sonuna kadar yeşil miydi|N|H/2026-07-01..2026-07-31
+Eğirdir gölünde su çekilmesi 2022 ağustos|S|2022-08-01..2022-08-31
+Manyas gölünde balık yok, su azaldı mı bu yaz|S|2026-06-01..2026-08-31
+Karabağlar'da yangın izi 2022 yazı|B|2022-06-01..2022-08-31
+Manavgatta gecen yıl yanan yerler|B|2025-01-01..2025-12-31
+Datça yangını temmuz 2022|B|2022-07-01..2022-07-31
+Ağrı'da mayıs ayında yeşillik|N|2026-05-01..2026-05-31
+Ocaklar köyü yeşillik temmuz|N|2026-07-01..2026-07-31
+Ocaklı köyünde ağustosta su|S|2026-08-01..2026-08-31
+Yazıköy'de yeşillik 2025 mayıs|N|2025-05-01..2025-05-31
+Yazır köyü nisan yeşillik|N|2026-04-01..2026-04-30
+Güzelyurt'ta martta yeşillik|N|2026-03-01..2026-03-31
+Güzelköy su durumu temmuz|S|2026-07-01..2026-07-31
+Kışla mevkii yeşillik mayıs|N|2026-05-01..2026-05-31
+Baharlar köyü haziran yeşillik|N|2026-06-01..2026-06-30
+Eylül teyzenin tarlası yeşil mi|N|H/D30/2026-09-01..2026-09-30
+Karasu'da temmuzda yeşillik|N|2026-07-01..2026-07-31
+Susurluk'ta nisanda ekinler yeşil mi|N|2026-04-01..2026-04-30
+Sultansuyu barajı mayıs|S|2026-05-01..2026-05-31
+Yeşilova'da göl suyu ağustos 2024|S|2024-08-01..2024-08-31
+Yeşilköy'de yangın izi ağustos|B|2026-08-01..2026-08-31
+Yanıklar köyünde yeşillik temmuz|N|2026-07-01..2026-07-31/H
+Gölbaşı'nda haziranda yeşillik|N|2026-06-01..2026-06-30
+Göller bölgesi su 2025 yaz|S|2025-06-01..2025-08-31
+dere yatağı kurudu mu ağustosta|S|2026-08-01..2026-08-31
+kuraklık var mı bu yaz|NSn|2026-06-01..2026-08-31/H
+tarlam kurudu mu temmuzda|NSn|2026-07-01..2026-07-31/H
+ekinler sarardı mı haziranda|Nn|2026-06-01..2026-06-30
+otlar ne zaman kurudu|Nn|D30/H/H
+hayvanlara ot var mı yaylada ağustosta|Nn|2026-08-01..2026-08-31
+yaylada ot var mı|Nn|D30/H
+pamuk tarlasına su verdik temmuzda yeşerdi mi|NS|2026-07-01..2026-07-31/H
+sulama yaptığım tarla yeşil mi ağustosta|N|2026-08-01..2026-08-31/H
+suladığım bahçe haziranda yeşil miydi|N|2026-06-01..2026-06-30
+su basan tarlalar martta|S|2026-03-01..2026-03-31
+yanan ormanın yeşerip yeşermediğini göster 2025 yazı|NB|2025-06-01..2025-08-31/H
+yanan yer yeşerdi mi bu bahar|NB|2026-03-01..2026-05-31/H
+hem su hem yeşillik göster temmuz|N|H/H
+anız yakılan tarlalar temmuzda|B|2026-07-01..2026-07-31
+anız yangını eylül 2025|B|2025-09-01..2025-09-30
+yanmış mı bizim orman ağustosta|B|2026-08-01..2026-08-31
+kül olan yerler geçen ağustos|B|2026-08-01..2026-08-31
+yanık orman 2023 ağustos|B|2023-08-01..2023-08-31
+yangin cikan yer gecen hafta|B|2026-12-14..2026-12-20/2026-12-18..2026-12-25
+göster|n|D30/H
+tarlamı göster|Nn|D30/H
+yeşillik|N|D30
+su|S|D30
+yangın|B|D30
+suyu göster|S|D30
+en yeşil yerler nere geçen mayıs|N|2026-05-01..2026-05-31
+mayısın 5inden 25ine yeşillik|N|2026-05-05..2026-05-25/H
+mayısın 5'i ile 25'i arasında yeşillik|N|2026-05-05..2026-05-25/H
+5 mayısla 25 mayıs arası yeşillik|N|2026-05-05..2026-05-25
+5 mayıs 25 haziran 2025 arasında yeşillik|N|2025-05-05..2025-06-25
+kasım 2024 ten mart 2025 e kadar su|S|2024-11-01..2025-03-31/2024-11-01..2025-03-01/2024-11-01..2025-02-28
+kasımdan marta kadar su|S|2025-11-01..2026-03-31/2025-11-01..2026-02-28/2025-11-01..2026-03-01
+ekimden bugüne yeşillik|N|2026-10-01..2026-12-25
+ekimden şimdiye kadar yeşillik|N|2026-10-01..2026-12-25
+temmuz ayından beridir yeşillik|N|2026-07-01..2026-12-25
+yazdan beri su çekildi mi|S|2026-06-01..2026-12-25/2026-08-31..2026-12-25/2026-09-01..2026-12-25
+yazdan bu yana yanan yerler|B|2026-06-01..2026-12-25/2026-08-31..2026-12-25/2026-09-01..2026-12-25
+geçen yazdan beri yeşillik|N|2026-06-01..2026-12-25/2026-08-31..2026-12-25/2026-09-01..2026-12-25
+20 kasımdan beri yeşillik|N|2026-11-20..2026-12-25
+bir ay önce yeşillik nasıldı|N|2026-11-01..2026-11-30/H/2026-11-25/2026-11-10..2026-12-10
+3 ay önce su|S|2026-09-01..2026-09-30/H/2026-09-25
+geçen iki ay su|S|2026-10-25..2026-12-25/2026-10-01..2026-11-30/H
+geçtiğimiz yaz yeşillik|N|2026-06-01..2026-08-31
+geçtiğimiz ay su|S|2026-11-01..2026-11-30
+geçtiğimiz sene temmuzda yeşillik|N|2025-07-01..2025-07-31
+geçen seneki ağustos yangını|B|2025-08-01..2025-08-31
+geçen seneki yazın yeşillik|N|2025-06-01..2025-08-31
+geçen senenin baharında yeşillik|N|2025-03-01..2025-05-31
+bu senenin baharında yeşillik|N|2026-03-01..2026-05-31
+bu yılın temmuzunda su|S|2026-07-01..2026-07-31
+bu yaz geçen yaza göre daha mı yeşildi|N|H/2026-06-01..2026-08-31
+geçenlerde yanan yer|B|H/D30
+demin yanan yer neresi|B|H/D30
+şimdi göl ne durumda|S|D30/H
+şu günlerde yeşillik|N|D30/H
+bu aralar yeşillik nasıl|N|D30/H
+bu aralar su var mı gölette|S|D30/H
+şu aralar göl suyu|S|D30/H
+iki ay aralıkla su göster|S|H/D30
+adımı yaz Mehmet, tarla yeşil mi|N|D30/H
+15 temmuzda yeşillik nasıldı|N|2026-07-15/H/2026-07-01..2026-07-31
+15 temmuz 2025 su|S|2025-07-15/H
+30 ağustosta yanan yer|B|2026-08-30/H
+31 haziran su|S|H
+31 nisandan 15 mayısa yeşillik|N|H
+ağustostan temmuza su|S|H/2025-08-01..2026-07-31/2025-08-01..2026-07-01/2025-08-01..2026-06-30
+50 dönüm tarlam var mayısta yeşil mi|N|2026-05-01..2026-05-31
+3 parsel tarla temmuzda yeşil mi|N|2026-07-01..2026-07-31
+200 kovan arım var nisanda çiçek açmış mı|Nn|2026-04-01..2026-04-30
+2 göl var bizde ağustosta su kalmış mı|S|2026-08-01..2026-08-31
+100 metre çekilmiş göl temmuzda|S|2026-07-01..2026-07-31
+show me the vegetation last summer|N|2026-06-01..2026-08-31/H
+water in the lake august 2024|S|2024-08-01..2024-08-31/H
+burned area july 2025|B|2025-07-01..2025-07-31/H
+ndwi since march|S|2026-03-01..2026-12-25/H
+ndvi from may to july 2025|N|2025-05-01..2025-07-31/H
+emmi bizim göletin suyu ağustosta iyice çekildiydi bi baksana|S|2026-08-01..2026-08-31
+hele bi bak bakem bizim yamaç mayısda yeşermiş mi|N|2026-05-01..2026-05-31
+gardaş geçen yaz yanan yerlere bakıver|B|2026-06-01..2026-08-31
+geçen yazın yanan yerler|B|2026-06-01..2026-08-31
+gecen yazin su|S|2026-06-01..2026-08-31
+geçen baharda çayırlar|Nn|2026-03-01..2026-05-31
+gegen yaz yeşillik|N|2026-06-01..2026-08-31/H
+geçn yaz su|S|2026-06-01..2026-08-31/H
+geçen senee yazın su nasıldı|S|2025-06-01..2025-08-31/H
+geçensene yazın su nasıldı|S|2025-06-01..2025-08-31/H
+busene temmuzda yeşillik|N|2026-07-01..2026-07-31/H
+yazın ortasında göl|S|2026-07-01..2026-07-31/H
+geçen ayın 15inden beri yeşillik|N|2026-11-15..2026-12-25/H
+ayın 1inden beri su|S|2026-12-01..2026-12-25/H
+geçen ayın başında su|S|H/2026-11-01..2026-11-10
+yılın başından beri su|S|2026-01-01..2026-12-25/H
+2025 yılbaşından haziranına kadar yeşillik|N|2025-01-01..2025-06-30/H/2025-01-01..2025-06-01/2025-01-01..2025-05-31
+2024 ilk altı ay su|S|2024-01-01..2024-06-30/H
+yılın ilk üç ayında yeşillik|N|2026-01-01..2026-03-31/H
+2025 son üç ay yeşillik|N|2025-10-01..2025-12-31/H
+fındık bahçem mayıs haziran 2023te yeşil miydi|N|2023-05-01..2023-06-30
+23 temmuzda yanan yer|B|2026-07-23/H
+23 yazında su|S|2023-06-01..2023-08-31/H
+temmuz 24 de su|S|H/2024-07-01..2024-07-31/2026-07-24
+2023'ün Mayıs'ı ile Eylül'ü arası yeşillik|N|2023-05-01..2023-09-30/H
+zeytinleri kasımda topladık, ekimde nasıldı yeşillik|N|2026-10-01..2026-10-31/H/2026-10-01..2026-11-30
+yağmur yağdı mı kasımda, göl doldu mu|S|2026-11-01..2026-11-30
+temmuzda değil ağustosta su|S|2026-08-01..2026-08-31/H
+su değil yeşillik göster mayısta|N|2026-05-01..2026-05-31/H
+yaz başından güz sonuna su|S|2026-06-01..2026-11-30/H
+ilkbahar ve yaz yeşillik|N|2026-03-01..2026-08-31/H
+bahardan yaza kadar yeşillik|N|2026-03-01..2026-08-31/2026-03-01..2026-06-01/2026-03-01..2026-05-31/H
+geçen kıştan beri su|S|2025-12-01..2026-12-25/2026-02-28..2026-12-25/2026-03-01..2026-12-25/H
+martın 15inden sonra yeşillik|N|2026-03-15..2026-12-25/H
+haziran öncesi yeşillik|N|H/2026-05-01..2026-05-31
+eylülden beridir su çekiliyor mu|S|2026-09-01..2026-12-25
+nisandan beridir yeşillik|N|2026-04-01..2026-12-25
+geçen yazdan beridir su nasıl|S|2026-06-01..2026-12-25/2026-08-31..2026-12-25/2026-09-01..2026-12-25/H
+hazirandan bu yanna su|S|2026-06-01..2026-12-25/H
+hazirandan beri de su çekildi|S|2026-06-01..2026-12-25
+agustostan berı yangın|B|2026-08-01..2026-12-25/H
+eylül ayından itibaren su|S|2026-09-01..2026-12-25
+eylülden itibaren yeşillik|N|2026-09-01..2026-12-25
+eylülden sonra su geldi mi|S|2026-09-01..2026-12-25/2026-10-01..2026-12-25/2026-09-30..2026-12-25/H
+temmuzdan bu tarafa yeşillik|N|2026-07-01..2026-12-25/H
+temmuzdan bugüne dek su|S|2026-07-01..2026-12-25
+temmuzdan günümüze yeşillik|N|2026-07-01..2026-12-25/H
+temmuzdan sonra yanan yerler|B|2026-07-01..2026-12-25/2026-08-01..2026-12-25/2026-07-31..2026-12-25/H
+ağustostan önce su|S|H
+temmuzda ve eylülde su|S|H
+temuzda yeşillik|N|2026-07-01..2026-07-31/H
+tammuzda su|S|2026-07-01..2026-07-31/H
+temmuzz da su|S|2026-07-01..2026-07-31/H
+hazıran da su|S|2026-06-01..2026-06-30
+haizranda su|S|2026-06-01..2026-06-30/H
+hazranda su|S|2026-06-01..2026-06-30/H
+agusdosda yangın|B|2026-08-01..2026-08-31/H
+ağusdosda su|S|2026-08-01..2026-08-31/H
+austosta su|S|2026-08-01..2026-08-31/H
+austos ayında yangın|B|2026-08-01..2026-08-31/H
+eylüde su|S|2026-09-01..2026-09-30/H
+eyülde yeşillik|N|2026-09-01..2026-09-30/H
+maysıda yeşillik|N|2026-05-01..2026-05-31/H
+mayısd yeşillik|N|2026-05-01..2026-05-31/H
+nisnda yeşillik|N|2026-04-01..2026-04-30/H
+martda su|S|2026-03-01..2026-03-31
+marrta su|S|2026-03-01..2026-03-31/H
+kasmda su|S|2026-11-01..2026-11-30/H
+ksaımda yeşillik|N|2026-11-01..2026-11-30/H
+oacakta su|S|2026-01-01..2026-01-31/H
+şubta su|S|2026-02-01..2026-02-28/H
+geçen yzaın su|S|2026-06-01..2026-08-31/H
+geçen sene yazn yeşillik|N|2025-06-01..2025-08-31/H
+ilbaharda yeşillik|N|2026-03-01..2026-05-31/H
+sonbahrda su|S|2026-09-01..2026-11-30/H
+ağustosda bizim göl|S|2026-08-01..2026-08-31
+ağustos'da bizim gölet kurumuş|S|2026-08-01..2026-08-31
+temmuzun içinde su|S|2026-07-01..2026-07-31
+temmuz ayı içerisinde yeşillik|N|2026-07-01..2026-07-31
+temmuz gibi su çekildi mi|S|2026-07-01..2026-07-31/H
+temmuza doğru yeşillik|N|H/2026-07-01..2026-07-31
+bana geçen yaz su nasılmış yaz|S|2026-06-01..2026-08-31/H
+bana yaz bakalım temmuzda su var mı|S|2026-07-01..2026-07-31/H
+yazıver bakalım göl ağustosta dolu mu|S|2026-08-01..2026-08-31
+3 inek otlatıyorum mayısta mera yeşil mi|N|2026-05-01..2026-05-31
+2 tarlam var temmuzda yeşil mi|N|2026-07-01..2026-07-31
+40 kovan koyacam nisanda yeşillik nasıldı|N|2026-04-01..2026-04-30
+12 dönüm bahçe haziranda yeşil mi|N|2026-06-01..2026-06-30
+2 gölet mayısta dolu mu|Sn|2026-05-01..2026-05-31
+2 tarla 1 bahçe yeşillik temmuzda|N|2026-07-01..2026-07-31
+2 tarla ağustosta yandı|B|2026-08-01..2026-08-31
+102 ada 5 parsel mayısta yeşil mi|N|2026-05-01..2026-05-31
+köyde 3 ev yandı ağustosta yanan yer|B|2026-08-01..2026-08-31
+100 dönüm yer yandı ağustosta|B|2026-08-01..2026-08-31
+yağmur sonrası göl doldu mu kasımda|S|2026-11-01..2026-11-30/H
+kasımda yağmur yağdı yeşillik oldu mu|N|2026-11-01..2026-11-30/H
+kar suyuyla göl doldu mu martta|S|2026-03-01..2026-03-31
+geçen mayısta çayırda ot boldu|Nn|2026-05-01..2026-05-31
+geçen eylülde baraj kurudu|S|2026-09-01..2026-09-30
+geçen aralıkta su|S|2025-12-01..2025-12-31
+geçen kasım yeşillik|N|2026-11-01..2026-11-30/2025-11-01..2025-11-30
+bu ocak ayında su|S|2026-01-01..2026-01-31
+bu ağustosta yangın|B|2026-08-01..2026-08-31
+gene ağustosta yanan yer 2024|B|2024-08-01..2024-08-31
+2024'ün yazında balıkçı barınağında su|S|2024-06-01..2024-08-31
+balık tutuyorum göl suyu temmuzda nasıldı|S|2026-07-01..2026-07-31
+ırmak ağustosta kurudu mu|S|2026-08-01..2026-08-31
+dereden su akıyor mu martta|S|2026-03-01..2026-03-31
+sazlık yandı mı eylülde|B|2026-09-01..2026-09-30
+tarlada anız yaktılar ağustosta|B|2026-08-01..2026-08-31
+yaktıkları yer temmuzda|B|2026-07-01..2026-07-31
+yangında giden yerler 2025 ağustos|B|2025-08-01..2025-08-31
+sular altında kalan tarla ocakta|S|2026-01-01..2026-01-31
+su altında kalan yerler şubat|S|2026-02-01..2026-02-28
+mısır tarlam yeşil mi ağustosta|N|2026-08-01..2026-08-31
+susuz kalan ekin yeşil mi temmuzda|NS|2026-07-01..2026-07-31/H
+iki sene evvelki yaz yeşillik|N|2024-06-01..2024-08-31/H
+2 sene önceki yangın yeri|B|2024-01-01..2024-12-31/H
+iki yıl evvel ağustosta su|S|2024-08-01..2024-08-31/H
+iki yıl önce su|S|2024-01-01..2024-12-31/H
+geçen seneden beri su|S|H/2025-12-25..2026-12-25
+geçen sene ekimden beri su|S|H
+geçen sene kasımdan beri yanan yer|B|H
+geçen sene ekimden bu seneye kadar yeşillik|N|H/2025-10-01..2025-12-31/2025-10-01..2026-01-01
+geçen sene nisandan haziran sonuna kadar yeşillik|N|2025-04-01..2025-06-30
+geçen sene mayıs ayının sonunda su|S|H/2025-05-21..2025-05-31/2025-05-15..2025-05-31
+nisandan temmuz ortasına kadar yeşillik|N|H/2026-04-01..2026-07-15
+hazirandan 15 ağustosa kadar su|S|H/2026-06-01..2026-08-15
+15 hazirandan ağustosa kadar su|S|H/2026-06-15..2026-08-31/2026-06-15..2026-08-01/2026-06-15..2026-07-31
+haziran 10 dan temmuz 20 ye su|S|2026-06-10..2026-07-20/H
+haziranın onundan temmuzun yirmisine su|S|2026-06-10..2026-07-20/H
+on beş mayıstan beri yeşillik|N|2026-05-15..2026-12-25/H
+on beş temmuz ile otuz temmuz arası yangın|B|2026-07-15..2026-07-30/H
+son bir buçuk ay su|S|H/2026-11-10..2026-12-25
+son bir iki ay yeşillik|N|H/2026-10-25..2026-12-25/2026-11-25..2026-12-25
+son 3 4 ay su|S|H
+son günlerde yanan yerler|B|H/D30
+son zamanlarda su|S|H/D30
+son yağmurdan beri su|S|H
+geçen cuma su|S|H/2026-12-18
+pazartesiden beri su|S|H/2026-12-21..2026-12-25
+cumartesi yanan yer|B|H/2026-12-19/D30
+geçen ay sonunda su|S|H/2026-11-20..2026-11-30
+ay başından beri su|S|H/2026-12-01..2026-12-25
+sene başından beri yeşillik|N|H/2026-01-01..2026-12-25
+sene başında yeşillik|N|H/2026-01-01..2026-01-31
+yaz ayında yeşillik|N|2026-06-01..2026-08-31
+yaz aylarında su çekiliyor mu|S|2026-06-01..2026-08-31
+2025 yaz ayları su|S|2025-06-01..2025-08-31
+kış aylarında su basıyor mu|S|2026-12-01..2026-12-25/2025-12-01..2026-02-28
+yaza girerken otlak yeşil mi|N|H/2026-06-01..2026-08-31
+bu kış su var mı|S|2026-12-01..2026-12-25
+yazdan kışa kadar su|S|H/2026-06-01..2026-12-25/2026-06-01..2026-12-01/2026-06-01..2026-11-30
+evvelki yaz su|S|2025-06-01..2025-08-31/H/2024-06-01..2024-08-31
+öbür sene yazın su|S|H
+bi önceki yaz yeşillik|N|H/2026-06-01..2026-08-31/2025-06-01..2025-08-31
+bir önceki sene temmuzda su|S|H/2025-07-01..2025-07-31
+önceki ay su|S|H/2026-11-01..2026-11-30/2026-10-01..2026-10-31
+ta geçen marttan beri yeşillik|N|2026-03-01..2026-12-25
+taaa mayıstan beri su çekiliyor|S|2026-05-01..2026-12-25/H
+baraj 2024 martında mı daha doluydu|S|2024-03-01..2024-03-31
+baraj martta dolu muydu 2024|S|2024-03-01..2024-03-31
+2023 yılının yazında gölün suyu|S|2023-06-01..2023-08-31
+2023 senesinde yazın yanan yerler|B|2023-06-01..2023-08-31
+temmuzda, 2023 senesi, yanan yerler|B|2023-07-01..2023-07-31
+temmuzda yeşillik, 2024 olsun|N|2024-07-01..2024-07-31
+2024 olsun, yeşillik|N|2024-01-01..2024-12-31
+2 bin 24 yazında su|S|H/2024-06-01..2024-08-31
+iki bin yirmi dörtte su|S|H/2024-01-01..2024-12-31
+iki bin yirmi beş yazında su|S|H/2025-06-01..2025-08-31
+temuzda barajda su var mıydı|S|2026-07-01..2026-07-31/H
+temuz ayında barajda su var mıydı|S|2026-07-01..2026-07-31/H
+2025 temuzda yanan yerler|B|2025-07-01..2025-07-31/H
+geçen sene temuzda yanan yerler|B|2025-07-01..2025-07-31/H
+geçen yıl agusdosda yanan yerler|B|2025-08-01..2025-08-31/H
+2024 agusdosta su|S|2024-08-01..2024-08-31/H
+ağutosta su|S|2026-08-01..2026-08-31/H
+ağusta yanan yer|B|2026-08-01..2026-08-31/H
+hazirnda yeşillik|N|2026-06-01..2026-06-30/H
+hazıranda|n|2026-06-01..2026-06-30/H
+eylulda su|S|2026-09-01..2026-09-30
+eylülde su varmıydı|S|2026-09-01..2026-09-30
+ekimda su|S|2026-10-01..2026-10-31
+ekmde su|S|2026-10-01..2026-10-31/H
+mayıs da su|S|2026-05-01..2026-05-31
+mayısta mı yeşildi tarlam|N|2026-05-01..2026-05-31
+myısta yeşillik|N|2026-05-01..2026-05-31/H
+mayısa yeşillik|N|2026-05-01..2026-05-31/H
+kasımda mı su çekildi|S|2026-11-01..2026-11-30
+kasında su|S|2026-11-01..2026-11-30/H
+kasım da yanan yerler|B|2026-11-01..2026-11-30
+nisada yeşillik|N|2026-04-01..2026-04-30/H
+mrtta su|S|2026-03-01..2026-03-31/H
+şubatda su|S|2026-02-01..2026-02-28
+şuatta su|S|2026-02-01..2026-02-28/H
+ocktan beri su|S|H
+temuzdan beri su|S|2026-07-01..2026-12-25/H
+temmuz ayından beridir göl çekiliyor|S|2026-07-01..2026-12-25/H
+ağustos ayından beridir yanan yer|B|2026-08-01..2026-12-25/H
+geçen aydan beridir su|S|2026-11-01..2026-12-25/H
+eylül ayından bu tarafa su|S|2026-09-01..2026-12-25/H
+eylülden bu yanı su|S|2026-09-01..2026-12-25/H
+mayıstan bugünlere yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan bu güne kadar yeşillik|N|2026-05-01..2026-12-25
+mayıstan bu zamana kadar yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan bu vakte kadar su|S|2026-05-01..2026-12-25/H
+mayıstan bu zamana yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan bu aya yeşillik|N|2026-05-01..2026-12-25/H/2026-05-01..2026-12-01
+mayıstan şu ana kadar yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan şu ana yeşillik|N|2026-05-01..2026-12-25/H
+mayıstan beriye su|S|2026-05-01..2026-12-25/H
+mayıstan bu yanaa su|S|2026-05-01..2026-12-25/H
+mayıstan ber su|S|2026-05-01..2026-12-25/H
+mayıstan sonrası yeşillik|N|2026-05-01..2026-12-25/H/2026-06-01..2026-12-25
+mayıstan önce su|S|H
+bana bir yaz, tarlam yeşil mi|N|D30/H
+cevabı buraya yaz, göl dolu mu|S|D30/H
+yaz bakalım yeşillik|N|D30/H
+ağustosta yanan yerler 2024|B|2024-08-01..2024-08-31
+temmuzda gölün suyu 2023|S|2023-07-01..2023-07-31
+yanan yerler ağustos ayı 2024|B|2024-08-01..2024-08-31
+yanan ormanlar yeşerdi mi bu bahar|N|2026-03-01..2026-05-31/H
+yanan yerler yeşillendi mi bu bahar|N|2026-03-01..2026-05-31/H
+yanan orman geri yeşermiş mi 2025 yazında|N|2025-06-01..2025-08-31/H
+balıkçıyım göl ağustosta ne kadardı|S|2026-08-01..2026-08-31
+balık tuttuğumuz göl ağustosta ne kadardı|S|2026-08-01..2026-08-31
+balık çiftliği göl suyu mayıs|S|2026-05-01..2026-05-31
+2 keçim var mayısta mera yeşil mi|N|2026-05-01..2026-05-31
+iki gündür su|S|2026-12-24..2026-12-25
+son yazda yeşillik|N|2026-06-01..2026-08-31/H
+son yaz su|S|2026-06-01..2026-08-31/H
+son ağustosta su|S|2026-08-01..2026-08-31/H
+geçen yaz başı yeşillik|N|H
+geçen yaz sonu yeşillik|N|H
+geçen haziran ayının başları su|S|H
+yaz boyu su|S|2026-06-01..2026-08-31
+geçen yıl boyunca su|S|2025-01-01..2025-12-31
+temmuzdan ağustosa yeşillik|N|2026-07-01..2026-08-31
+geçen sene temmuzdan ağustosa kadar yanan yerler|B|2025-07-01..2025-08-31
+geçen sene temmuzdan bu yana yanan yerler|B|H
+geçen kasımdan beri su|S|2026-11-01..2026-12-25/2025-11-01..2026-12-25/H
+kışın yağan yağmurla göl doldu mu|S|2025-12-01..2026-02-28/2026-12-01..2026-12-25/H
+dağda kar varken göl suyu martta|S|2026-03-01..2026-03-31
+01.06.2024 - 31.08.2024 tarihleri arasında NDVI haritası oluşturulması|Nn|2024-06-01..2024-08-31
+01.06.2024-31.08.2024 NDVI|Nn|2024-06-01..2024-08-31
+1.6.2024 ile 31.8.2024 arası ndvi|Nn|2024-06-01..2024-08-31
+01/06/2024 - 31/08/2024 dönemi NDWI haritası|S|2024-06-01..2024-08-31
+2024-06-01 / 2024-08-31 NDVI|Nn|2024-06-01..2024-08-31
+2024-06-01 - 2024-08-31 NDWI|S|2024-06-01..2024-08-31
+2024-06-01 to 2024-08-31 NDVI|Nn|2024-06-01..2024-08-31
+NDVI 2024-06-01:2024-08-31|Nn|2024-06-01..2024-08-31/H
+NBR, 15.07.2025–15.09.2025|B|2025-07-15..2025-09-15
+15 Temmuz 2025 – 15 Eylül 2025 tarihleri arasındaki yanmış alanların tespiti|B|2025-07-15..2025-09-15
+15 Temmuz - 15 Eylül 2025 yangın izi|B|2025-07-15..2025-09-15
+15 temmuzdan 15 eylül 2025e kadar yangın izi|B|2025-07-15..2025-09-15
+15 Temmuz 2025'ten 15 Eylül 2025'e kadar olan dönem için NBR|B|2025-07-15..2025-09-15
+15 Temmuz 2025 tarihinden 15 Eylül 2025 tarihine kadar yanan alan haritası|B|2025-07-15..2025-09-15
+Başlangıç tarihi: 01.03.2025, bitiş tarihi: 31.05.2025, indeks: NDVI|Nn|2025-03-01..2025-05-31
+başlangıç 01.03.2025 bitiş 31.05.2025 ndwi|S|2025-03-01..2025-05-31
+İndeks: NDWI Tarih: 05.04.2023 - 20.04.2023|S|2023-04-05..2023-04-20
+5-20 Nisan 2023 NDWI|S|2023-04-05..2023-04-20
+5 - 20 Nisan 2023 tarihleri arasında su yüzeyleri|S|2023-04-05..2023-04-20
+5 ile 20 Nisan 2023 arası su haritası|S|2023-04-05..2023-04-20
+Nisan 2023'ün 5'i ile 20'si arası su|S|2023-04-05..2023-04-20/H
+20.04.2023 tarihli NDWI|S|2023-04-20/H
+20 Nisan 2023 tarihine ait bitki örtüsü haritası|Nn|2023-04-20/H
+20 Nisan 2023 Perşembe günü yeşillik|Nn|2023-04-20/H
+2024 yılı Haziran, Temmuz ve Ağustos aylarına ait NDVI analizi|Nn|2024-06-01..2024-08-31
+Haziran-Ağustos 2024 NDVI|Nn|2024-06-01..2024-08-31
+2024 Haziran - Ağustos arası NDVI|Nn|2024-06-01..2024-08-31
+2024 yılının haziran ve ağustos ayları arasında NDVI|Nn|2024-06-01..2024-08-31
+haziran 2024 ile ağustos 2024 arası bitki örtüsü yoğunluğu|Nn|2024-06-01..2024-08-31
+Haziran 2024'ten Ağustos 2024'e kadar NDVI değişimi|Nn|2024-06-01..2024-08-31/H
+06/2024 - 08/2024 NDVI|Nn|2024-06-01..2024-08-31
+06.2024 NDVI|Nn|2024-06-01..2024-06-30
+2024/06 ndvi|Nn|2024-06-01..2024-06-30
+2024-06 NDWI haritası|S|2024-06-01..2024-06-30
+Kasım 2023 - Şubat 2024 NDWI|S|2023-11-01..2024-02-29
+Kasım 2023'ten Şubat 2024'e su alanları|S|2023-11-01..2024-02-29
+Aralık 2023 ile Ocak 2024 arasında baraj su seviyesi|S|2023-12-01..2024-01-31
+Ekim 2024 ayına ait NDVI verisi talep edilmektedir|Nn|2024-10-01..2024-10-31
+Belediyemiz sınırları içerisinde 2025 yılı Mayıs ayına ait yeşil alanların haritalanması hususunda gereğini arz ederim.|Nn|2025-05-01..2025-05-31
+İlgi yazı gereği, 2024 yılı yaz dönemi yeşil alan durumunun haritalandırılması rica olunur.|Nn|2024-06-01..2024-08-31
+Orman İşletme Müdürlüğümüz için 28 Temmuz 2023 - 10 Ağustos 2023 arası yangın sonrası hasar haritası|B|2023-07-28..2023-08-10
+Manavgat orman işletmesi 2025 yılı yangın sahalarının tespiti|B|2025-01-01..2025-12-31
+2025 yılı içerisinde yanan orman alanlarının belirlenmesi|B|2025-01-01..2025-12-31
+2023 yılına ait NDVI haritası|Nn|2023-01-01..2023-12-31
+2023 NDVI|Nn|2023-01-01..2023-12-31
+NDVI2023|Nn|2023-01-01..2023-12-31/H
+ndvi 2023 yılı ortalaması|Nn|2023-01-01..2023-12-31
+2022 yili ndwi analizi|S|2022-01-01..2022-12-31
+2026 yılı NDVI|Nn|2026-01-01..2026-12-25
+2022 yılının ilk çeyreğinde NDWI|S|2022-01-01..2022-03-31
+2024'ün ikinci çeyreği NDVI|Nn|2024-04-01..2024-06-30
+2024 3. çeyrek ndvi|Nn|2024-07-01..2024-09-30
+2024 Q3 NDVI|Nn|2024-07-01..2024-09-30/H
+2025 yılının son çeyreği su durumu|S|2025-10-01..2025-12-31
+2024 yılının ilk yarısı bitki örtüsü|Nn|2024-01-01..2024-06-30
+2024 yılının ikinci yarısında yeşillik|Nn|2024-07-01..2024-12-31
+2025'in ilk 6 ayı ndvi|Nn|2025-01-01..2025-06-30
+2025 yılının ilk altı ayında NDVI|Nn|2025-01-01..2025-06-30
+2025 yılı son 3 ayı NDWI|S|2025-10-01..2025-12-31/H
+Eylül 2025'in son haftası yangın izi|B|2025-09-24..2025-09-30/2025-09-22..2025-09-30/H
+Mayıs 2024 ortası yeşillik|Nn|2024-05-10..2024-05-20/2024-05-11..2024-05-20/H
+haziran 2025 başından temmuz 2025 sonuna kadar ndvi|Nn|2025-06-01..2025-07-31
+Haziran başı ile Temmuz ortası 2025 arası NDVI|Nn|2025-06-01..2025-07-15/H
+2024 sonbahar ndvi|Nn|2024-09-01..2024-11-30
+2024 sonbaharında bitki örtüsünün durumu|Nn|2024-09-01..2024-11-30
+Sonbahar 2023 NDWI|S|2023-09-01..2023-11-30
+2024 ilkbahar dönemi NDVI haritası|Nn|2024-03-01..2024-05-31
+ilkbahar 2024 ile yaz 2024 arası NDVI|Nn|2024-03-01..2024-08-31
+2024 kışı su yüzeyi|S|2023-12-01..2024-02-29
+2023-2024 kış dönemi NDWI|S|2023-12-01..2024-02-29
+2023/2024 kışı ndwi|S|2023-12-01..2024-02-29
+2023-24 kışında su alanları|S|2023-12-01..2024-02-29/H
+2025 yazı orman yangınları|B|2025-06-01..2025-08-31
+2025 yangın sezonu NBR|B|2025-01-01..2025-12-31/2025-06-01..2025-10-31/H
+2024 vejetasyon dönemi NDVI|Nn|2024-01-01..2024-12-31/2024-04-01..2024-10-31/H
+2023 yaz ayları NDWI|S|2023-06-01..2023-08-31
+kış aylarında su durumu|S|2025-12-01..2026-02-28/2026-12-01..2026-12-25
+son iki yıl ndvi|Nn|H
+son 5 yıllık NDVI değişimi|Nn|H
+geçtiğimiz ay NDVI|Nn|2026-11-01..2026-11-30/2026-11-25..2026-12-25
+geçen ayın su haritası|S|2026-11-01..2026-11-30
+geçen hafta ndvi|Nn|2026-12-14..2026-12-20/2026-12-18..2026-12-25
+geçen yılın temmuz ayı ndvi|Nn|2025-07-01..2025-07-31
+geçen yıl temmuzda yanan yerler|B|2025-07-01..2025-07-31
+geçen yıl yazın yeşillik|Nn|2025-06-01..2025-08-31
+geçtiğimiz yaz döneminde ormanda oluşan yangın hasarı|B|2026-06-01..2026-08-31
+önceki yıl NDVI|Nn|2025-01-01..2025-12-31/H
+evvelki yıl ndvi|Nn|2024-01-01..2024-12-31/H
+bu yıl NDVI|Nn|2026-01-01..2026-12-25
+bu yılın mart ayı ndwi|S|2026-03-01..2026-03-31
+bu ay su durumu|S|2026-12-01..2026-12-25
+içinde bulunduğumuz ay NDVI|Nn|2026-12-01..2026-12-25/H
+yıl başından bugüne NDVI|Nn|2026-01-01..2026-12-25
+yılbaşından bu yana yanan alanlar|B|2026-01-01..2026-12-25
+1 Eylül 2026'dan bugüne kadar NDVI|Nn|2026-09-01..2026-12-25
+1 Eylülden itibaren ndvi|Nn|2026-09-01..2026-12-25
+01.09.2026 tarihinden itibaren NDWI|S|2026-09-01..2026-12-25
+01.09.2026 tarihinden günümüze NDWI|S|2026-09-01..2026-12-25
+01.09.2026 - bugün NDWI|S|2026-09-01..2026-12-25
+Temmuz 2026'dan beri yangın izleri|B|2026-07-01..2026-12-25
+temmuzdan bu yana yanan alan|B|2026-07-01..2026-12-25
+geçen yazdan beri su kaybı|S|2026-06-01..2026-12-25/2026-08-31..2026-12-25
+2025 Mart'ından beri NDVI|Nn|H
+bugünkü NDVI|Nn|2026-12-25/H
+güncel ndvi haritası|Nn|D30/H
+en güncel uydu görüntüsünden NDWI|S|D30/H
+üç ay önceki NDVI|Nn|2026-09-01..2026-09-30/2026-09-25/H
+3 ay önce ile bugün arası ndvi|Nn|2026-09-25..2026-12-25/H
+iki hafta önce su durumu|S|2026-12-11/2026-12-07..2026-12-13/H
+NDVI haritası oluştur|Nn|D30
+Çalışma alanımın normalize edilmiş fark bitki örtüsü indeksi haritasını üret|Nn|D30
+Normalize Fark Su İndeksi|S|D30
+Normalize yanma oranı haritası|B|D30
+normalized burn ratio|B|D30
+bitki sağlığı analizi|Nn|D30
+Yanma şiddeti haritası|B|D30
+sulak alan sınırlarının belirlenmesi|S|D30
+göl yüzey alanı|S|D30
+Haziran 2024|Nn|2024-06-01..2024-06-30
+2024 yazı|Nn|2024-06-01..2024-08-31
+Temmuz 2025 haritası|Nn|2025-07-01..2025-07-31
+01.06.2024 - 30.06.2024|Nn|2024-06-01..2024-06-30
+2019 İzmir yangını NBR|B|H
+2021 Ağustos Manavgat yangını NBR|B|H
+2021 yılı NDVI|Nn|H
+Ocak 2020 - Haziran 2020 ndvi|Nn|H
+2022-2024 yılları arası NDVI|Nn|H
+2022 ile 2025 arasında yeşil alan değişimi|Nn|H
+2023-2025 NDVI|Nn|H
+01.01.2023 - 01.06.2025 NDWI|S|H
+Ocak 2027 NDVI|Nn|H
+2027 yazı su durumu|S|H
+15.12.2021 - 15.02.2022 NDWI|S|H/2022-01-01..2022-02-15
+31.08.2024 - 01.06.2024 NDVI|Nn|H/2024-06-01..2024-08-31
+31.02.2024 - 15.03.2024 NDVI|Nn|H
+30 Şubat 2025 NDVI|Nn|H
+31.06.2024 ndvi|Nn|H
+15.13.2024 ndvi|Nn|H
+2023 ve 2025 yazı NDVI karşılaştırması|Nn|H
+2023 yazı ile 2024 yazı arasındaki NDVI farkı|Nn|H
+Temmuz 2024 ve Temmuz 2025 NDVI karşılaştır|Nn|H
+Mayıs 2023 ve Eylül 2025 su|S|H
+NDVI ve NDWI haritası Haziran 2024|Nn|H
+2024 yazı hem yeşillik hem su|Nn|H
+NDBI 2024|Nn|H
+Haziran 2024 kentsel ısı adası haritası|Nn|H
+EVI haritası 2024 yazı|Nn|H
+SAVI haziran 2024|Nn|H
+dNBR haritası Ağustos 2025|B|H/2025-08-01..2025-08-31
+2024 agustos ayi bitki ortusu|Nn|2024-08-01..2024-08-31
+1 subat 2025 - 31 mart 2025 arasi su haritasi|S|2025-02-01..2025-03-31
+KASIM 2024 NDVI|Nn|2024-11-01..2024-11-30
+AĞUSTOS 2025 YANGIN İZİ|B|2025-08-01..2025-08-31
+HAZİRAN 2025 YEŞİLLİK HARİTASI|Nn|2025-06-01..2025-06-30
+ARALIK 2024 SU HARİTASI|S|2024-12-01..2024-12-31
+EYLUL 2024 NDWI|S|2024-09-01..2024-09-30
+haizran 2024 ndvi|Nn|2024-06-01..2024-06-30/H
+temuz 2025 yangin izi|B|2025-07-01..2025-07-31/H
+Agsutos 2025 nbr|B|2025-08-01..2025-08-31/H
+ndvı 2024 mayıs|Nn|2024-05-01..2024-05-31
+NDVİ 2024 Mayıs|Nn|2024-05-01..2024-05-31
+Tem 2025 - Eyl 2025 NBR|B|2025-07-01..2025-09-30/H
+15 Ağu 2025 - 30 Ağu 2025 NBR|B|2025-08-15..2025-08-30/H
+1Haziran2024-30Haziran2024 ndvi|Nn|2024-06-01..2024-06-30/H
+01.06.24 - 30.06.24 NDVI|Nn|2024-06-01..2024-06-30/H
+1.06.2024 den 30.06.2024 e kadar ndvi|Nn|2024-06-01..2024-06-30
+1 haz 2024 ndwi|S|2024-06-01/H
+haziran ayı ndvi|Nn|2026-06-01..2026-06-30
+Temmuz-Ağustos NDWI|S|2026-07-01..2026-08-31
+10 Ağustos - 5 Eylül arası yangın izi|B|2026-08-10..2026-09-05
+ağustosta çıkan yangın|B|2026-08-01..2026-08-31
+kasım ile ocak arası su|S|2025-11-01..2026-01-31
+Aralık ayı NDWI|S|2026-12-01..2026-12-25
+sonbahar ndvi|Nn|2026-09-01..2026-11-30
+28 Aralık NDVI|Nn|2025-12-28/H
+nisan sonu ndvi|Nn|2026-04-20..2026-04-30/2026-04-21..2026-04-30/H
+Bitirme tezim kapsamında Adana ili Seyhan ilçesinde 2024 yılı Temmuz ayı için NDVI haritası hazırlamam gerekiyor|Nn|2024-07-01..2024-07-31
+Uzaktan algılama dersi ödevi için Eylül 2023 dönemine ait Tuz Gölü su yüzeyi haritası lazım|S|2023-09-01..2023-09-30
+Yüksek lisans tezimde kullanmak üzere Burdur Gölü'nün 15 Mayıs 2024 ile 15 Haziran 2024 tarihleri arasındaki su sınırını çıkarmak istiyorum|S|2024-05-15..2024-06-15
+Seferihisar'da 2025 Temmuz ayında çıkan orman yangınının etkilediği alanı göster|B|2025-07-01..2025-07-31
+Çeşme Alaçatı bölgesinde 2-6 Temmuz 2025 tarihleri arasında yanan alan|B|2025-07-02..2025-07-06
+Karasu ilçesi Ağustos 2024 NDVI|Nn|2024-08-01..2024-08-31
+Akdeniz Bölgesi 2024 yazı bitki örtüsü|Nn|2024-06-01..2024-08-31
+Karasu 2024 bitki örtüsü|Nn|2024-01-01..2024-12-31
+Ocaklar köyü 2025 mayıs ndvi|Nn|2025-05-01..2025-05-31
+19 Mayıs ilçesi Haziran 2024 NDVI|Nn|2024-06-01..2024-06-30/H
+30 Ağustos Mahallesi parklarının yeşillik durumu 2025 yazı|Nn|2025-06-01..2025-08-31/H
+Yeşilırmak deltasında Haziran 2024 su alanları|S|2024-06-01..2024-06-30
+Yeşilköy 2024 haziran su|S|2024-06-01..2024-06-30
+Atatürk Barajı doluluk durumu Ekim 2025|S|2025-10-01..2025-10-31
+Çukurova'da pamuk ekili alanların Temmuz 2025 gelişim durumu|Nn|2025-07-01..2025-07-31
+Konya Ovasında buğday gelişimini izlemek için Nisan-Haziran 2025 NDVI|Nn|2025-04-01..2025-06-30
+Kuraklık izleme raporu için 2025 Temmuz-Eylül bitki örtüsü haritası|Nn|2025-07-01..2025-09-30
+Park ve Bahçeler Müdürlüğü için ağaçlandırma sahalarının Mayıs 2026 yeşillik durumu|Nn|2026-05-01..2026-05-31
+Zabıta ekibimizin 12.08.2025 günü bildirdiği yangının izi|B|2025-08-12/H
+10 hektarlık parselde 2024 haziran ayı ndvi|Nn|2024-06-01..2024-06-30
+1/25000 ölçekli pafta için Haziran 2024 NDVI|Nn|2024-06-01..2024-06-30
+10 m çözünürlükte Sentinel-2 ile Haziran 2024 NDVI|Nn|2024-06-01..2024-06-30
+Sentinel 2 L2A verisiyle 2024 yazı ndvi|Nn|2024-06-01..2024-08-31
+EPSG:32636 koordinat sisteminde Mayıs 2025 NDWI|S|2025-05-01..2025-05-31
+Bulutluluk %20'nin altında, Haziran 2024 NDVI|Nn|2024-06-01..2024-06-30
+bulut oranı %10 altında 01.07.2025-31.07.2025 NBR|B|2025-07-01..2025-07-31
+112 ada 5 parsel Mayıs 2025 NDVI|Nn|2025-05-01..2025-05-31
+NDVI (B8-B4)/(B8+B4) Haziran 2024|Nn|2024-06-01..2024-06-30
+yangın öncesi bitki örtüsü haziran 2025|B|H/2025-06-01..2025-06-30
+2024 yılı Haziran ayının 15'inden Temmuz ayının 15'ine kadar NDVI|Nn|2024-06-15..2024-07-15/H
+Haziran 15 2024 ile Temmuz 15 2024 arası NDVI|Nn|2024-06-15..2024-07-15/H
+Haziran ayının ilk iki haftası 2025 ndvi|Nn|2025-06-01..2025-06-14/H
+15 Haziran 2025 tarihinden sonra yanan yerler|B|2025-06-15..2026-06-15/H
+15 Ekim 2026 sonrası NDVI|Nn|2026-10-15..2026-12-25/H
+15 Haziran 2025 öncesi ndvi|Nn|H
+Haziran 2025 öncesi son 3 ay NDVI|Nn|2025-03-01..2025-05-31/H
+1 Haziran 2025 ten önceki 30 gün ndvi|Nn|2025-05-02..2025-06-01/H
+1 Haziran 2025'ten sonraki 45 gün NDVI|Nn|2025-06-01..2025-07-16/H
+15 Ağustos 2025 ± 10 gün NBR|B|2025-08-05..2025-08-25/H
+1 Temmuz 2025'ten itibaren 2 ay boyunca NBR|B|2025-07-01..2025-08-31/2025-07-01..2025-09-01/H
+Mart 2024 hariç 2024 ilkbahar NDVI|Nn|H/2024-04-01..2024-05-31
+2024'ün 6. ayı NDVI|Nn|2024-06-01..2024-06-30/H
+2024 yılı 6. ay ile 8. ay arası ndvi|Nn|2024-06-01..2024-08-31/H
+2024 6-8. aylar ndvi|Nn|2024-06-01..2024-08-31/H
+2024 yılının 25. haftası NDVI|Nn|2024-06-17..2024-06-23/H
+ramazan ayında ndvi 2025|Nn|H
+Kurban Bayramı haftası ndwi|S|H
+2025 su yılı NDWI|S|2024-10-01..2025-09-30/H/2025-01-01..2025-12-31
+2024 yaz sonu NDVI|Nn|2024-08-01..2024-08-31/2024-08-15..2024-08-31/2024-08-20..2024-08-31/2024-08-21..2024-08-31/H
+2024 yaz başı su|S|2024-06-01..2024-06-30/2024-06-01..2024-06-10/2024-06-01..2024-06-15/H
+iki bin yirmi dört yazı ndvi|Nn|2024-06-01..2024-08-31/H
+'24 Haziran NDVI|Nn|2024-06-01..2024-06-30/H/2026-06-24
+25 temmuz ndvi|Nn|2026-07-25/H
+Ağustos'25 yanan alan|B|2025-08-01..2025-08-31/H
+NDVI map for summer 2024|Nn|2024-06-01..2024-08-31
+Show me burned areas in August 2025|B|2025-08-01..2025-08-31
+water index from March 2024 to May 2024|S|2024-03-01..2024-05-31
+vegetation between 1 June 2024 and 31 August 2024|Nn|2024-06-01..2024-08-31
+NBR July 15, 2025 - September 15, 2025|B|2025-07-15..2025-09-15/H
+burn severity 2025|B|2025-01-01..2025-12-31
+last year vegetation|Nn|2025-01-01..2025-12-31
+winter 2024 water|S|2023-12-01..2024-02-29
+NDVI fall 2025|Nn|2025-09-01..2025-11-30/H
+ndvi of last week|Nn|2026-12-14..2026-12-20/2026-12-18..2026-12-25
+2024 Haziran ayının ikinci haftası NDVI|Nn|2024-06-08..2024-06-14/2024-06-10..2024-06-16/H
+Haziran 2024'ün son 10 günü NDVI|Nn|2024-06-21..2024-06-30/H
+Temmuz 2025 içinde son 10 gün NBR|B|2025-07-22..2025-07-31/H
+2024 yılı boyunca NDVI|Nn|2024-01-01..2024-12-31
+2024 yılı genelinde su yüzeyleri|S|2024-01-01..2024-12-31
+2024 yılı sonu itibarıyla NDVI|Nn|H/2024-12-01..2024-12-31
+2025 yılı başı NDWI|S|H/2025-01-01..2025-01-31
+2025 başından beri NDVI|Nn|H
+2026 başından itibaren NDVI|Nn|2026-01-01..2026-12-25/H
+Haziran 2026 itibarıyla NDVI|Nn|2026-06-01..2026-06-30/2026-06-01..2026-12-25/H
+31.08.2026 tarihi itibarıyla NDWI|S|2026-08-31/2026-08-31..2026-12-25/H
+Haziran 2026'ya kadar NDVI|Nn|H
+1 Haziran 2024'e kadar NDVI|Nn|H
+en geç 30.06.2024 NDVI|Nn|H/2024-06-30
+Haziran 2024'ten sonra NDVI|Nn|H/2024-07-01..2025-06-30
+Mart 2026'dan sonra ndvi|Nn|H/2026-03-01..2026-12-25/2026-04-01..2026-12-25
+Mayıs-Haziran 2023-2024 NDVI|Nn|H
+2023, 2024 ve 2025 yaz ayları NDVI|Nn|H
+her yılın temmuz ayı NDVI|Nn|H
+aylık NDVI serisi 2024|Nn|H/2024-01-01..2024-12-31
+2024 yılı mevsimlik ndvi|Nn|H/2024-01-01..2024-12-31
+2024 yazı hariç ndvi|Nn|H
+Ağustos 2025 değil Eylül 2025 yangın izi|B|H/2025-09-01..2025-09-30
+NDVI değil NDWI Haziran 2024|S|H/2024-06-01..2024-06-30
+Yangın değil su haritası haziran 2024|S|H/2024-06-01..2024-06-30
+orman yangını sonrası yeşerme Haziran 2024|Nn|H/2024-06-01..2024-06-30
+yanan alanlarda bitki örtüsünün geri dönüşü 2025 yazı|Nn|H/2025-06-01..2025-08-31
+Yanan ormanın NDVI haritası Mayıs 2025|Nn|2025-05-01..2025-05-31/H
+Yangın sahasında NDVI Haziran 2025|Nn|2025-06-01..2025-06-30/H
+Su stresi yaşayan bitkiler Temmuz 2025|Nn|H/2025-07-01..2025-07-31
+sulama yapılan tarlalarda NDVI Temmuz 2025|Nn|2025-07-01..2025-07-31/H
+göl kenarındaki bitki örtüsü mayıs 2025|Nn|2025-05-01..2025-05-31/H
+nehir kıyısındaki yeşillik mayıs 2025|Nn|2025-05-01..2025-05-31/H
+bitki su içeriği indeksi NDMI haziran 2024|Nn|H
+nem haritası haziran 2024|S|H
+toprak nemi mayıs 2025|S|H
+hava kirliliği ocak 2025|Nn|H
+kar örtüsü ocak 2025|Nn|H
+NDSI ocak 2025|Nn|H
+klorofil haritası Mayıs 2025|Nn|2025-05-01..2025-05-31/H
+MNDWI Haziran 2024|S|H/2024-06-01..2024-06-30
+GNDVI haziran 2024|Nn|H
+RdNBR 2025 ağustos|B|H
+Sentinel-2 NDVI Haziran 2024|Nn|2024-06-01..2024-06-30
+Landsat 8 NDVI Haziran 2024|Nn|2024-06-01..2024-06-30/H
+Haziran 2024 için 10 metre çözünürlüklü NDVI|Nn|2024-06-01..2024-06-30
+50 hektarlık alanda 2024 yazı ndvi|Nn|2024-06-01..2024-08-31
+3 numaralı parselde haziran 2024 ndvi|Nn|2024-06-01..2024-06-30
+Sayı: 2025/114, Haziran 2024 NDVI haritası|Nn|2024-06-01..2024-06-30/H
+5 adet parselin mayıs 2025 yeşillik durumu|Nn|2025-05-01..2025-05-31
+saat 10:30 civarı 5 Mayıs 2025 NDVI|Nn|2025-05-05/H
+5 Mayıs 2025 10:30 NDVI|Nn|2025-05-05/H
+01.06.2024 00:00 - 31.08.2024 23:59 NDVI|Nn|2024-06-01..2024-08-31/H
+2024-06-01T00:00:00 2024-08-31T23:59:59 ndvi|Nn|2024-06-01..2024-08-31/H
+20240601-20240831 NDVI|Nn|2024-06-01..2024-08-31/H
+20240615 NDVI|Nn|2024-06-15/H
+01-06-2024 / 31-08-2024 NDVI|Nn|2024-06-01..2024-08-31/H
+01-06-2024 ile 31-08-2024 arası NDVI|Nn|2024-06-01..2024-08-31
+06/15/2024 NDVI|Nn|2024-06-15/H
+01.06 - 31.08.2024 NDVI|Nn|2024-06-01..2024-08-31/H
+1-30.06.2024 NDVI|Nn|2024-06-01..2024-06-30/H
+01.06-31.08 arası ndvi|Nn|2026-06-01..2026-08-31/H
+01.VI.2024 - 31.VIII.2024 NDVI|Nn|2024-06-01..2024-08-31/H
+Haziran’24 ndvi|Nn|2024-06-01..2024-06-30/H
+1 Haziran 2024 (Cumartesi) - 30 Haziran 2024 (Pazar) NDVI|Nn|2024-06-01..2024-06-30/H
+1 Haziran 2024 Cumartesi ile 30 Haziran 2024 Pazar arası NDVI|Nn|2024-06-01..2024-06-30/H
+1 Haziran'dan 31 Ağustos'a kadar 2024 NDVI|Nn|2024-06-01..2024-08-31/H
+2024 yılında 1 Haziran - 31 Ağustos arası NDVI|Nn|2024-06-01..2024-08-31
+2024'te 1 Haziran ile 31 Ağustos arasında yeşillik|Nn|2024-06-01..2024-08-31
+2025 yılının 15 Temmuz - 15 Eylül tarihleri arasında yanan alanlar|B|2025-07-15..2025-09-15
+Haziran 1 - Haziran 30 2024 NDVI|Nn|2024-06-01..2024-06-30/H
+Haziran'ın 1'inden 15'ine kadar 2025 NDVI|Nn|2025-06-01..2025-06-15/H
+Haziran 2025'in 10'undan sonra NDVI|Nn|H/2025-06-10..2025-06-30
+10 Haziran 2025 haftası ndvi|Nn|2025-06-09..2025-06-15/2025-06-10..2025-06-16/H
+10 Haziran 2025 civarı NDVI|Nn|2025-06-05..2025-06-15/2025-06-10/H
+Haziran 2025 veya Temmuz 2025 NDVI|Nn|H
+Mart, Nisan, Mayıs 2025 NDVI|Nn|2025-03-01..2025-05-31/H
+Mart ve Nisan 2025 su durumu|S|2025-03-01..2025-04-30/H
+Haziran 2025 Temmuz 2025 ndvi|Nn|2025-06-01..2025-07-31/H
+Nisan 2025 ile Mayıs ayı ndvi|Nn|2025-04-01..2025-05-31/H
+Kasım 2025 - Mart ndwi|S|2025-11-01..2026-03-31/H
+2025 aralık 2026 şubat arası su|S|2025-12-01..2026-02-28
+Aralık 2025-Şubat 2026 baraj gölü|S|2025-12-01..2026-02-28
+Aralık-Şubat 2026 NDWI|S|2025-12-01..2026-02-28/H
+Aralık-Şubat 2025/2026 NDWI|S|2025-12-01..2026-02-28/H
+2025-2026 kışı NDWI|S|2025-12-01..2026-02-28
+2025-2026 eğitim öğretim yılı ndvi|Nn|H
+2025 ocak ayından itibaren 6 ay NDVI|Nn|2025-01-01..2025-06-30/H
+Ocak 2025'ten itibaren altı aylık NDVI|Nn|2025-01-01..2025-06-30/H
+Mayıs 2025'te son 1 ay NDVI|Nn|H/2025-05-01..2025-05-31
+geçen yılın son 3 ayı NDVI|Nn|2025-10-01..2025-12-31/H
+geçen yılın ilk yarısı ndvi|Nn|2025-01-01..2025-06-30/H
+geçen yılın yaz ayları ndvi|Nn|2025-06-01..2025-08-31
+geçen yılın sonbaharı ndvi|Nn|2025-09-01..2025-11-30
+geçen yıl 15 Temmuz ile 15 Ağustos arası yanan yerler|B|2025-07-15..2025-08-15/H
+bu yıl 1 Temmuz - 31 Ağustos yangın izi|B|2026-07-01..2026-08-31
+iki yıl önce yazın ndvi|Nn|2024-06-01..2024-08-31/H
+2 yıl önceki haziran ndvi|Nn|2024-06-01..2024-06-30/H
+geçen yıldan bu yana NDVI|Nn|H/2025-12-25..2026-12-25
+geçen yıldan bu yıla ndvi|Nn|H
+geçen aydan bu yana ndvi|Nn|2026-11-01..2026-12-25/2026-11-25..2026-12-25/H
+son 3 yaz ndvi|Nn|H
+son yaz ndvi|Nn|2026-06-01..2026-08-31/H
+son yangın mevsimi NBR|B|H/2026-06-01..2026-10-31
+son bir buçuk ay ndvi|Nn|2026-11-10..2026-12-25/H
+son yarım yıl ndvi|Nn|2026-06-25..2026-12-25/H
+son 6-7 ay ndvi|Nn|H
+dünkü ndvi|Nn|2026-12-24/H
+gelecek ay ndvi|Nn|H
+önümüzdeki yaz su durumu|S|H
+NDVI, period: June 2024 - August 2024|Nn|2024-06-01..2024-08-31/H
+NDVI Jun-Aug 2024|Nn|2024-06-01..2024-08-31/H
+burned area before and after July 2025|B|H
+NDVI until June 2024|Nn|H
+NDVI from 01.06.2024 until 31.08.2024|Nn|2024-06-01..2024-08-31/H
+vegetation health in the first half of 2024|Nn|2024-01-01..2024-06-30/H
+NDVI for the past 6 months|Nn|2026-06-25..2026-12-25/H
+NDWI spring 2025|S|2025-03-01..2025-05-31
+May 2025 NDVI|Nn|2025-05-01..2025-05-31
+NDVI 5 March 2025 to 20 March 2025|Nn|2025-03-05..2025-03-20
+NDVI 2025-03-05 through 2025-03-20|Nn|2025-03-05..2025-03-20/H
+Kocaeli Körfez ilçesi 2024 haziran ndvi|Nn|2024-06-01..2024-06-30
+Bahar Mahallesi 2024 yazı NDVI|Nn|2024-06-01..2024-08-31/H
+Güz döneminde tarlalar 2024 ndvi|Nn|2024-09-01..2024-11-30/H
+23 Nisan 2025 - 19 Mayıs 2025 NDVI|Nn|2025-04-23..2025-05-19
+15 Temmuz Şehitler Ormanı 2025 yazı ndvi|Nn|2025-06-01..2025-08-31/H
+29 Ekim Parkı Haziran 2024 NDVI|Nn|2024-06-01..2024-06-30/H
+Ocak 2025 ayında açılan taş ocağı çevresi yeşillik Haziran 2025|Nn|H
+2020 yılında dikilen fidanların 2025 yazı NDVI durumu|Nn|2025-06-01..2025-08-31/H
+2021'de yanan alanın bugünkü bitki örtüsü|Nn|H
+2021 yangınından sonra yeşerme durumu, Haziran 2025|Nn|2025-06-01..2025-06-30/H
+2022 imar planına göre yeşil alanlar|Nn|H/2022-01-01..2022-12-31
+2024 yılı stratejik planı için Mayıs 2025 NDVI|Nn|2025-05-01..2025-05-31/H
+2024 Adana NDVI|Nn|2024-01-01..2024-12-31
+Temmuz 2025 Adana bitki örtüsü|Nn|2025-07-01..2025-07-31
+15 Temmuz 2024 Adana NDVI|Nn|2024-07-15
+2023 yazı Adana su|S|2023-06-01..2023-08-31
+yaz 2023 Adana su yüzeyi|S|2023-06-01..2023-08-31
+Ağustos 2023 Adapazarı yeşil alanlar|Nn|2023-08-01..2023-08-31
+01.06.2024 - 31.08.2024 Adana NDVI|Nn|2024-06-01..2024-08-31
+Haziran-Ağustos 2024 Adana ili NDVI haritası|Nn|2024-06-01..2024-08-31
+Mayıs 2024 Adalar ilçesi yangın izi|B|2024-05-01..2024-05-31
+Temmuz 2025, Adana, NDVI|Nn|2025-07-01..2025-07-31
+Haziran 2024 parsel bazlı NDVI|Nn|2024-06-01..2024-06-30
+Haziran 2024 parselasyon alanı bitki örtüsü|Nn|2024-06-01..2024-06-30
+Haziran 2023 metrekare bazında yeşil alan|Nn|2023-06-01..2023-06-30
+2024 Ada parsel sorgusu için NDVI|Nn|2024-01-01..2024-12-31/H
+Adana 2024 yazı NDVI|Nn|2024-06-01..2024-08-31
+taş ocağı çevresinde bitki örtüsü|Nn|D30/H
+mermer ocağı çevresi 2025 NDVI|Nn|2025-01-01..2025-12-31/H
+maden ocağı 2025 yılı bitki örtüsü kaybı|Nn|2025-01-01..2025-12-31/H
+mermer ocağı 2024 yeşillik|Nn|2024-01-01..2024-12-31/H
+2024 taş ocağı çevresindeki yeşillik|Nn|2024-01-01..2024-12-31/H
+kömür ocağı sahasının NDVI haritası|Nn|D30/H
+taş ocağı çevresi haziran 2024 ndvi|Nn|2024-06-01..2024-06-30/H
+taş ocakları çevresinde yeşillik 2024|Nn|2024-01-01..2024-12-31/H
+Tarih aralığı: 01.06.2024 - 31.08.2024, NDVI|Nn|2024-06-01..2024-08-31
+01.06.2024 - 31.08.2024 tarih aralığında NDVI|Nn|2024-06-01..2024-08-31
+01.06.2024-31.08.2024 aralığı için NDWI haritası|S|2024-06-01..2024-08-31
+Haziran-Ağustos 2024 aralığında NDVI|Nn|2024-06-01..2024-08-31
+2024 yılı tarih aralığı NDVI|Nn|2024-01-01..2024-12-31/H
+belirtilen tarih aralığında NDVI|Nn|D30/H
+NDVI, tarih aralığı 2024|Nn|2024-01-01..2024-12-31/H
+buğday ekim alanlarının NDVI haritası|Nn|D30/H
+pamuk ekim alanları 2025 NDVI|Nn|2025-01-01..2025-12-31/H
+mısır ekim alanlarının bitki örtüsü durumu|Nn|D30/H
+2025 ekim alanları NDVI|Nn|2025-10-01..2025-10-31/2025-01-01..2025-12-31/H
+ilgi yazı gereği NDVI haritası oluşturulması|Nn|D30/H
+üst yazı ile talep edilen yangın sahası haritası|B|D30/H
+resmi yazı eki için 2024 su haritası|S|2024-01-01..2024-12-31/H
+yazı ekinde gönderilen parsellerin yeşillik durumu|Nn|D30/H
+2025 ara rapor için NDVI|Nn|2025-01-01..2025-12-31/H
+2024 ara dönem NDVI|Nn|2024-01-01..2024-12-31/H
+Haziran 2024 için orman yangını sonrası yeşerme|Nn|H/2024-06-01..2024-06-30
+yangın sonrası gençleşme durumu 2025 yazı|Nn|H/2025-06-01..2025-08-31
+yangın sonrası yeşillenme 2025 yazı|Nn|H/2025-06-01..2025-08-31
+Eylül 2025 - Mart 2026 NDWI|S|2025-09-01..2026-03-31
+2025 Eylül - 2026 Mart NDWI|S|2025-09-01..2026-03-31
+2025 Eylül ile 2026 Mart arası su|S|2025-09-01..2026-03-31
+geçen yıl eylül ile bu yıl mart arası su|S|2025-09-01..2026-03-31/H
+geçen yıl kasım - bu yıl şubat ndwi|S|2025-11-01..2026-02-28/H
+geçen yılın kasım ayından bu yılın şubat ayına su|S|2025-11-01..2026-02-28/H
+geçen yıl eylülden bu yıl marta kadar ndvi|Nn|2025-09-01..2026-03-31/H
+geçen yıldan bu yıla NDVI değişimi|Nn|H
+geçen aydan bu aya ndvi|Nn|H/2026-11-01..2026-12-25
+geçen yaz ile bu yaz arası ndvi|Nn|H
+2024'ten 2025'e NDVI|Nn|H
+2023'ten bugüne NDVI|Nn|H
+Temmuz 2025'i takip eden ay NBR|B|2025-08-01..2025-08-31/H
+son dönem NDVI|Nn|D30/H
+geçtiğimiz 3 ay NDVI|Nn|2026-09-25..2026-12-25/H
+Eğirdir Gölü çevresi bitki örtüsü Mayıs 2025|Nn|2025-05-01..2025-05-31
+baraj havzasındaki bitki örtüsü 2024 yazı|Nn|2024-06-01..2024-08-31
+Göller Bölgesi 2024 yazı bitki örtüsü|Nn|2024-06-01..2024-08-31
+yanma şiddeti Ağustos 2025|B|2025-08-01..2025-08-31
+Normalize Edilmiş Yanma Oranı Ağustos 2025|B|2025-08-01..2025-08-31
+Normalize Edilmiş Fark Bitki Örtüsü İndeksi (NDVI) Haziran 2024|Nn|2024-06-01..2024-06-30
+normalized difference vegetation index June 2024|Nn|2024-06-01..2024-06-30
+Haziran 2024 bulutluluk oranı %10 NDVI|Nn|2024-06-01..2024-06-30
+Haziran 2024 NDVI 10m|Nn|2024-06-01..2024-06-30
+tarlam haziradna nasıldı yeşillik|N|H
+geçen yıl ocatka su|S|H
+bizim ekinde yeşillik|N|D30
+Aralık-Mart 2024 su|S|2023-12..2024-03
+aralık ocak 2025 ndvi|N|2024-12..2025-01
+2024 kasım-şubat su|S|2024-11..2025-02
+iki bin yirmi dört yaz su|S|2024-06..2024-08
+2024 yagin degil su haritasi|S|2024-01..2024-12
+2024 yılı Haziran-Ağustos dönemine ait NDVI haritasını üret|Nn|2024-06-01..2024-08-31
+01.06.2024 - 31.08.2024 tarihleri arasındaki NDVI|Nn|2024-06-01..2024-08-31
+01/06/2024 ile 31/08/2024 arası bitki örtüsü yoğunluğu|Nn|2024-06-01..2024-08-31
+2024-06-01 - 2024-08-31 ndwi hesapla|S|2024-06-01..2024-08-31
+1 Haziran 2024 ile 31 Ağustos 2024 tarihleri arasında NDWI hesaplanmasını rica ederim|S|2024-06-01..2024-08-31
+1-15 Temmuz 2025 tarihleri için yanmış alan haritası|B|2025-07-01..2025-07-15
+1 - 15 temmuz 2025 nbr|B|2025-07-01..2025-07-15
+15 Temmuz-15 Ağustos 2023 arası yangın izi|B|2023-07-15..2023-08-15
+2023 Temmuz ayına ait yangın şiddeti analizi|B|2023-07-01..2023-07-31
+Temmuz 2023'te çıkan yangının izini göster|B|2023-07-01..2023-07-31
+2025 yaz dönemi bitki sağlığı haritası|Nn|2025-06-01..2025-08-31
+2025 yılının ilk çeyreğinde bitki örtüsü|Nn|2025-01-01..2025-03-31
+2024 yılı 3. çeyrek NDVI|Nn|2024-07-01..2024-09-30
+2024 Q2 NDVI|Nn|2024-04-01..2024-06-30
+2024'ün ikinci yarısı su indeksi|S|2024-07-01..2024-12-31
+2025 ilk yarı ndvi|Nn|2025-01-01..2025-06-30
+2023 yılı NDVI|Nn|2023-01-01..2023-12-31
+2022 yılına ait su yüzeyleri|S|2022-01-01..2022-12-31
+2026 yılı bitki örtüsü haritası|Nn|2026-01-01..2026-12-25
+Son bir yıllık NDVI ortalaması|Nn|2025-12-26..2026-12-25
+son 6 aylık dönemde su kütlelerindeki durum|S|2026-06-26..2026-12-25
+son 90 güne ait nbr|B|2026-09-27..2026-12-25
+Son iki haftaya ait NDVI görüntüsü|Nn|2026-12-12..2026-12-25
+Geçtiğimiz ay itibarıyla baraj göllerinin su durumu|S|2026-11-01..2026-11-30
+Geçen yılın Ağustos ayı için NDVI|Nn|2025-08-01..2025-08-31
+geçen sene ağustosta yeşillik|Nn|2025-08-01..2025-08-31
+Evvelki yıl temmuz ayında yanan orman alanları|B|2024-07-01..2024-07-31
+Bu yılın mart ayına ilişkin yeşil alan haritası|Nn|2026-03-01..2026-03-31
+Mart 2026 itibarıyla ilçe sınırlarındaki yeşil alanlar|Nn|2026-03-01..2026-03-31
+2024 kış mevsimi su yüzeyi|S|2023-12-01..2024-02-29
+2023-2024 kışı ndwi|S|2023-12-01..2024-02-29
+2024/2025 kış sezonunda göl alanı|S|2024-12-01..2025-02-28
+2025 ilkbahar NDVI|Nn|2025-03-01..2025-05-31
+2024 sonbaharında su seviyesi|S|2024-09-01..2024-11-30
+2024 güz dönemi ndvi|Nn|2024-09-01..2024-11-30
+2022 yazından itibaren bir yıllık NDVI|Nn|H
+Ocak 2024 - Aralık 2024 NDVI|Nn|2024-01-01..2024-12-31
+Ocak-Mart 2025 arası taşkın alanları|S|2025-01-01..2025-03-31
+Kasım 2024 ile Şubat 2025 arasında su birikintileri|S|2024-11-01..2025-02-28
+Kasım 2024'ten Şubat 2025'e kadar ndwi|S|2024-11-01..2025-02-28
+Mayıs 2026'dan bu yana bitki örtüsü|Nn|2026-05-01..2026-12-25
+1 Eylül'den beri yanan alan|B|2026-09-01..2026-12-25
+01.09.2026'dan bu yana NBR|B|2026-09-01..2026-12-25
+01.09.2026 tarihinden itibaren NBR|B|2026-09-01..2026-12-25
+01.09.2026 tarihinden bugüne kadar NBR değişimi|B|2026-09-01..2026-12-25
+2026 başından bugüne kadar ndvi|Nn|2026-01-01..2026-12-25
+yılbaşından bu yana yeşillik|Nn|2026-01-01..2026-12-25
+Sezon başından bu yana ürün gelişimi|Nn|H
+Marmaris orman yangını sonrası Ağustos 2025 yanık alan tespiti|B|2025-08-01..2025-08-31
+Manavgat ilçesinde Temmuz-Eylül 2024 döneminde yangın sonrası durum|B|2024-07-01..2024-09-30
+Tuz Gölü'nün Ağustos 2023 su alanı|S|2023-08-01..2023-08-31
+Atatürk Barajı su yüzey alanı, Eylül 2024|S|2024-09-01..2024-09-30
+Van Gölü kıyı çizgisi 2025 yazı|S|2025-06-01..2025-08-31
+Konya Ovası'nda Mayıs 2025 tarımsal ürün gelişimi|Nn|2025-05-01..2025-05-31
+Çukurova'da 2025 nisan ayı ekili alanların NDVI değerleri|Nn|2025-04-01..2025-04-30
+Bitirme tezim için 2023 yazına ait NDVI haritasına ihtiyacım var|Nn|2023-06-01..2023-08-31
+Ödevim için geçen yaz NDVI lazım|Nn|2026-06-01..2026-08-31
+hocam 2024 temmuz ayı icin ndvi haritasi lazim|Nn|2024-07-01..2024-07-31
+Merhaba, 2025 Haziran ayına ait yeşil örtü analizini yapabilir misiniz?|Nn|2025-06-01..2025-06-30
+Belediyemiz park ve bahçeler müdürlüğü için Mayıs 2026 yeşil alan durumunu çıkarınız|Nn|2026-05-01..2026-05-31
+İlimiz genelinde 2025 yılı temmuz-ağustos aylarında meydana gelen yangınların etkilediği alanlar|B|2025-07-01..2025-08-31
+Orman İşletme Müdürlüğü sorumluluk sahasında 15.07.2025-30.08.2025 tarihleri arasında yanan sahaların tespiti|B|2025-07-15..2025-08-30
+15.7.2025 – 30.8.2025 nbr|B|2025-07-15..2025-08-30
+2025/07/15 - 2025/08/30 nbr|B|2025-07-15..2025-08-30
+15 Tem 2025 - 30 Ağu 2025 NBR|B|2025-07-15..2025-08-30
+07/2025 ndvi|Nn|2025-07-01..2025-07-31
+2025-07 ndvi|Nn|2025-07-01..2025-07-31
+07.2025 - 09.2025 ndvi|Nn|2025-07-01..2025-09-30
+2025/07 ndvi|Nn|2025-07-01..2025-07-31
+06/2024-08/2024 dönemi NDWI|S|2024-06-01..2024-08-31
+12 Ağustos 2025 tarihli NDVI|Nn|2025-08-12
+12.08.2025 NDVI|Nn|2025-08-12
+12 Ağustos 2025 sonrası yangın izi|B|H
+Nisan'dan Eylül'e NDVI|Nn|2026-04-01..2026-09-30
+nisandan eylüle kadar yeşillik nasıldı|Nn|2026-04-01..2026-09-30
+Ekim 2025 - Mart 2026 su kaynakları|S|2025-10-01..2026-03-31
+2025-2026 su yılı ndwi|S|H
+2024-2025 arası ndvi|Nn|H
+2022-2025 NDVI değişimi|Nn|H
+2023 ile 2024 yazlarını NDVI açısından karşılaştır|Nn|H
+2021 Manavgat yangını NBR|B|H
+Temmuz 2021 yanan alan|B|H
+2018 yılı NDVI haritası|Nn|H
+2027 yazı ndvi|Nn|H
+31 Şubat 2025 ndvi|Nn|H
+son 3 yılın NDVI ortalaması|Nn|H
+son 5 yıl ndvi|Nn|H
+2025 temmuz ve 2026 temmuz ndvi karşılaştırması|Nn|H
+NDVI ve NDWI haritası Temmuz 2025|Nn|H
+Temmuz 2025 NDBI|Nn|H
+Temmuz 2025 yer yüzey sıcaklığı|Nn|H
+Temmuz 2025 toprak nemi haritası|Nn|H
+Temmuz 2025 EVI haritası|Nn|H
+Temmuz 2025 hava kirliliği|Nn|H
+Normalize edilmiş fark bitki örtüsü indeksi, Haziran 2025|Nn|2025-06-01..2025-06-30
+Normalize Edilmiş Fark Su İndeksi Haziran 2025|S|2025-06-01..2025-06-30
+Normalize yanma oranı Eylül 2025|B|2025-09-01..2025-09-30
+Normalized Burn Ratio for August 2025|B|2025-08-01..2025-08-31
+NDVI for summer 2024|Nn|2024-06-01..2024-08-31
+show me vegetation in July 2025|Nn|2025-07-01..2025-07-31
+water index from June 2025 to August 2025|S|2025-06-01..2025-08-31
+burned area last month|B|2026-11-01..2026-11-30
+NDVI last 3 months|Nn|2026-09-26..2026-12-25
+NDWI between 1 May 2025 and 30 June 2025|S|2025-05-01..2025-06-30
+NDVI spring 2025|Nn|2025-03-01..2025-05-31
+NDVI since March 2026|Nn|2026-03-01..2026-12-25
+water bodies in winter 2025|S|2024-12-01..2025-02-28
+NDVI map|Nn|D30
+Yanan alanların tespiti|B|D30
+Su yüzeylerinin haritalanması|S|D30
+2024 yazı için analiz yap|Nn|2024-06-01..2024-08-31
+Güncel NDVI durumu|Nn|D30
+En güncel uydu görüntüsünden bitki örtüsü|Nn|D30
+Bugünkü su durumu|S|2026-12-25
+bu hafta ndvi|Nn|2026-12-21..2026-12-25
+geçen hafta su|S|2026-12-14..2026-12-20
+bu ayki yeşil alan|Nn|2026-12-01..2026-12-25
+bu yaz orman yangınlarından etkilenen alanlar|B|2026-06-01..2026-08-31
+bu yıl ormanlardaki yeşillik|Nn|2026-01-01..2026-12-25
+geçen yıl NDVI|Nn|2025-01-01..2025-12-31
+Geçtiğimiz yıl kuraklık döneminde göl yüzey alanı|S|2025-01-01..2025-12-31
+önceki ay ndwi|S|2026-11-01..2026-11-30
+iki ay önce ndvi|Nn|2026-10-01..2026-10-31
+2 yıl önceki yaz ndvi|Nn|2024-06-01..2024-08-31
+iki yıl önce ağustos ayında yangın izi|B|2024-08-01..2024-08-31
+üç ay öncesine ait ndvi|Nn|2026-09-01..2026-09-30
+Haziran, Temmuz ve Ağustos 2025 NDVI|Nn|2025-06-01..2025-08-31
+2025 Haziran ve Temmuz ayları su indeksi|S|2025-06-01..2025-07-31
+temmuz 25 ndvi|Nn|H
+haziran-agustos 2025 bitki ortusu|Nn|2025-06-01..2025-08-31
+agustos 2024 yangin izi haritasi|B|2024-08-01..2024-08-31
+SUBAT 2025 SU HARITASI|S|2025-02-01..2025-02-28
+AĞUSTOS 2025 YANGIN İZİ HARİTASI|B|2025-08-01..2025-08-31
+KASIM 2025 BİTKİ ÖRTÜSÜ|Nn|2025-11-01..2025-11-30
+ARALIK 2025 - ŞUBAT 2026 TAŞKIN ALANLARI|S|2025-12-01..2026-02-28
+Eylul 2025 ndvı|Nn|2025-09-01..2025-09-30
+Müdürlüğümüzce yürütülen çalışma kapsamında 2025 yılı Ekim ayına ait NDVI verisinin üretilmesi hususunda gereğini arz ederim|Nn|2025-10-01..2025-10-31
+Rapora eklenmek üzere 2024 yılının ağustos ayında yanan alanların haritası gerekmektedir|B|2024-08-01..2024-08-31
+Sentinel-2 görüntülerinden 2025 Temmuz NDVI|Nn|2025-07-01..2025-07-31
+Sentinel-2 L2A ile Haziran 2025 su maskesi|S|2025-06-01..2025-06-30
+10 m çözünürlüklü NDVI haritası, Mayıs 2025|Nn|2025-05-01..2025-05-31
+Bulutluluk oranı %20'nin altında olan görüntülerle Mayıs 2025 NDVI|Nn|2025-05-01..2025-05-31
+%10 bulut ile 2025 Haziran NDVI medyanı|Nn|2025-06-01..2025-06-30
+EPSG:32635 projeksiyonunda Haziran 2025 NDVI|Nn|2025-06-01..2025-06-30
+500 hektarlık sahada Temmuz 2025 yanık alan|B|2025-07-01..2025-07-31
+35 numaralı bölmede Ağustos 2025 NBR|B|2025-08-01..2025-08-31
+Zeytinliklerin Mayıs 2025 ndvi değerleri|Nn|2025-05-01..2025-05-31
+Kuraklık analizi için Ağustos 2025 bitki örtüsü|Nn|2025-08-01..2025-08-31
+Sulak alanların Mart-Mayıs 2024 değişimi|S|2024-03-01..2024-05-31
+Rezervuar doluluk durumu Ekim 2025|S|2025-10-01..2025-10-31
+Sel sonrası su altında kalan alanlar, 10-25 Mart 2025|S|2025-03-10..2025-03-25
+Taşkın sahası 5 Ocak 2025 - 20 Ocak 2025|S|2025-01-05..2025-01-20
+29 Ekim 2025 ile 10 Kasım 2025 arasında ndwi|S|2025-10-29..2025-11-10
+29 Ekim - 10 Kasım arası ndwi|S|2026-10-29..2026-11-10
+20 Aralık 2025 - 10 Ocak 2026 ndwi|S|2025-12-20..2026-01-10
+20 Aralık - 10 Ocak arası su|S|2025-12-20..2026-01-10
+Aralık-Şubat arası su yüzeyi|S|2025-12-01..2026-02-28
+Kasım-Ocak dönemi ndwi|S|2025-11-01..2026-01-31
+son kış su durumu|S|2025-12-01..2026-02-28
+geçen kış göldeki su|S|2025-12-01..2026-02-28
+bu kış su seviyesi|S|2026-12-01..2026-12-25
+geçen sonbahar ndvi|Nn|2026-09-01..2026-11-30
+yaz aylarında ndvi|Nn|2026-06-01..2026-08-31
+2024 yaz aylarında yangın riski|B|2024-06-01..2024-08-31
+kış aylarındaki su birikimi 2025|S|2024-12-01..2025-02-28
+10 Temmuz'dan 20 Ağustos'a kadar yangın izi|B|2026-07-10..2026-08-20
+10 Temmuz 2025'ten 20 Ağustos'a kadar yangın izi|B|2025-07-10..2025-08-20
+10 temmuz 2025 tarihinden 20 ağustos 2025 tarihine kadar olan nbr|B|2025-07-10..2025-08-20
+başlangıç: 01.05.2025 bitiş: 31.05.2025 indeks: NDVI|Nn|2025-05-01..2025-05-31
+Başlangıç tarihi 1 Mayıs 2025, bitiş tarihi 31 Mayıs 2025 olan NDWI|S|2025-05-01..2025-05-31
+10 ile 25 Mayıs 2025 arası ndvi|Nn|2025-05-10..2025-05-25
+son 30 gündeki yangın izi|B|2026-11-26..2026-12-25
+son üç aya ait bitki örtüsü yoğunluğu|Nn|2026-09-26..2026-12-25
+son 12 ay ndvi|Nn|2025-12-26..2026-12-25
+ramazan ayında ndvi|Nn|H
+Haziran 2025 su stresi altındaki bitkiler|Nn|H
+Yangın sonrası bitki örtüsünün toparlanması Mayıs 2025|Nn|2025-05-01..2025-05-31
+Göl çevresindeki bitki örtüsü Haziran 2025|Nn|2025-06-01..2025-06-30
+Orman yangını riski olan yerlerde NDVI, Haziran 2026|Nn|2026-06-01..2026-06-30
+Su havzasındaki NDVI Haziran 2025|Nn|2025-06-01..2025-06-30
+Suluova'da Haziran 2025 ndvi|Nn|2025-06-01..2025-06-30
+Karasu ilçesi Ağustos 2025 yeşil alan|Nn|2025-08-01..2025-08-31
+Yeşilırmak Haziran 2025 su alanı|S|2025-06-01..2025-06-30
+Yeşilova'da Nisan 2025 göl suyu|S|2025-04-01..2025-04-30
+Aksu deltasında 2025 yazı su|S|2025-06-01..2025-08-31
+Kasımpaşa'da Mayıs 2025 yeşil alan|Nn|2025-05-01..2025-05-31
+Ekim yapılan tarlaların ndvi değeri Mayıs 2025|Nn|2025-05-01..2025-05-31
+19 Mayıs ilçesinde Temmuz 2025 bitki örtüsü|Nn|2025-07-01..2025-07-31
+2025 yılı Temmuz ayının 15'inden sonra ndvi|Nn|H
+2024 yılı ağustos ayından 2025 yılı ağustos ayına kadar ndvi|Nn|H
+2024 ağustos - 2025 temmuz ndvi|Nn|2024-08-01..2025-07-31
+Ağustos 2024-Temmuz 2025 dönemi NDWI|S|2024-08-01..2025-07-31
+2025 ilkbahar-yaz dönemi ndvi|Nn|2025-03-01..2025-08-31
+Haziran 2025 değil Temmuz 2025 ndvi|Nn|H
+2025 Temmuz ayı hariç yaz ndvi|Nn|H
+15 Haziran itibarıyla ndvi|Nn|2026-06-15
+15 Haziran 2026 itibariyle son durum su yüzeyi|S|2026-06-15
+2025 yılı içerisinde haziran ayında NDVI|Nn|2025-06-01..2025-06-30
+iki bin yirmi beş yılı temmuz ayı ndvi|Nn|2025-07-01..2025-07-31
+2025 Ocak'tan Mayıs'a ndvi|Nn|2025-01-01..2025-05-31
+2025 ilk 3 ay su indeksi|S|2025-01-01..2025-03-31
+2025'in son üç ayı ndvi|Nn|2025-10-01..2025-12-31
+2025 yılı birinci çeyrek ndvi|Nn|2025-01-01..2025-03-31
+Geçen yılın son çeyreği ndvi|Nn|2025-10-01..2025-12-31
+Geçen yılın aynı döneminde ndvi|Nn|2025-11-26..2025-12-25
+geçen yıl bu zamanlar bitki örtüsü|Nn|2025-11-26..2025-12-25
+2025 eylülünde yanan alan|B|2025-09-01..2025-09-30
+Haziran 2025 için bitki örtüsü, Kuzey Ege|Nn|2025-06-01..2025-06-30
+Temmuz 2025 tarihli Çeşme yangını sonrası hasar tespit haritası|B|2025-07-01..2025-07-31
+1 Temmuz 2025 - bugün arası ndvi|Nn|H
+1 Mart 2026 - bugün arası ndvi|Nn|2026-03-01..2026-12-25
+2026 Mart ayından Kasım ayına kadar geçen sürede ndvi|Nn|2026-03-01..2026-11-30
+son 8 hafta su alanı|S|2026-10-31..2026-12-25
+son 1 ay içerisinde ndvi|Nn|2026-11-26..2026-12-25
+4 Eylül 2025 Perşembe ndvi|Nn|2025-09-04
+1.6-31.8.2025 ndvi|Nn|2025-06-01..2025-08-31
+01.06-31.08.2025 arası ndvi|Nn|2025-06-01..2025-08-31
+1 haz - 31 ağu 2025 ndvi|Nn|2025-06-01..2025-08-31
+Jun-Aug 2025 NDVI|Nn|2025-06-01..2025-08-31
+Haz-Ağu 2025 NDVI|Nn|2025-06-01..2025-08-31
+Kaş'ta 2025 baharı ndvi|Nn|2025-03-01..2025-05-31
+gelecek yaz için 2025 yazı ndvi referans haritası|Nn|H
+Cari yıl NDVI haritası|Nn|2026-01-01..2026-12-25
+Cari ay itibarıyla su yüzeyleri haritası|S|2026-12-01..2026-12-25
+İçinde bulunduğumuz yıl için NDVI haritası|Nn|2026-01-01..2026-12-25
+İçinde bulunduğumuz ay NDVI|Nn|2026-12-01..2026-12-25
+Mevcut yıl bitki örtüsü|Nn|2026-01-01..2026-12-25
+Bir önceki yıl yanan alanlar|B|2025-01-01..2025-12-31
+Bir önceki ayın NDVI haritası|Nn|2026-11-01..2026-11-30
+Geride bıraktığımız yaz yanan alanlar|B|2026-06-01..2026-08-31
+Açık ocak maden sahasının 2025 yılı bitki örtüsü|Nn|2025-01-01..2025-12-31
+Linyit ocağı çevresinde 2024 yılı bitki örtüsü|Nn|2024-01-01..2024-12-31
+Granit ocağı 2025 yılı NDVI haritası|Nn|2025-01-01..2025-12-31
+Ocak sahasındaki rehabilitasyonun 2025 NDVI değeri|Nn|2025-01-01..2025-12-31
+Taş ocağı sahasında 2025 yılı bitki örtüsü|Nn|2025-01-01..2025-12-31
+Mermer ocağı etrafında Haziran 2025 NDVI|Nn|2025-06-01..2025-06-30
+Agrega ocağının 2024 yazı bitki örtüsü|Nn|2024-06-01..2024-08-31
+Bakır ocaklarının 2025 yılı bitki örtüsüne etkisi|Nn|2025-01-01..2025-12-31
+Buğday ekimi yapılan alanların 2025 yılı NDVI haritası|Nn|2025-01-01..2025-12-31
+Mısır ekimi yapılan parsellerin 2025 NDVI|Nn|2025-01-01..2025-12-31
+Ayçiçeği ekim sahalarının 2024 yılı NDVI haritası|Nn|2024-01-01..2024-12-31
+Ekim zamanı 2025 NDVI|Nn|H
+Pamuk ekim alanları 2025 yılı bitki örtüsü|Nn|2025-01-01..2025-12-31
+Ekimden sonra 2025 ndvi|Nn|H
+15 Temmuz Şehitler Parkı 2025 yılı yeşil alan durumu|Nn|2025-01-01..2025-12-31
+15 Temmuz Mahallesi yeşil alan haritası 2025|Nn|2025-01-01..2025-12-31
+29 Ekim Parkı yeşil alan durumu|Nn|D30
+23 Nisan Parkı'nda 2025 yazı yeşillik|Nn|2025-06-01..2025-08-31
+30 Ağustos Mahallesi Haziran 2025 yeşil alan|Nn|2025-06-01..2025-06-30
+Bahar Mahallesi 2025 yılı yeşil alan haritası|Nn|2025-01-01..2025-12-31
+Kışla Mahallesi'nde Haziran 2025 yeşil alan|Nn|2025-06-01..2025-06-30
+Göl suyu sıcaklığı haritası Temmuz 2025|S|H
+Deniz suyu sıcaklığı haritası, Ağustos 2025|S|H
+Göllerdeki su kirliliği haritası 2025 yazı|S|H
+Van Gölü'nde tuzluluk haritası Temmuz 2025|S|H
+Baraj göllerinin su kalitesi analizi Ağustos 2025|S|H
+Bitki su stresi Temmuz 2025|Nn|H
+Su stresi haritası Temmuz 2025|S|H
+Tarla toprak nemi haritası Temmuz 2025|Nn|H
+Tarlalardaki sıcaklık haritası Temmuz 2025|Nn|H
+Yeşil alanlarda yüzey sıcaklığı haritası Temmuz 2025|Nn|H
+Orman yangını risk haritası Temmuz 2025|B|H
+Baraj Yolu üzerindeki parkların yeşil alan durumu Mayıs 2025|Nn|2025-05-01..2025-05-31
+NDVI_Temmuz_2025|Nn|2025-07-01..2025-07-31
+NDVI (Temmuz 2025)|Nn|2025-07-01..2025-07-31
+NDVI [2025-07-01, 2025-07-31]|Nn|2025-07-01..2025-07-31
+NDVI,2025-07-01,2025-07-31|Nn|2025-07-01..2025-07-31
+NDVI 2025-07-01:2025-07-31|Nn|2025-07-01..2025-07-31
+2025-07-01 to 2025-07-31 NDVI|Nn|2025-07-01..2025-07-31
+2025-07-01 2025-07-31 NDVI|Nn|2025-07-01..2025-07-31
+2025-07-01..2025-07-31 NDVI|Nn|2025-07-01..2025-07-31
+Haziran-Ağustos (2025) NDVI|Nn|2025-06-01..2025-08-31
+Haziran/Ağustos 2025 NDVI|Nn|2025-06-01..2025-08-31
+Haziran ila Ağustos 2025 NDVI|Nn|2025-06-01..2025-08-31
+1 Haziran ila 31 Ağustos 2025 tarihleri arasında NDVI|Nn|2025-06-01..2025-08-31
+01.06.2025 ila 31.08.2025 yanan alan|B|2025-06-01..2025-08-31
+15-20.07.2025 ndvi|Nn|2025-07-15..2025-07-20
+15 Mart 2025 - 15 Nisan ndvi|Nn|2025-03-15..2025-04-15
+Eylül 2025 - Ocak ndwi|S|2025-09-01..2026-01-31
+12/2024-02/2025 ndwi|S|2024-12-01..2025-02-28
+12.2024 - 02.2025 ndwi|S|2024-12-01..2025-02-28
+Haziran ve Ağustos 2025 ndvi|Nn|H
+Ocak ve Temmuz 2025 su|S|H
+Q3 2025 NDVI|Nn|2025-07-01..2025-09-30
+2025 yılı ilk altı aylık döneminde bitki örtüsü|Nn|2025-01-01..2025-06-30
+2025 yılının ikinci altı ayında ndvi|Nn|2025-07-01..2025-12-31
+Bu yılın ilk altı ayında NDVI|Nn|2026-01-01..2026-06-30
+Yılın başından beri ndvi|Nn|2026-01-01..2026-12-25
+2026 yılı başından itibaren NDVI|Nn|2026-01-01..2026-12-25
+2026 yılının başından bu yana su yüzeyleri|S|2026-01-01..2026-12-25
+2026 yılı haziran ayından itibaren NDVI|Nn|2026-06-01..2026-12-25
+Haziran ayından bu yana baraj suyu|S|2026-06-01..2026-12-25
+Bu yıl mart ayından itibaren NDVI|Nn|2026-03-01..2026-12-25
+Geçen yıl ekimden beri ndvi|Nn|H
+Geçen yıl temmuzdan ekime kadar NDVI|Nn|2025-07-01..2025-10-31
+Geçen yıl 10 temmuzdan 20 ağustosa kadar yangın izi|B|2025-07-10..2025-08-20
+Geçen yıl haziran-ağustos döneminde ndvi|Nn|2025-06-01..2025-08-31
+Geçen yıl 1 Haziran - 15 Temmuz arası ndvi|Nn|2025-06-01..2025-07-15
+Geçen yılın 15 Ağustosunda nbr|B|2025-08-15
+Geçen yılın haziran ve temmuz aylarında ndvi|Nn|2025-06-01..2025-07-31
+Geçen yazdan bu yana ndvi|Nn|2026-06-01..2026-12-25
+Geçen yılın yaz aylarında yanan alanlar|B|2025-06-01..2025-08-31
+Geçen yılın 3. çeyreğinde NDVI|Nn|2025-07-01..2025-09-30
+Bu senenin baharında ndvi|Nn|2026-03-01..2026-05-31
+Geçen ağustosta çıkan yangının izi|B|2026-08-01..2026-08-31
+Yaz boyunca bitki örtüsü|Nn|2026-06-01..2026-08-31
+Tüm 2024 yılı için NDVI ortalaması|Nn|2024-01-01..2024-12-31
+2024 yılı genelinde NDVI|Nn|2024-01-01..2024-12-31
+2024 takvim yılı NDVI|Nn|2024-01-01..2024-12-31
+2025 yaz sezonu NDVI|Nn|2025-06-01..2025-08-31
+2025 yılı yaz sezonunda yanan orman alanları|B|2025-06-01..2025-08-31
+2025 yangın sezonunda yanan alanlar|B|H
+2025 kurak döneminde baraj gölü alanı|S|H
+2025 yağışlı döneminde göl alanı|S|H
+2025 vejetasyon döneminde NDVI|Nn|H
+2025 yılı büyüme dönemi NDVI|Nn|H
+2025 çiçeklenme dönemi bitki örtüsü|Nn|H
+2025 yılı sulama dönemi NDVI|Nn|H
+Temmuz 2025 başları ndvi|Nn|H
+2025 temmuzunun sonlarında ndvi|Nn|H
+Temmuz 2025'e kadar olan NDVI|Nn|H
+Temmuz 2025 boyunca NDVI|Nn|2025-07-01..2025-07-31
+Temmuz 2025 süresince yangın izi|B|2025-07-01..2025-07-31
+2022-07 ile 2022-09 arasında NDVI|Nn|2022-07-01..2022-09-30
+Tarih: 12.08.2025 İndeks: NDWI|S|2025-08-12
+Dönem: Temmuz 2025, İndeks: NBR, Bölge: Muğla|B|2025-07-01..2025-07-31
+Bölge: Muğla; tarih: 2025/08; indeks: NBR|B|2025-08-01..2025-08-31
+Ağustos ayı, 2025 yılı, NDVI|Nn|2025-08-01..2025-08-31
+2025 yılı aylık NDVI haritaları|Nn|2025-01-01..2025-12-31
+Haftalık NDVI Temmuz 2025|Nn|H
+1:25000 ölçekli harita için Temmuz 2025 NDVI|Nn|2025-07-01..2025-07-31
+B8 ve B4 bantlarıyla Temmuz 2025 NDVI|Nn|2025-07-01..2025-07-31
+20 metre çözünürlükte NBR Ağustos 2025|B|2025-08-01..2025-08-31
+July 1 to August 31, 2025 NDVI|Nn|2025-07-01..2025-08-31
+NDVI over the past month|Nn|2026-11-01..2026-11-30
+NDVI for the past year|Nn|2025-01-01..2025-12-31
+previous year NDVI map|Nn|2025-01-01..2025-12-31
+NDVI for the year 2024|Nn|2024-01-01..2024-12-31
+growing season 2025 NDVI|Nn|H
+burn severity map August 2025|B|2025-08-01..2025-08-31
+Water extent of the reservoir, winter 2024-2025|S|2024-12-01..2025-02-28
+NDVI in mid-July 2025|Nn|H
+forest fire scars this summer|B|2026-06-01..2026-08-31
+current year vegetation map|Nn|2026-01-01..2026-12-25
+Şu anki su yüzeyi haritası|S|D30
+Sulama yapılan alanların NDVI'si Temmuz 2025|Nn|2025-07-01..2025-07-31
+Baraj su seviyesi, 2025 ve 2026 Ağustos|S|H
+2025 Ağustos yangınından bir yıl sonra NBR|B|H
+2024'te yanan alanın 2025 yazındaki NDVI'si|Nn|H
+2024 yılında yanan ormanın bugünkü bitki örtüsü|Nn|H
+Yangından sonraki ilk yaz NDVI|Nn|H
+Yanan sahada ağaçlandırma çalışması, Mayıs 2026 NDVI|Nn|2026-05-01..2026-05-31
+2025 yılı Haziran ayının 15'i NDVI|Nn|2025-06-15
+Bu ayın 5'inden beri su|S|2026-12-05..2026-12-25
+15 günlük NDVI|Nn|2026-12-11..2026-12-25
+üç aydır barajdaki su|S|2026-09-26..2026-12-25
+son on beş günlük NDVI|Nn|2026-12-11..2026-12-25
+2025 yılı sonu itibarıyla yeşil alan|Nn|H
+2024-2025 eğitim yılı ndvi|Nn|H
+Aralık 2025'te göldeki su miktarı nedir|S|2025-12-01..2025-12-31
+Ocak ayında göldeki su miktarı|S|2026-01-01..2026-01-31
+Mart 2024 dönemi için DSİ sahasındaki baraj gölü yüzeyi|S|2024-03-01..2024-03-31
+Ocak alanının 2025 yılı bitki örtüsü|Nn|2025-01-01..2025-12-31
+Ocak bölgesinde 2025 yılı NDVI haritası|Nn|2025-01-01..2025-12-31
+Ocak yüzeyindeki bitki örtüsü, 2025 yılı|Nn|2025-01-01..2025-12-31
+Açık ocak alanındaki yeşillenme 2025 yılı|Nn|2025-01-01..2025-12-31
+Orman içi ocak alanlarının 2024 NDVI haritası|Nn|2024-01-01..2024-12-31
+Kapatılan ocak sahasında 2025 yılında bitki örtüsü|Nn|2025-01-01..2025-12-31
+Kapatılan ocağın bitki örtüsü 2025|Nn|2025-01-01..2025-12-31
+Tarla ekimi sonrası 2025 bitki örtüsü|Nn|H
+Ekimi olan tarlaların 2025 NDVI haritası|Nn|2025-01-01..2025-12-31
+Ekim olan arazilerin 2025 yılı bitki örtüsü|Nn|2025-01-01..2025-12-31
+15 Temmuz Hatıra Ormanı 2025 yılı NDVI haritası|Nn|2025-01-01..2025-12-31
+15 Temmuz ormanının 2025 yılı bitki örtüsü|Nn|2025-01-01..2025-12-31
+Vejetasyon döneminde NDVI 2025|Nn|H
+Büyüme döneminde bitki örtüsü 2025|Nn|H
+Çiçeklenme dönemindeki NDVI haritası, 2025|Nn|H
+Kurak dönemde göl alanı 2025|S|H
+Yağışlı dönemdeki göl yüzeyi, 2025 yılı|S|H
+2025 yılında baraj gölünün kurak dönemdeki yüzey alanı|S|H
+Sulama döneminde bitki örtüsü 2025 yılı|Nn|H
+2024 kurak periyodunda baraj gölü yüzeyi|S|H
+Ağustos 2025 yangınını izleyen dönemde NBR|B|H
+Temmuz 2025 yangınını takip eden dönemde yanan alan|B|H
+Temmuz 2025 yangınının ardından bitki örtüsü NDVI|Nn|H
+Temmuz 2025 yangınının akabinde NBR|B|H
+Temmuz 2025'i takip eden dönem için NDVI|Nn|H
+Temmuz 2025'i müteakip NDVI|Nn|H
+2025 yılının 15 Haziran - 15 Eylül tarihleri arasında NDVI|Nn|2025-06-15..2025-09-15
+2025 yılı 15 haziran ile 15 eylül arası ndvi|Nn|2025-06-15..2025-09-15
+2025 yılı için 1 Haziran-30 Eylül NDVI|Nn|2025-06-01..2025-09-30
+2025 Temmuz 15'inden 2025 Ağustos 15'ine kadar nbr|B|2025-07-15..2025-08-15
+10 Eylül 2026'dan günümüze kadar NDVI|Nn|2026-09-10..2026-12-25
+10 Eylül 2026'dan şimdiye kadar yanan alan|B|2026-09-10..2026-12-25
+10 Eylül 2026'dan günümüze NDVI|Nn|2026-09-10..2026-12-25
+1 Haz.-31 Ağu. 2025 NDVI|Nn|2025-06-01..2025-08-31
+Haz.-Ağu. 2025 NDVI|Nn|2025-06-01..2025-08-31
+Tem. 2025 NDVI|Nn|2025-07-01..2025-07-31
+15 ve 20 Temmuz 2025 NBR|B|H
+07/15/2025 NDVI|Nn|H
+29.02.2024 su|S|2024-02-29
+29.02.2025 su|S|H
+01.13.2025 su|S|H
+6 aylık NDVI|Nn|2026-06-26..2026-12-25
+2023 yılında dikilen fidanların haziran ayı NDVI haritası|Nn|H
+2022'de yanan alanda Temmuz ayı bitki örtüsü NDVI|Nn|H
+Bitki yüksekliği haritası Temmuz 2025|Nn|H
+Orman yangını sıcaklık haritası Ağustos 2025|B|H
+Tarım arazilerinde yağış haritası Mart 2025|Nn|H
+Ekinlerin sıcaklık haritası Temmuz 2025|Nn|H
+Göl tuzluluk haritası Temmuz 2025|S|H
+Baraj havzasının eğim haritası 2025|S|H
+Bitki örtüsü nem haritası, Haziran 2025|Nn|H
+Tarlaların eğim haritası 2025|Nn|H
+Su havzasındaki bitki örtüsü Haziran 2025|Nn|2025-06-01..2025-06-30
+Dere yatağındaki bitki örtüsü Haziran 2025|Nn|2025-06-01..2025-06-30
+Göller Bölgesi'nde 2025 yazı bitki örtüsü|Nn|2025-06-01..2025-08-31
+Yangın gözetleme kulesi çevresinin bitki örtüsü Haziran 2025|Nn|2025-06-01..2025-06-30
+Latest NDVI map|Nn|D30
+NDVI map of the current month|Nn|2026-12-01..2026-12-25
+Vegetation cover in the previous month|Nn|2026-11-01..2026-11-30
+Water map for the current year|S|2026-01-01..2026-12-25
+burned area in the past year|B|2025-01-01..2025-12-31
+year to date vegetation map|Nn|2026-01-01..2026-12-25
+NDVI, dry season 2025|Nn|H
+NDVI 2025 rainy period|Nn|H
+Temmuz 2025 ile Eylül 2025 arasındaki yanan alan değişimini gösteren harita|B|2025-07-01..2025-09-30
+Haziran 2025'te NDVI, Eylül 2025'te NDVI|Nn|H
+2025 yılı Temmuz ve Ağustos aylarına ait orman yangını tahribat haritası|B|2025-07-01..2025-08-31
+2025-08-05 tarihli Sentinel-2 görüntüsüne ait NBR|B|2025-08-05
+05 Ağustos 2025 tarihinde çekilen görüntüden yanık alan analizi|B|2025-08-05
+Yıllık NDVI, 2024|Nn|2024-01-01..2024-12-31
+Ekim ve Kasım aylarında ekili tarlaların durumu|Nn|2026-10-01..2026-11-30
+2023 yazında manavgat ne kadar yeşildi|Nn|2023-06-01..2023-08-31
+geçen yaz bizim köyün yeşilliği nasıldı|Nn|2026-06-01..2026-08-31
+Tuz Gölünde su ne kadar kalmış 2024 ağustos|S|2024-08-01..2024-08-31
+marmaris yangını izi 2022 temmuz|B|2022-07-01..2022-07-31
+bu yaz yanan yerleri göster|B|2026-06-01..2026-08-31
+barajda su var mı|S|D30
+baraj suyu son 3 ay|S|2026-09-26..2026-12-25
+hocam 2022 baharında yeşillik haritası lazım ödev için|Nn|2022-03-01..2022-05-31
+ndvi 2023 mayıs|Nn|2023-05-01..2023-05-31
+NDWI Haziran 2024|S|2024-06-01..2024-06-30
+nbr eylül 2023 izmir|B|2023-09-01..2023-09-30
+son bir ayda yeşillik değişti mi|Nn|2026-11-26..2026-12-25
+geçen ay yeşillik|Nn|2026-11-01..2026-11-30
+geçen sene ağustosta ne kadar yandı burası|B|2025-08-01..2025-08-31
+geçen yıl yeşillik haritası|Nn|2025-01-01..2025-12-31
+bu sene su seviyesi nasıl|S|2026-01-01..2026-12-25
+bu yıl yeşillik|Nn|2026-01-01..2026-12-25
+evvelki yıl yazın yeşillik|Nn|2024-06-01..2024-08-31
+önceki sene yanan alanlar|B|2025-01-01..2025-12-31
+iki yıl önce yazın bu orman yeşil miydi|Nn|2024-06-01..2024-08-31
+2 sene önce ağustosta su|S|2024-08-01..2024-08-31
+üç ay önce yeşillik nasıldı|Nn|2026-09-01..2026-09-30
+muhtarım ben köyün merası 2025 nisanda yeşilmiydi bi bakalım|Nn|2025-04-01..2025-04-30
+meraların yeşilliği nisan mayıs 2025|Nn|2025-04-01..2025-05-31
+nisandan hazirana kadar yeşillik 2024|Nn|2024-04-01..2024-06-30
+2024 martından 2024 ekimine kadar su|S|2024-03-01..2024-10-31
+mart ekim arası 2024 su seviyesi|S|2024-03-01..2024-10-31
+15 temmuz 2023 ile 15 ağustos 2023 arası yangın izi|B|2023-07-15..2023-08-15
+15.07.2023 - 15.08.2023 yanan yerler|B|2023-07-15..2023-08-15
+1 haziran 2022 den 1 eylül 2022 ye kadar yeşillik|Nn|2022-06-01..2022-09-01
+haziran 2024 ten beri yeşillik|Nn|H
+marttan beri su azaldı mı|S|2026-03-01..2026-12-25
+yazdan beri yeşillik|Nn|2026-06-01..2026-12-25
+eylülden bu yana su|S|2026-09-01..2026-12-25
+sene başından beri yanan yerler|B|2026-01-01..2026-12-25
+son 6 ay yeşillik|Nn|2026-06-26..2026-12-25
+son altı aydır su çekiliyor mu|S|2026-06-26..2026-12-25
+son bir yılda ormanlar ne kadar yandı|B|2025-12-26..2026-12-25
+son 1 yıl yeşillik|Nn|2025-12-26..2026-12-25
+son iki yıl yeşillik|Nn|H
+son 5 yılda su|S|H
+2020 yazında yeşillik|Nn|H
+2021 manavgat yangını|B|H
+2021 temmuz yangın izi|B|H
+gelecek yaz su ne olur|S|H
+2022den 2024e kadar yeşillik|Nn|H
+2022 ile 2025 arasında yangınlar|B|H
+2023 le 2024 yazını karşılaştır yeşillik|Nn|H
+yesillik 2023 agustos|Nn|2023-08-01..2023-08-31
+yeşilik 2023 ağustos|Nn|2023-08-01..2023-08-31
+yeşllik haritası temmuz 2024|Nn|2024-07-01..2024-07-31
+YEŞİLLİK 2024 HAZİRAN|Nn|2024-06-01..2024-06-30
+YANGIN İZİ AĞUSTOS 2022|B|2022-08-01..2022-08-31
+yangin izi agustos 2022|B|2022-08-01..2022-08-31
+agustosda yangin varmiydi|B|2026-08-01..2026-08-31
+ağustosta su seviyesi|S|2026-08-01..2026-08-31
+temmuzda yanan orman|B|2026-07-01..2026-07-31
+eylülde göl ne haldeydi|S|2026-09-01..2026-09-30
+sonbaharda yeşillik|Nn|2026-09-01..2026-11-30
+ilkbaharda ne kadar yeşildi|Nn|2026-03-01..2026-05-31
+kışın su basmış mıydı|S|2025-12-01..2026-02-28
+kış aylarında yeşillik 2024|Nn|2023-12-01..2024-02-29
+2023 sonbaharı yangın izi|B|2023-09-01..2023-11-30
+sonbahar 2025 yeşillik|Nn|2025-09-01..2025-11-30
+güz 2024 su|S|2024-09-01..2024-11-30
+2024 ün yazında su|S|2024-06-01..2024-08-31
+2024'ün yazında yanan yerler|B|2024-06-01..2024-08-31
+yaz 2022 bodrum yangın|B|2022-06-01..2022-08-31
+yazın 2023 te yeşillik|Nn|2023-06-01..2023-08-31
+2023de yeşillik|Nn|2023-01-01..2023-12-31
+2023 te su|S|2023-01-01..2023-12-31
+2023 yılında ormanlarımız ne kadar yeşildi acaba merak ettim|Nn|2023-01-01..2023-12-31
+2024 yılı boyunca su|S|2024-01-01..2024-12-31
+2024 yılının mayıs ayında yeşillik|Nn|2024-05-01..2024-05-31
+2024 senesinin haziranında yanan yer|B|2024-06-01..2024-06-30
+mayıs ayında yeşillik|Nn|2026-05-01..2026-05-31
+mayıs ayı 2023 ün yeşillik haritasını çıkar|Nn|2023-05-01..2023-05-31
+05.2023 yeşillik|Nn|2023-05-01..2023-05-31
+05/2023 su|S|2023-05-01..2023-05-31
+2023-05 ndvi|Nn|2023-05-01..2023-05-31
+12.08.2023 yangın izi|B|2023-08-12
+12 ağustos 2023 yangın izi|B|2023-08-12
+12 ağustosta çıkan yangının izi|B|2026-08-12
+dün su var mıydı|S|2026-12-24
+bugün yeşillik|Nn|2026-12-25
+bugünkü ndvi|Nn|2026-12-25
+şu an gölde su var mı|S|D30
+şimdiki yeşillik|Nn|D30
+güncel su haritası|S|D30
+bu ay su seviyesi|S|2026-12-01..2026-12-25
+bu ay yanan yer var mı|B|2026-12-01..2026-12-25
+bu kış su|S|2026-12-01..2026-12-25
+bu bahar yeşillik nasıldı|Nn|2026-03-01..2026-05-31
+bu sonbahar yeşillik|Nn|2026-09-01..2026-11-30
+geçen sonbahar su|S|2026-09-01..2026-11-30
+geçen kış barajdaki su|S|2025-12-01..2026-02-28
+geçen bahar meralar ne kadar yeşermişti|Nn|2026-03-01..2026-05-31
+geçen sene yazın barajda su ne kadardı|S|2025-06-01..2025-08-31
+geçen senenin yazı yeşillik|Nn|2025-06-01..2025-08-31
+geçen yılın aynı ayı yeşillik|Nn|2025-12-01..2025-12-31
+geçen yıl bu ay yeşillik|Nn|2025-12-01..2025-12-31
+geçen yıl haziranla ağustos arası yanan yerler|B|2025-06-01..2025-08-31
+geçen yılın martından haziranına yeşillik|Nn|2025-03-01..2025-06-30
+son on gün su|S|2026-12-16..2026-12-25
+son 45 gün yeşillik|Nn|2026-11-11..2026-12-25
+son 90 günlük yeşillik|Nn|2026-09-27..2026-12-25
+son bir hafta yangın|B|2026-12-19..2026-12-25
+son haftalarda yeşillik|Nn|H
+son aylarda su azaldı mı|S|H
+son yıllarda orman azaldı mı|Nn|H
+son dönemde yanan yerler|B|H
+3 aydır yağmur yok göl kurudu mu|S|2026-09-26..2026-12-25
+altı aydan beri yeşillik|Nn|2026-06-26..2026-12-25
+20 günden beri yanan yerler|B|2026-12-06..2026-12-25
+bir aydır yeşerdi mi|Nn|2026-11-26..2026-12-25
+2 ay önceki su|S|2026-10-01..2026-10-31
+bir ay önce yeşillik|Nn|2026-11-01..2026-11-30
+10 gün önce su|S|2026-12-15
+iki hafta önce yangın izi|B|2026-12-07..2026-12-13
+İzmir Karabağlar yeşillik 2025 yaz ayları|Nn|2025-06-01..2025-08-31
+yaz aylarında su 2025|S|2025-06-01..2025-08-31
+haziran temmuz ağustos 2025 yeşillik|Nn|2025-06-01..2025-08-31
+haziran temmuz ve ağustosta yeşillik|Nn|2026-06-01..2026-08-31
+temmuz ağustos yangınları|B|2026-07-01..2026-08-31
+aralık 2024 su|S|2024-12-01..2024-12-31
+aralık ayında su|S|2026-12-01..2026-12-25
+aralık ocak şubat 2024 yeşillik|Nn|2023-12-01..2024-02-29
+kasımdan şubata su|S|2025-11-01..2026-02-28
+ocak ayının başında su|S|H
+temmuz başı 2024 yeşillik|Nn|H
+ağustos sonu 2024 yangın izi|B|H
+temmuz ortası 2025 su|S|H
+2024 yaz sonu yeşillik|Nn|H
+yaz başında 2024 yeşillik|Nn|H
+2024 ilk yarısı su|S|2024-01-01..2024-06-30
+2024 ikinci yarı yeşillik|Nn|2024-07-01..2024-12-31
+2024 ün ilk 3 ayı su|S|H
+2024 son çeyrek yeşillik|Nn|2024-10-01..2024-12-31
+2024 ün son 2 ayı su|S|H
+yılın ilk 6 ayında yangın|B|H
+abi şu bizim göl kurudu mu ya bi baksana|S|D30
+yeğenim bana 2024 yazının su haritasını aç|S|2024-06-01..2024-08-31
+merhaba ben gazeteciyim seferihisarda 2022 yazında yanan alanı görmek istiyorum|B|2022-06-01..2022-08-31
+haber için lazım acil 2025 temmuz izmir yangınları|B|2025-07-01..2025-07-31
+öğretmenimiz ödev verdi 2023 mart ayında yeşillik haritası yapacakmışız|Nn|2023-03-01..2023-03-31
+öğrencilere göstermek için geçen ilkbaharın yeşillik haritası|Nn|2026-03-01..2026-05-31
+kızılırmak taştı mı nisan 2023 te|S|2023-04-01..2023-04-30
+sel sonrası su basan yerler şubat 2023|S|2023-02-01..2023-02-28
+gölün suyu çekilmiş mi eylül 2022 den aralık 2022 ye|S|2022-09-01..2022-12-31
+ağaçlar kesilmiş mi 2024 mayısta|Nn|2024-05-01..2024-05-31
+tarlam yeşermiş mi mart sonunda|Nn|H
+bitki örtüsü 2024 nisan|Nn|2024-04-01..2024-04-30
+orman durumu haziran 2023|Nn|2023-06-01..2023-06-30
+orman yangını haziran 2023|B|2023-06-01..2023-06-30
+yanık alan haritası 2025 ağustos muğla|B|2025-08-01..2025-08-31
+yanmış orman nerde 2024 eylül çanakkale|B|2024-09-01..2024-09-30
+sulak alan 2024 bahar|S|2024-03-01..2024-05-31
+nem haritası temmuz 2024|S|H
+kuraklık haritası 2024 yazı|Nn|2024-06-01..2024-08-31
+sıcaklık haritası temmuz 2024|Nn|H
+hava kirliliği 2024|Nn|H
+nüfus haritası|Nn|H
+2023|n|2023-01-01..2023-12-31
+geçen yaz|n|2026-06-01..2026-08-31
+ankara 2024 yazı|n|2024-06-01..2024-08-31
+son 3 ay|n|2026-09-26..2026-12-25
+bana harita yap|n|D30
+yeşil alanlar kaç dönüm 2024 haziran|Nn|2024-06-01..2024-06-30
+100 dönüm tarlam var yeşillik 2025 mayıs|Nn|2025-05-01..2025-05-31
+35 nolu parsel yeşillik haziran 2025|Nn|2025-06-01..2025-06-30
+köyümüz 120 hane 2025 yazında su sıkıntısı çekti gölet ne durumdaydı|S|2025-06-01..2025-08-31
+5 kişilik grubuz 2023 mayıs yeşillik haritası istiyoruz|Nn|2023-05-01..2023-05-31
+2 harita lazım yeşillik haziran 2024|Nn|2024-06-01..2024-06-30
+yeşillik ve su haziran 2024|Nn|H
+hem yangın hem yeşillik 2024 ağustos|Nn|H
+yangından sonra yeşermiş mi 2024 mayıs|Nn|H
+yeşillik 1 mayıs 30 haziran 2025|Nn|2025-05-01..2025-06-30
+yeşillik 1-30 haziran 2025|Nn|2025-06-01..2025-06-30
+5 le 20 ağustos arası yangın 2024|B|2024-08-05..2024-08-20
+5-20 ağustos 2024 yanan yer|B|2024-08-05..2024-08-20
+ağustosun 5 inden 20 sine kadar yangın izi|B|H
+ağustosun ilk haftası yangın izi|B|H
+temmuzun son haftası 2023 yangın|B|H
+haziranın 10 undan bugüne su|S|H
+1 ocaktan bugüne kadar yeşillik|Nn|2026-01-01..2026-12-25
+ocaktan bugüne su|S|2026-01-01..2026-12-25
+mayıstan şimdiye kadar yeşillik|Nn|2026-05-01..2026-12-25
+ağustostan beri yanan yer yeşerdi mi|Nn|H
+iki bin yirmi üç yazında yeşillik|Nn|2023-06-01..2023-08-31
+iki bin yirmi dört temmuz yangın izi|B|2024-07-01..2024-07-31
+iki bin yirmi beş yılında su|S|2025-01-01..2025-12-31
+on beş temmuz iki bin yirmi dört ile on beş ağustos iki bin yirmi dört arası su|S|2024-07-15..2024-08-15
+son üç buçuk ay yeşillik|Nn|H
+23 yazında yeşillik|Nn|H
+23 ağustos yangın|B|2026-08-23
+24 temmuz su|S|2026-07-24
+temmuz 24 yangın izi|B|H
+'24 yazı yeşillik|Nn|H
+ramazan ayında yeşillik|Nn|H
+bayramda su|S|H
+hasat zamanı yeşillik 2024|Nn|H
+okullar açılınca yeşillik nasıldı|Nn|D30
+depremden sonra 2023 mart su|S|H
+6 şubat 2023 ten sonra su|S|H
+2025 haziranından önce yeşillik|Nn|H
+2022 yazından sonra yeşillik|Nn|H
+temmuzdan önce su|S|H
+yangından önce yeşillik 2025 mayıs haziran|Nn|H
+show me ndvi for july 2024|Nn|2024-07-01..2024-07-31
+water map summer 2023|S|2023-06-01..2023-08-31
+burned area august 2025|B|2025-08-01..2025-08-31
+last 3 months vegetation|Nn|2026-09-26..2026-12-25
+green in 2024 spring|Nn|2024-03-01..2024-05-31
+fire last month|B|2026-11-01..2026-11-30
+yeşillik haziran 2025 değil temmuz 2025 olsun|Nn|H
+su değil yeşillik istiyorum 2024 mayıs|Nn|H
+yeşillik değil su 2024 mayıs|S|H
+2023 yazı hariç yeşillik|Nn|H
+yeşillik her yaz|Nn|H
+her ay su 2024|S|H
+yeşillik 2023 24|Nn|H
+yeşillik 2023/2024 kışı|Nn|2023-12-01..2024-02-29
+2023 2024 kışında su|S|H
+su kasım aralık 2025|S|2025-11-01..2025-12-31
+suyu göster ekim 2025 van gölü|S|2025-10-01..2025-10-31
+nehirler 2025 nisan|S|2025-04-01..2025-04-30
+burdur gölü 1 yılda ne kadar küçüldü|S|H
+van golu son 1 senede ne oldu|S|2025-12-26..2026-12-25
+sapanca gölü 2025 yazında su seviyesi düşmüş diyolar bakalım|S|2025-06-01..2025-08-31
+susurluk yeşillik 2024 mayıs|Nn|2024-05-01..2024-05-31
+yeşilova su mayıs 2024|S|2024-05-01..2024-05-31
+yeşilyurt ta yangın 2025 temmuz|B|2025-07-01..2025-07-31
+göller bölgesi yeşillik nisan 2024|Nn|2024-04-01..2024-04-30
+suluova yeşillik 2024 haziran|Nn|2024-06-01..2024-06-30
+yanıklar köyü yeşillik haziran 2024|Nn|H
+ocaklar köyü yeşillik|Nn|D30
+ocak köyünde yeşillik haziran 2024|Nn|H
+bahar mahallesi su 2024 temmuz|S|2024-07-01..2024-07-31
+ekim yapılan tarlalar yeşillik 2025 mayıs|Nn|2025-05-01..2025-05-31
+ekim yaptığım tarla yeşermiş mi|Nn|D30
+19 mayıs mahallesinde yeşillik 2024|Nn|2024-01-01..2024-12-31
+30 ağustos mahallesi yeşillik 2025 nisan|Nn|2025-04-01..2025-04-30
+15 temmuz parkında yeşillik nasıl|Nn|D30
+mart 2024te yeşillik nasıldı|Nn|2024-03-01..2024-03-31
+hazıran 2024 su|S|2024-06-01..2024-06-30
+temuz 2024 yangın|B|H
+ağustoz 2024 yangın|B|H
+agostos 2023 yesillik|Nn|H
+eylul 2023 yesıllık|Nn|2023-09-01..2023-09-30
+şubatda su 2025|S|2025-02-01..2025-02-28
+subat 2025 gol suyu|S|2025-02-01..2025-02-28
+kasim ayinda yesillik|Nn|2026-11-01..2026-11-30
+gecen yaz yanan yerler|B|2026-06-01..2026-08-31
+gecen sene yazin yanan yerler|B|2025-06-01..2025-08-31
+gecn yaz yeşillik|Nn|H
+bu yazki yangınların izi|B|2026-06-01..2026-08-31
+bu yazdan önceki yaz yeşillik|Nn|H
+öbür yaz su|S|H
+ondan önceki sene yeşillik|Nn|H
+2025in temmuz ayındaki yangının izini görebilirmiyim|B|2025-07-01..2025-07-31
+lütfen 2025 ekim ayı için ormanların yeşillik durumunu gösterir misiniz teşekkürler|Nn|2025-10-01..2025-10-31
+su seviyesi bu yaz mı daha düşüktü geçen yaz mı|S|H
+ne zaman yandı burası|B|H
+bu yaz yağmur yağmadı baraj ne durumda|S|2026-06-01..2026-08-31
+yazın yandı şimdi yeşerdi mi|Nn|H
+2022de yandı şimdi yeşillik nasıl|Nn|H
+2025 yazında yandı bugünkü yeşillik|Nn|H
+yirmi üç ağustosta yangın|B|H
+on beş ağustosta yangın|B|H
+on beş temmuz ile otuz temmuz arası yanan yerler|B|2026-07-15..2026-07-30
+ağustosun on beşinde yangın çıktı izi nerde|B|H
+son yirmi gün su|S|2026-12-06..2026-12-25
+son otuz beş gün su|S|2026-11-21..2026-12-25
+son bir kaç ay su|S|H
+son birkaç haftada yeşillik|Nn|H
+bir kaç ay önce su|S|H
+yazın ortasında 2024 su|S|H
+geçen yazın sonu su|S|H
+geçen ayın sonu su|S|H
+geçen ayın 15 inden beri su|S|2026-11-15..2026-12-25
+geçen ayın başından beri su|S|H
+geçen yıldan bu yana yeşillik|Nn|H
+geçen eylülden beri su|S|2026-09-01..2026-12-25
+geçen ağustos yanan yerler|B|2026-08-01..2026-08-31
+geçen temmuzda su|S|2026-07-01..2026-07-31
+bu ağustos yanan yerler|B|2026-08-01..2026-08-31
+bu temmuzdaki yangın|B|2026-07-01..2026-07-31
+bu senenin temmuzunda yangın|B|2026-07-01..2026-07-31
+bu yılın başında su|S|H
+bu yılın mayısından ağustosuna su|S|2026-05-01..2026-08-31
+bu sene nisanda yeşillik|Nn|2026-04-01..2026-04-30
+bu sene ilk baharda yeşillik|Nn|2026-03-01..2026-05-31
+ilk bahar 2024 yeşillik|Nn|2024-03-01..2024-05-31
+son bahar 2024 yeşillik|Nn|2024-09-01..2024-11-30
+son baharda su|S|2026-09-01..2026-11-30
+son bahar yeşillik|Nn|2026-09-01..2026-11-30
+son ay yeşillik|Nn|2026-11-26..2026-12-25
+son hafta su|S|2026-12-19..2026-12-25
+son gün yeşillik|Nn|H
+son sene yangın|B|H
+son temmuzda yangın|B|2026-07-01..2026-07-31
+en son yazın yeşillik|Nn|2026-06-01..2026-08-31
+iki kış önce su|S|H
+2 yıl önce bu zamanlar yeşillik|Nn|H
+3 yıl önceki yangın|B|2023-01-01..2023-12-31
+4 yıl önce temmuzda yangın|B|2022-07-01..2022-07-31
+5 yıl önce yazın yangın|B|H
+beş sene evvel yangın|B|H
+geçen sene kışın su|S|2024-12-01..2025-02-28
+geçen sene mart ayında baraj doluydu bu sene mart nasıl|S|H
+geçen sene mayıs haziran yeşillik|Nn|2025-05-01..2025-06-30
+geçen sene mayıstan eylüle yeşillik|Nn|2025-05-01..2025-09-30
+geçen sene ekimden bu sene ocağa kadar su|S|H
+aralıktan marta kadar su|S|2025-12-01..2026-03-31
+2024 aralık 2025 şubat arası su|S|2024-12-01..2025-02-28
+2025 ocak ile mart arasında su|S|2025-01-01..2025-03-31
+2025 ocak mart su|S|H
+haziran ağustos 2025 yangın|B|H
+2025 6. ay yeşillik|Nn|H
+2025 in 6 ncı ayı su|S|H
+6. ayda yeşillik|Nn|H
+altıncı ay yeşillik|Nn|H
+8 inci ayda yangın|B|H
+6 ve 8 inci aylar arası 2025 su|S|H
+1.6.2024 1.9.2024 su|S|2024-06-01..2024-09-01
+1.6.24 ile 1.9.24 arası su|S|H
+12/8/23 yangın|B|H
+12 08 2023 yangın|B|H
+12-08-2023 yangın|B|2023-08-12
+20230812 yangın|B|H
+2024 yazı ile kışı su|S|H
+2024 yaz kış su|S|H
+2024 yazından sonbaharına yeşillik|Nn|H
+yazdan sonbahara yeşillik|Nn|H
+ilkbahardan yaza yeşillik 2025|Nn|H
+yaz ve sonbahar 2025 yeşillik|Nn|H
+yaz tatilinde yeşillik nasıldı|Nn|H
+yaz tatili başlayınca su|S|H
+sömestrda su|S|D30
+yazın başından beri su|S|H
+yaz boyunca su çekildi mi|S|2026-06-01..2026-08-31
+yaz boyu yeşillik 2025|Nn|2025-06-01..2025-08-31
+yazlık evlerin oradaki yeşillik|Nn|D30
+yazlıkta yangın çıkmıştı izi|B|D30
+kışlık ekin yeşillik mart 2025|Nn|2025-03-01..2025-03-31
+baharlık ekin yeşermiş mi|Nn|D30
+yazıköy yeşillik haziran 2024|Nn|2024-06-01..2024-06-30
+kışla mahallesi yeşillik haziran 2024|Nn|2024-06-01..2024-06-30
+güzelbahçe yeşillik haziran 2024|Nn|2024-06-01..2024-06-30
+güzelyurt su 2024|S|2024-01-01..2024-12-31
+bahçelievler yeşillik 2024 mart|Nn|2024-03-01..2024-03-31
+temmuzda yağmur yağdı ağustosta yeşillik|Nn|H
+ağustosta yandı ekimde yeşillik nasıl|Nn|H
+temmuzda yanan yer kasımda yeşermiş mi|Nn|H
+mayısta ektim temmuzda yeşillik nasıldı|Nn|H
+haziranda yeşildi eylülde kurudu mu|Nn|H
+geçen yaz yandı bu bahar yeşermiş mi|Nn|H
+2023 te yanan orman 2025 te yeşerdi mi|Nn|H
+2024 te yanan yerler yeşerdi mi|Nn|H
+dünkü yangının izi|B|2026-12-24
+evvelsi gün su|S|H
+önceki gün yangın|B|H
+üç gün önce yangın çıktı izini göster|B|2026-12-22
+geçen pazartesi yangın|B|H
+cuma günü su|S|H
+hafta sonu yangın|B|H
+önceki hafta su|S|2026-12-14..2026-12-20
+bir önceki ay yeşillik|Nn|2026-11-01..2026-11-30
+bir önceki yıl yazın su|S|2025-06-01..2025-08-31
+geçtiğimiz yaz yangın izleri|B|2026-06-01..2026-08-31
+geçtiğimiz sene yangınlar|B|2025-01-01..2025-12-31
+geçmiş yıllarda yeşillik|Nn|H
+eskiden su ne kadardı|S|H
+bu aralar su seviyesi|S|D30
+aralıksız yağmur yağdı göl doldu mu|S|D30
+bugünlerde su ne durumda|S|D30
+şu sıralar yeşillik|Nn|D30
+bu günlerde yeşillik|Nn|D30
+iki ay içinde yanan yerler|B|H
+üç ayda yeşillik ne kadar değişti|Nn|H
+90 gün yeşillik|Nn|H
+bir yıllık yeşillik|Nn|2025-12-26..2026-12-25
+1 senelik yangın haritası|B|H
+son 12 ay su|S|2025-12-26..2026-12-25
+son 13 ay su|S|H
+son 365 gün su|S|2025-12-26..2026-12-25
+son 400 gün su|S|H
+yarım yıldır su yok|S|H
+altı ay evvel yeşillik|Nn|H
+2024 mayıs ayının ilk yarısı yeşillik|Nn|H
+mayıs 2024 ün ilk 10 günü yeşillik|Nn|H
+mayıs sonundan ağustos sonuna su 2024|S|H
+temmuz sonundan beri su|S|H
+ekimin 5 inde su|S|2026-10-05
+5 ekimde su|S|2026-10-05
+5 ekimden beri su|S|2026-10-05..2026-12-25
+5 ekimden bugüne su|S|2026-10-05..2026-12-25
+5 ekim den 20 kasıma su|S|2026-10-05..2026-11-20
+5 ekim 20 kasım su|S|2026-10-05..2026-11-20
+31 şubat 2024 su|S|H
+31 nisan yeşillik|Nn|H
+29 şubat 2024 su|S|2024-02-29
+30 aralık su|S|2025-12-30
+31 aralık 2026 su|S|H
+ocak 2027 su|S|H
+2024 haziran ayindan 2024 eylul ayina kadar yesillik|Nn|2024-06-01..2024-09-30
+haziran 2024ten eylül 2024e yeşillik|Nn|2024-06-01..2024-09-30
+2024 mayıs dan ağustos a kadar yeşillik|Nn|2024-05-01..2024-08-31
+mayıs dan ağustos a kadar 2024 yeşillik|Nn|2024-05-01..2024-08-31
+2024 mayıs ayından ağustos ayına kadar su|S|2024-05-01..2024-08-31
+2024 yılı mayıs ile ağustos ayları arasında su|S|2024-05-01..2024-08-31
+yirmi yirmi dört yazında su|S|2024-06-01..2024-08-31
+2024yazı su|S|2024-06-01..2024-08-31
+ağustos2024 yangın|B|2024-08-01..2024-08-31
+yangın2024 ağustos|B|H
+ndvi2024|Nn|2024-01-01..2024-12-31
+yaz2024 su|S|2024-06-01..2024-08-31
+2O24 yazı su|S|H
+20224 yazı su|S|H
+202 yazı su|S|H
+2024 yazınd ayeşillik|Nn|H
+bu yıl temmuz da yanan yerleri göster|B|2026-07-01..2026-07-31
+geçen yıl temmuz da yanan yerleri göster|B|2025-07-01..2025-07-31
+bıldır yazın su|S|H
+milattan önce su|S|H
+yangın 110 ağustos 2024|B|H
+saat 3 te çıkan yangın 12 ağustos 2024|B|H
+2 yıldır su yok burda|S|H
+2024 yazından bu yana su|S|H
+şubat 2026 dan beri su|S|2026-02-01..2026-12-25
+şubattan beri yeşillik|Nn|2026-02-01..2026-12-25
+mart nisan mayıs yeşillik|Nn|2026-03-01..2026-05-31
+2025 yazı ve 2026 yazı yeşillik|Nn|H
+2025 yazındaki yangının bugünkü hali|B|H
+yanmamış yerler 2024 yazı|B|2024-06-01..2024-08-31
+ağaç var mı orada 2025 haziran|Nn|2025-06-01..2025-06-30
+çim durumu nisan 2025|Nn|2025-04-01..2025-04-30
+ekinler nasıl mayıs 2025|Nn|2025-05-01..2025-05-31
+deniz çekildi mi 2025 kasım|S|2025-11-01..2025-11-30
+dere kurumuş 2025 temmuz|S|2025-07-01..2025-07-31
+kurak tarlalar 2025 temmuz|Nn|2025-07-01..2025-07-31
+kül olan yerler ağustos 2025|B|2025-08-01..2025-08-31
+alev alan orman ağustos 2025|B|2025-08-01..2025-08-31
+bir yazı için baraj suyu haritası lazım|S|D30
+gazetede yazı için yanan orman haritası lazım|B|D30
+yazı için su haritası|S|D30
+yazı hazırlıyorum göl suyu hakkında|S|D30
+bir yazı yazıyorum göl suyu lazım|S|D30
+köşe yazım için su haritası|S|D30
+haber yazısı için yeşillik haritası|Nn|D30
+yazı dizisi için orman yangını haritası|B|D30
+yazı için 2024 mayıs su haritası lazım|S|2024-05-01..2024-05-31
+yazı için 2023 yangın haritası lazım|B|2023-01-01..2023-12-31
+2023 yangınları hakkında yazı için harita|B|2023-01-01..2023-12-31
+2023 yangınlarıyla ilgili bir yazı hazırlıyorum|B|2023-01-01..2023-12-31
+2024 kuraklık yazı ödevi su haritası|S|2024-06-01..2024-08-31
+ekime başladık tarlada su var mı|S|D30
+mısır ekimi yaptık yeşillik nasıl|Nn|D30
+2024 ekimi yaptığımız tarla yeşillik|Nn|2024-01-01..2024-12-31
+sağlık ocağının arkası yeşillik|Nn|D30
+su an yanan yerler|B|D30
+su anki yesillik|Nn|D30
+su siralar yesillik nasil|Nn|D30
+su bizim koyun yesilligi 2024 yazi|Nn|2024-06-01..2024-08-31
+su ormanin yesilligine bak 2024 mayis|Nn|2024-05-01..2024-05-31
+su yanan yerlere bi bak gecen yaz|B|2026-06-01..2026-08-31
+geçen yıl bizim köyde ağustosta çıkan yangın|B|2025-08-01..2025-08-31
+geçen sene burda temmuzda yanan yerler|B|2025-07-01..2025-07-31
+geçen seneki yangın ağustosta|B|2025-08-01..2025-08-31
+geçen sene bizim barajda su temmuzda ne kadardı|S|2025-07-01..2025-07-31
+bu yıl bizim merada mayıs ayında yeşillik|Nn|2026-05-01..2026-05-31
+geçen yıl izmirde yazın çıkan yangınlar|B|2025-06-01..2025-08-31
+geçen yıl bizim köyde yazın yeşillik nasıldı|Nn|2025-06-01..2025-08-31
+bu sene bizim köyde ilkbaharda yeşillik|Nn|2026-03-01..2026-05-31
+bu yaz temmuzda yanan yerler|B|H
+geçen yaz ağustosta çıkan yangın|B|H
+2024 yazında ağustosta çıkan yangın|B|H
+2023 yazı temmuz ayı yangın|B|H
+2023 ağustosun 12 sinde yangın çıktı|B|2023-08-12
+15 temmuz 2023 gecesi yangın|B|2023-07-15
+dün öğretmen ödev verdi 2024 mayıs yeşillik|Nn|H
+bugün derste konuştuk 2023 yazı su|S|H
+tarlamın son hali yeşillik|Nn|H
+gölün son hali|S|H
+köyün başındaki göl kurudu mu|S|D30
+yolun sonundaki tarla yeşillik 2024 mayıs|Nn|2024-05-01..2024-05-31
+köyün girişinden dereye kadar olan yer yeşillik 2025 mayıs|Nn|H
+selin öğretmen istedi 2025 mayıs haritası|n|2025-05-01..2025-05-31
+deniz hoca ödev verdi 2025 mayıs haritası|n|2025-05-01..2025-05-31
+eğirdir gölü yeşillik 2024|Nn|H
+baraj yolundaki tarlam yeşillik mayıs 2025|Nn|2025-05-01..2025-05-31
+kasım amcanın tarlası yeşillik 2024|Nn|2024-01-01..2024-12-31
+5000 fidan diktik yeşillik 2025 mayıs|Nn|2025-05-01..2025-05-31
+3000 ağaç diktik yeşillik 2025 mayıs|Nn|2025-05-01..2025-05-31
+2 aydan beri su|S|2026-10-26..2026-12-25
+bir haftadan beri yangın|B|2026-12-19..2026-12-25
+aralık ocak su|S|2025-12-01..2026-01-31
+kasım aralık su|S|2026-11-01..2026-12-25
+aralık ocak şubat su|S|2025-12-01..2026-02-28
+kasım ile şubat 2025 arası su|S|2024-11-01..2025-02-28
+2024 kasım şubat arası su|S|2024-11-01..2025-02-28
+2024 kasımdan şubata su|S|2024-11-01..2025-02-28
+temmuz 2024 ağustos 2024 yangın|B|2024-07-01..2024-08-31
+2024 12 ağustos yangın|B|2024-08-12
+2024.07.15 yangın|B|H
+yarınki su|S|H
+yazılıkaya su 2024 mayıs|S|2024-05-01..2024-05-31
+gölde su kalmamış valla temmuzda çok sıcaktı|S|2026-07-01..2026-07-31
+eylülde okul açıldı ağaç diktik yeşerdi mi|Nn|2026-09-01..2026-09-30
+2022 temmuzundan 2023 temmuzuna kadar yeşillik|Nn|H
+2023 temmuzdan ağustosa kadar yangın|B|2023-07-01..2023-08-31
+2023 temmuzdan 2023 ağustosa kadar yangın|B|2023-07-01..2023-08-31
+2023 te temmuz ayından eylüle kadar yangın|B|2023-07-01..2023-09-30
+geçen yıl mayıstan bu yana yeşillik|Nn|H
+geçen yıl 15 ağustosta yangın|B|2025-08-15
+geçen yıl ağustos 15 te yangın|B|2025-08-15
+geçen sene ağustosun 15 inde yangın|B|2025-08-15
+geçen sene 10 ağustos 20 ağustos yangın|B|2025-08-10..2025-08-20
+bu sene 1 mayıs 15 haziran arası yeşillik|Nn|2026-05-01..2026-06-15
+2025 yılının ilk altı ayı yeşillik|Nn|2025-01-01..2025-06-30
+2025 yılının son üç ayı su|S|2025-10-01..2025-12-31
+geçen yılın ikinci yarısı su|S|2025-07-01..2025-12-31
+bu yılın ilk çeyreği su|S|2026-01-01..2026-03-31
+mayıs 15 ten haziran 15 e yeşillik|Nn|H
+nisan mayıs ve haziran 2024 yeşillik|Nn|2024-04-01..2024-06-30
+hangi ayda su en çok|S|H
+temmuzda mı ağustosta mı yandı|B|H
+aralıklarla yağdı göl doldu mu|S|D30
+martı gölü su|S|2026-03-01..2026-03-31
+kış lastiği taktık göl dondu mu|S|2025-12-01..2026-02-28
+kışlıklar yeşermiş mi ocakta|Nn|2026-01-01..2026-01-31
+buğdaylar mart sonu nisan başı yeşillik|Nn|H
+yazlık sinema yanındaki yeşillik eylül 2025|Nn|2025-09-01..2025-09-30
+baharın geldiği zaman yeşillik|Nn|H
+havalar ısınınca nisanda yeşillik|Nn|2026-04-01..2026-04-30
+yağmurlardan sonra nisanda su|S|H
+yağmur yağdı mı nisan 2025|Nn|H
+temmuzun sıcağında su kaldı mı|S|2026-07-01..2026-07-31
+ağustos böceği gibi yandık su var mı|S|H
+ellerinize sağlık 2025 baharı yeşillik haritası çok güzel olmuş|Nn|2025-03-01..2025-05-31
+allah razı olsun evladım 2025 mayıs yeşillik göster|Nn|2025-05-01..2025-05-31
+nası bakcam ben buna yeşillik geçen ay|Nn|2026-11-01..2026-11-30
+slm 2025 temmuz su nerde|S|2025-07-01..2025-07-31
+kanka 2025 yazı yangın atsana|B|2025-06-01..2025-08-31
+ya hocam ben 11 a dan umut 2025 mart yeşillik|Nn|H
+acil 2025 mart yeşillik lütfen saat 5 e kadar|Nn|H
+2025in yazı yangın|B|2025-06-01..2025-08-31
+2025in ağustosu yangın|B|2025-08-01..2025-08-31
+2025 yaz ayı su|S|2025-06-01..2025-08-31
+2025 yaz sezonu yangın|B|2025-06-01..2025-08-31
+2025 yaz mevsiminde yangın|B|2025-06-01..2025-08-31
+2024-2025 kışı su|S|2024-12-01..2025-02-28
+2024-2025 eğitim yılı yeşillik|Nn|H
+yeşillik nisan-haziran 2025|Nn|2025-04-01..2025-06-30
+yeşillik nisan - haziran 2025|Nn|2025-04-01..2025-06-30
+nisan/haziran 2025 yeşillik|Nn|2025-04-01..2025-06-30
+nisan dan haziran a 2025 yeşillik|Nn|2025-04-01..2025-06-30
+nisan haziran arasında yeşillik|Nn|2026-04-01..2026-06-30
+yeşillik nisan ayı ile haziran ayı arası 2025|Nn|2025-04-01..2025-06-30
+temmuz ayı 2025 yılı yangın|B|2025-07-01..2025-07-31
+yangınlar 2025 yılı temmuz ayı antalya|B|2025-07-01..2025-07-31
+2025 antalya temmuz yangınları|B|2025-07-01..2025-07-31
+2025 yılında antalyada temmuz ayında çıkan yangınlar|B|2025-07-01..2025-07-31
+antalyada temmuz ayında 2025 yılında çıkan yangınlar|B|2025-07-01..2025-07-31
+2025 yılında antalyada yazın çıkan yangınlar|B|2025-06-01..2025-08-31
+antalyada yazın çıkan yangınlar 2025|B|2025-06-01..2025-08-31
+2025te bizim köyde 12 ağustosta yangın çıktı|B|2025-08-12
+geçen yıl antalyada 12 ağustosta yangın çıktı|B|2025-08-12
+2 yıl önce bizim köyde ağustosta yangın çıktı|B|2024-08-01..2024-08-31
+2 yıl önceki ağustos yangını|B|2024-08-01..2024-08-31
+2 sene önceki yaz yangını|B|2024-06-01..2024-08-31
+iki sene evvel ağustosta yangın|B|H
+üç yıl önce bu ay su|S|H
+geçen sene bugün su|S|H
+geçen sene bugünlerde su|S|2025-11-26..2025-12-25
+geçen sene bu hafta su|S|H
+geçen yıl bu mevsim su|S|H
+geçen yıl aynı dönem yeşillik|Nn|2025-11-26..2025-12-25
+geçen yıl bu vakitler yeşillik|Nn|2025-11-26..2025-12-25
+geçen ayki su|S|2026-11-01..2026-11-30
+geçen haftaki yangın|B|2026-12-14..2026-12-20
+geçen yılki yangınlar|B|2025-01-01..2025-12-31
+bu seneki yangınlar|B|2026-01-01..2026-12-25
+bu seneki yaz yangınları|B|2026-06-01..2026-08-31
+geçen seneki yaz yangınları|B|2025-06-01..2025-08-31
+gecen seneki agustos yanginlari|B|2025-08-01..2025-08-31
+gectigimiz yaz yanginlar|B|2026-06-01..2026-08-31
+gecen kis su|S|2025-12-01..2026-02-28
+kisin su|S|2025-12-01..2026-02-28
+yazin yesillik|Nn|2026-06-01..2026-08-31
+gun gun su|S|D30
+son uc ay su|S|2026-09-26..2026-12-25
+uc ay once su|S|2026-09-01..2026-09-30
+son dort hafta yesillik|Nn|2026-11-28..2026-12-25
+son alti ay yesillik|Nn|2026-06-26..2026-12-25
+haziran basindan beri su|S|2026-06-01..2026-12-25
+hazirandan beri yesillik|Nn|2026-06-01..2026-12-25
+yaz basindan beri yesillik|Nn|H
+bahardan beri yeşillik|Nn|2026-03-01..2026-12-25
+kıştan beri su|S|H
+geçen haftadan beri yangın|B|2026-12-14..2026-12-25
+geçen cumadan beri su|S|H
+gazetedeki yazı için geçen yılın yangın haritası|B|2025-01-01..2025-12-31
+yazı için geçen yıl yanan alanlar|B|2025-01-01..2025-12-31
+okul gazetesine yazı yazıyoruz 2024 su haritası|S|2024-01-01..2024-12-31
+yazı için 2025 yeşillik haritası istiyorum|Nn|2025-01-01..2025-12-31
+yazı lazım bana su hakkında|S|D30
+yazıya koyacağım su haritası|S|D30
+yazıya koymak için 2024 yangın haritası|B|2024-01-01..2024-12-31
+haberin yazısına koyacağım 2024 yangın haritası|B|2024-01-01..2024-12-31
+yazımda kullanacağım 2024 yangın haritası|B|2024-01-01..2024-12-31
+yazdım ama su haritası gelmedi|S|D30
+yazar mısın su haritası|S|D30
+su haritası yazsana|S|D30
+yeşillik haritası yazıver|Nn|D30
+bana su haritası yaz|S|D30
+ekim zamanı 2025 yeşillik|Nn|H
+ekime hazır mı tarla yeşillik|Nn|D30
+ekimden önce tarla sulak mı|S|H
+çok acil değil 2024 mayıs su haritası|S|2024-05-01..2024-05-31
+belli değil ama 2025 temmuzda yangın çıktı|B|2025-07-01..2025-07-31
+yangın yerine bakalım 2025 ağustos|B|2025-08-01..2025-08-31
+yanan ormanın yerine otel yapıldı mı 2025 yazı|B|2025-06-01..2025-08-31
+son 24 saatte yangın|B|H
+geçen pazar yangın çıktı|B|D30
+ayın 15 inde yangın çıktı|B|H
+bu ayın 3 ünde yangın çıktı|B|2026-12-03
+geçen ayın 20 sinde yangın çıktı|B|2026-11-20
+15 temmuz-20 ağustos 2023 yangın|B|2023-07-15..2023-08-20
+bir mayıstan on hazirana kadar yeşillik|Nn|H
+bir mayısta yeşillik nasıldı|Nn|H
+gülbahar teyzenin bahçesi yeşillik haziran 2025|Nn|2025-06-01..2025-06-30
+nisan hanımın bahçesi yeşil mi|Nn|D30
+irmak ablam istedi 2025 mayıs yeşillik|Nn|2025-05-01..2025-05-31
+bahar hocam için 2025 mayıs yeşillik|Nn|2025-05-01..2025-05-31
+eylül e yeşillik haritası göster|Nn|2026-09-01..2026-09-30
+yaşlıyım evladım geçen yazki yangını göster|B|2026-06-01..2026-08-31
+geçen yaz çıkan yangından yanan yerler|B|2026-06-01..2026-08-31
+bi de geçen kışa bakalım su|S|2025-12-01..2026-02-28
+bi de 2024 e bakalım su|S|2024-01-01..2024-12-31
+2024 mayısa bakalım su|S|2024-05-01..2024-05-31
+2024 yazına bakalım yeşillik|Nn|2024-06-01..2024-08-31
+geçen yaza bakalım yeşillik|Nn|2026-06-01..2026-08-31
+yazı göster yeşillik|Nn|2026-06-01..2026-08-31
+2025 yazını göster yeşillik|Nn|2025-06-01..2025-08-31
+yaza ait yeşillik haritası|Nn|2026-06-01..2026-08-31
+mayısı göster yeşillik|Nn|2026-05-01..2026-05-31
+mayısın yeşilliğini göster|Nn|2026-05-01..2026-05-31
+temmuzu ağustosu göster yangın|B|2026-07-01..2026-08-31
+aralığın su haritası|S|2026-12-01..2026-12-25
+ocağın su haritası|S|2026-01-01..2026-01-31
+kurak geçen 2025 yazında baraj|S|2025-06-01..2025-08-31
+çok sıcak geçen temmuzda su|S|2026-07-01..2026-07-31
+sıcak geçen 2024 ağustosunda su|S|2024-08-01..2024-08-31
+kurak geçen aralıkta su|S|2026-12-01..2026-12-25
+yağışlı geçen nisanda yeşillik|Nn|2026-04-01..2026-04-30
+yağmursuz geçen yazda baraj suyu|S|2026-06-01..2026-08-31
+yanıp kül olmuş 2024 ağustosta|B|2024-08-01..2024-08-31
+yanmış mı burası 2024 ağustosta|B|2024-08-01..2024-08-31
+orman yakılmış mı 2024 temmuzda|B|2024-07-01..2024-07-31
+ateş çıktı geçen ağustosta orman|B|2026-08-01..2026-08-31
+suyumuz kesildi baraj boş mu|S|D30
+sular çekilmiş 2025 eylül|S|2025-09-01..2025-09-30
+suların çekildiği 2025 eylül ayı|S|2025-09-01..2025-09-30
+gölün kuruduğu yıl 2024|S|2024-01-01..2024-12-31
+göletimiz 2025 yazında kurudu|S|2025-06-01..2025-08-31
+2024 yazında ekinler nasıldı|Nn|2024-06-01..2024-08-31
+2025 yazında ekili tarlalar ne kadar yeşildi|Nn|2025-06-01..2025-08-31
+2024 yazında ekin yeşilliği|Nn|2024-06-01..2024-08-31
+geçen yılın yazında ekinler yeşil miydi|Nn|2025-06-01..2025-08-31
+geçen yazın ekinleri nasıldı|Nn|2026-06-01..2026-08-31
+yazın ekinler kurudu mu|Nn|2026-06-01..2026-08-31
+yazın ekilen tarlalar yeşil mi|Nn|2026-06-01..2026-08-31
+2024 yazın ekin yandı mı|B|H
+2024 yazı ekin durumu|Nn|2024-06-01..2024-08-31
+2024 yazı ekrana gelsin yeşillik|Nn|2024-06-01..2024-08-31
+2025 kışında ekinler yeşermiş mi|Nn|2024-12-01..2025-02-28
+2024 yazını göster yangın|B|2024-06-01..2024-08-31
+2024 kışını göster su|S|2023-12-01..2024-02-29
+2024 baharını göster yeşillik|Nn|2024-03-01..2024-05-31
+2024 yılının yazını göster su|S|2024-06-01..2024-08-31
+geçen yılın yazını göster su|S|2025-06-01..2025-08-31
+yazını bana göster 2024 yılının yeşillik|Nn|2024-06-01..2024-08-31
+2023 yılının o güzel yazını görmek istiyorum yeşillik|Nn|2023-06-01..2023-08-31
+bana 2024ün baharını bi göster yeşillik|Nn|2024-03-01..2024-05-31
+bana yaz 2024 yangın haritası çıkar|B|2024-06-01..2024-08-31
+bana yaz 2025 yeşillik lazım|Nn|2025-06-01..2025-08-31
+bana yaz aylarının su haritasını göster 2024|S|2024-06-01..2024-08-31
+bana yaz mevsimi yeşillik 2025|Nn|2025-06-01..2025-08-31
+bana yaz yangınlarını göster 2025|B|2025-06-01..2025-08-31
+bana yaz yeşilliği göster|Nn|2026-06-01..2026-08-31
+2024 yaz bakalım ne kadar yanmış|B|2024-06-01..2024-08-31
+geçen yaz bakalım su nasılmış|S|2026-06-01..2026-08-31
+2025 ekim yapraklar dökülmüş yeşillik|Nn|2025-10-01..2025-10-31
+2025 ekim yapay göl su|S|2025-10-01..2025-10-31
+bu yangın 2026 ağustosta çıktı|B|2026-08-01..2026-08-31
+bu yangın ağustosta oldu izini göster|B|2026-08-01..2026-08-31
+bu yangının izi temmuz 2026|B|2026-07-01..2026-07-31
+temmuzda bu yanan yerler neresi|B|2026-07-01..2026-07-31
+bu yanan orman 2025 ağustos|B|2025-08-01..2025-08-31
+bu yangın 12 ağustos 2025 te çıktı|B|2025-08-12
+bu yanık alan geçen temmuz|B|2026-07-01..2026-07-31
+geçen yaz bu yangın çıktı|B|2026-06-01..2026-08-31
+geçen ay bu yangın bizim köyü yaktı|B|2026-11-01..2026-11-30
+bu yandaki tarla yeşillik mayıs|Nn|2026-05-01..2026-05-31
+bu yandaki göl mayıs 2026|S|2026-05-01..2026-05-31
+muhtar bey bu yangın 5 ekimde çıktı|B|2026-10-05
+bu yangın 2024 yazında çıkmıştı|B|2024-06-01..2024-08-31
+bu yangın dün çıktı|B|2026-12-24
+bu yangın geçen hafta çıktı|B|2026-12-14..2026-12-20
+su yangin agustosta cikti|B|2026-08-01..2026-08-31
+şu yangın ağustosta çıktı|B|2026-08-01..2026-08-31
+şu ana yolun kenarındaki tarla mayıs yeşillik|Nn|2026-05-01..2026-05-31
+geçen yazdan kalan yanık alanlar|B|H
+2025 ağustostaki yangından kalan yer|B|2025-08-01..2025-08-31
+2025 temmuz 3 yangın çıktı bizim orda|B|2025-07-03
+Eğirdir gölü temmuz 2025 bitki var mı|Nn|H
+2024 mayıs bu yaylada yeşillik|Nn|2024-05-01..2024-05-31

@@ -1,0 +1,31 @@
+[general]
+name=Sentence to Map
+description=Draw an area, type a sentence, get an NDVI, NBR or NDWI map from Sentinel-2.
+about=Draw an area and type a short sentence in English or Turkish, such as "July 2025 greenness". The plugin works out the index and the period with fixed rules (no AI, no API key), masks clouds and adds the index map together with a true-colour satellite image. It handles daily, monthly, seasonal and yearly periods, shows a day-by-day chart, and exports PDF, PNG and CSV. Requirements: internet connection; no account and no extra Python packages. Limits: images from 1 January 2022 onwards, areas up to 250 km2, periods up to one year. The panel is in Turkish; an English guide is on the homepage. Tested on macOS with QGIS 4.4 and 3.44; not yet tested on Windows or Linux. Results have not been validated in the field. Data: Copernicus Sentinel-2 L2A from Element 84 Earth Search. --- Türkçe: Bir alan çizin ve "Temmuz 2025 yeşillik" gibi bir cümle yazın; bitki, su veya yangın izi haritası, grafik ve rapor gelsin.
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+version=0.2.2
+changelog=0.2.2
+    New name: Sentence to Map (formerly İndeks Haritası).
+    English description and repository links for the QGIS plugin repository.
+    0.2.1
+    Panele kullanım kılavuzunu açan Yardım düğmesi eklendi.
+    0.2.0
+    Yalnız cümleyle analiz; tarih ve indeks yazılmazsa varsayılan seçilir ve belirtilir.
+    Günlük, aylık, mevsimlik ve yıllık hesaplar ayrıldı.
+    Grafik, CSV, PNG ve PDF çıktısı; iki haritayı kaydırıcıyla karşılaştırma.
+    Alan düzenleme ve silme, hazır kareler, gerçek renkli uydu görüntüsü.
+    0.1.0
+    İlk sürüm.
+tags=sentinel-2,ndvi,nbr,ndwi,remote sensing,satellite,vegetation,water,burned area,time series
+author=Umut Ceyran
+email=noreply@users.noreply.github.com
+homepage=https://umutceyran.com/indeks-haritasi/
+repository=https://github.com/umutceyrann/sentence-to-map
+tracker=https://github.com/umutceyrann/sentence-to-map/issues
+license=GPL-2.0-or-later
+category=Raster
+icon=simge.png
+experimental=True
+deprecated=False
+hasProcessingProvider=no

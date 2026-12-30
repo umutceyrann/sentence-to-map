@@ -1,0 +1,9 @@
+(version 1)
+(allow default)
+; Deneme QGIS'leri anahtar zincirine yazamaz ve parola penceresi açamaz.
+; Sistem sertifikalarını okuyabilir, yoksa hiçbir https adresi açılmaz.
+; Parola kaydetme ayrıca profil.ini ile kapalıdır.
+(deny mach-lookup
+  (global-name "com.apple.authd")
+  (global-name "com.apple.security.agent"))
+(deny file-write* (regex #"/Library/Keychains/"))

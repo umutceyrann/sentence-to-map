@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+*.zip
+/PLAN.md
+/SURUM2.md
+/arastirma/
+/ornekler/*.png
