@@ -19,7 +19,7 @@ changelog=0.2.2
     İlk sürüm.
 tags=sentinel-2,ndvi,nbr,ndwi,remote sensing,satellite,vegetation,water,burned area,time series
 author=Umut Ceyran
-email=noreply@users.noreply.github.com
+email=umutceyrann@gmail.com
 homepage=https://umutceyran.com/indeks-haritasi/
 repository=https://github.com/umutceyrann/sentence-to-map
 tracker=https://github.com/umutceyrann/sentence-to-map/issues
